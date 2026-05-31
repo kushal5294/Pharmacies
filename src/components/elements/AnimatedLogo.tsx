@@ -1,7 +1,6 @@
 export const AnimatedLogo = () => {
   return (
     <div className="w-40 md:w-50 lg:w-50">
-      {" "}
       <svg
         viewBox="0 0 2048 869"
         xmlns="http://www.w3.org/2000/svg"
@@ -18,7 +17,7 @@ export const AnimatedLogo = () => {
           {/* Mask that animates an invisible rectangle across the viewBox */}
           <mask id="sweep-mask">
             {/* FIX: y="-800" and height="2000" ensures the mask is tall enough 
-              to fully cover the highest parts of the red pill shape. 
+              to fully cover the highest parts of the shapes. 
             */}
             <rect y="-800" width="600" height="2000" fill="url(#sweep-grad)">
               <animate
@@ -45,13 +44,19 @@ export const AnimatedLogo = () => {
           fill="#e63a46"
         />
 
-        {/* White EKG sweep (revealed smoothly as the gradient mask moves over it) */}
-        <path
-          mask="url(#sweep-mask)"
-          transform="translate(599,174)"
-          d="m0 0h11l6 4 4 5 3 9 10 83 15 120 15 117 2 12v12h2l2-19 9-48 8-40 7-8 4-2 7-1h1236l6 3 7 8 1 4v8l-4 8-9 6-458 1h-180l-585-1-5 28-4 23-6 34-7 41-7 37-6 38-4 11-7 6-5 2h-7l-8-4-6-8-2-8-7-56-9-70-7-60-5-38-13-102-1-1-2 14-6 36-6 42-9 53-5 32-4 21-4 7-8 4h-9l-8-3-6-9-4-13-10-40-7-30-7-27v-5l-2 1-9 27-5 10-8 6-2 1-34 1-135-1h-184l-2-1v-32l1-4 337-1 5-11 13-36 10-28 4-6 6-5 2-1h11l8 6 3 8 12 44 7 29 4 15 3-17 4-27 12-77 14-92 6-35 7-8z"
-          fill="#ffffff"
-        />
+        {/* Grouped sweep mask applying the white pulsing effect to both the blue and red shapes */}
+        <g mask="url(#sweep-mask)">
+          <path
+            transform="translate(270,84)"
+            d="m0 0h17l20 3 22 6 18 8 14 8 12 9 13 12 10 11 9 13 8 14 8 18 6 20 3 22 1 20v168l1 1h32l5-11 13-36 10-28 4-6 6-5 2-1h11l8 6 3 8 12 44 7 29 4 15 3-17 4-27 12-77 14-92 6-35 7-8 4-2h11l6 4 4 5 3 9 10 83 15 120 15 117 2 12v12h2l2-19 9-48 8-40 7-8 4-2 7-1h1236l6 3 7 8 1 4v8l-4 8-9 6-458 1h-180l-585-1-5 28-4 23-6 34-7 41-7 37-6 38-4 11-7 6-5 2h-7l-8-4-6-8-2-8-7-56-9-70-7-60-5-38-13-102-1-1-2 14-6 36-6 42-9 53-5 32-4 21-4 7-8 4h-9l-8-3-6-9-4-13-10-40-7-30-7-27v-5l-2 1-9 27-5 10-8 6-2 1-34 1h-16v170l-3 27-6 22-8 19-8 15-9 12-12 14-12 11-14 10-20 11-21 7-21 5-12 1h-15l-18-2-19-5-21-8-14-8-16-12-15-14-11-14-10-15-11-23-6-20-3-16-1-17v-383l1-22 5-23 6-17 10-21 10-14 9-11 13-13 13-10 14-9 17-8 19-6 20-4z"
+            fill="#ffffff"
+          />
+          <path
+            transform="translate(599,174)"
+            d="m0 0h11l6 4 4 5 3 9 10 83 15 120 15 117 2 12v12h2l2-19 9-48 8-40 7-8 4-2 7-1h1236l6 3 7 8 1 4v8l-4 8-9 6-458 1h-180l-585-1-5 28-4 23-6 34-7 41-7 37-6 38-4 11-7 6-5 2h-7l-8-4-6-8-2-8-7-56-9-70-7-60-5-38-13-102-1-1-2 14-6 36-6 42-9 53-5 32-4 21-4 7-8 4h-9l-8-3-6-9-4-13-10-40-7-30-7-27v-5l-2 1-9 27-5 10-8 6-2 1-34 1-135-1h-184l-2-1v-32l1-4 337-1 5-11 13-36 10-28 4-6 6-5 2-1h11l8 6 3 8 12 44 7 29 4 15 3-17 4-27 12-77 14-92 6-35 7-8z"
+            fill="#ffffff"
+          />
+        </g>
 
         {/* Blue text — WAYNE row */}
         <path
