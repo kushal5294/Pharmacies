@@ -30,7 +30,7 @@ export const Footer = () => {
               alt="Wayne Rx Drugs Logo"
             />
             <div className=" text-base lg:text-base" style={{ color: red }}>
-              © Wayne Rx 2026
+              © Wayne Rx {new Date().getFullYear()}
             </div>
           </div>
 
