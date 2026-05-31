@@ -6,6 +6,17 @@ export const AnimatedLogo = () => {
         xmlns="http://www.w3.org/2000/svg"
         className="w-full h-auto"
       >
+        <style>
+          {`
+            @keyframes sweep-motion {
+              0% { transform: translateX(-800px); }
+              100% { transform: translateX(2500px); }
+            }
+            .sweep-animation {
+              animation: sweep-motion 2s linear infinite;
+            }
+          `}
+        </style>
         <defs>
           {/* Gradient for the sweeping effect (faded tail, sharp leading edge) */}
           <linearGradient id="sweep-grad" x1="0" y1="0" x2="1" y2="0">
@@ -16,17 +27,13 @@ export const AnimatedLogo = () => {
 
           {/* Mask that animates an invisible rectangle across the viewBox */}
           <mask id="sweep-mask">
-            {/* FIX: y="-800" and height="2000" ensures the mask is tall enough 
-              to fully cover the highest parts of the shapes. 
-            */}
-            <rect y="-800" width="600" height="2000" fill="url(#sweep-grad)">
-              <animate
-                attributeName="x"
-                values="-800;2500"
-                dur="2s"
-                repeatCount="indefinite"
-              />
-            </rect>
+            <rect
+              y="-800"
+              width="600"
+              height="2000"
+              fill="url(#sweep-grad)"
+              className="sweep-animation"
+            />
           </mask>
         </defs>
 
