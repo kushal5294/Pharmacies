@@ -76,7 +76,7 @@ export const Footer = () => {
             >
               {[
                 {
-                  href: "https://brightonrxpharmacy.com/HIPPA-Privace-Practices-Notice.pdf",
+                  href: "https://waynerxdrugs.com/HIPPA-Privace-Practice-Notice.pdf",
                   text: "Hippa Privacy Practices Notice",
                 },
               ].map((item, key, arr) => (
