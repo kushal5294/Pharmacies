@@ -15,7 +15,7 @@ export const Hero = () => {
   }, []);
 
   return (
-    <section className="relative pt-5 lg:pt-10 -mt-5 lg:mt-4">
+    <section className="hero-section relative pt-5 lg:pt-10 -mt-5 lg:mt-4">
       <Container className="flex flex-col lg:flex-row gap-10 lg:gap-12">
         {/* Text section */}
         <div
@@ -51,7 +51,7 @@ export const Hero = () => {
         <div className="relative flex flex-1 lg:w-1/2 lg:max-w-none mx-auto max-w-3xl overflow-visible">
           {/* Continuous teal glow behind image */}
           <span
-            className="absolute inset-0 rounded-3xl blur-[60px] opacity-40"
+            className="hero-glow absolute inset-0 rounded-3xl blur-[60px] opacity-40"
             style={{
               background: `radial-gradient(
               circle at center,

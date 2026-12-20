@@ -52,8 +52,7 @@ export const VaccineInfo = () => {
                   navigate("/booking");
                   window.scrollTo({ top: 0, behavior: "smooth" }); // or behavior: "auto"
                 }}
-                style={{ color: darkBlue }}
-                className="font-bold inline-flex items-center gap-1 border-2 rounded-xl border-current px-4 py-2 cursor-pointer hover:bg-blue-50"
+                className="font-bold text-[#175a81] inline-flex items-center gap-1 border-2 border-current rounded-xl px-4 py-2 cursor-pointer hover:bg-[#dbe5e8]"
               >
                 <span className="inline-flex items-center gap-1">
                   Book Now

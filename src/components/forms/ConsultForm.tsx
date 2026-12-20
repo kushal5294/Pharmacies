@@ -61,7 +61,7 @@ export default function ConsultForm() {
 
   return (
     <div className="w-full max-w-4xl mx-auto mb-16 px-4 sm:px-6 md:px-0 -mt-3">
-      <div className="bg-white border-2 border-gray-200 rounded-2xl shadow-lg p-6 sm:p-8 md:p-10">
+      <div className="form-panel border-2 rounded-2xl p-6 sm:p-8 md:p-10">
         <form onSubmit={handleSubmit} className="space-y-6">
           <div className="border-b-2 border-gray-200 pb-4">
             <h2 className="text-2xl font-bold text-red-600">
@@ -342,7 +342,7 @@ export default function ConsultForm() {
               className="px-8 py-3 border-2 font-semibold rounded-lg transition-all shadow-md"
               style={{ borderColor: darkBlue, color: darkBlue }}
               onMouseEnter={(e) => {
-                e.currentTarget.style.backgroundColor = "rgb(243, 244, 246)";
+                e.currentTarget.style.backgroundColor = "#dbe5e8";
               }}
               onMouseLeave={(e) => {
                 e.currentTarget.style.backgroundColor = "transparent";

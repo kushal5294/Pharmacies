@@ -22,7 +22,7 @@ export const Service = ({
                     shadow-box-shadow relative overflow-hidden"
     >
       <div className="flex flex-col items-center sm:items-start gap-4">
-        <div className="rounded-xl bg-body p-0 sm:p-3 text-heading-1 w-max relative flex-shrink-0">
+        <div className="text-heading-1 w-max relative flex-shrink-0">
           {icon}
         </div>
         <h2 className="text-lg md:text-xl font-semibold text-heading-2 text-center sm:text-left">

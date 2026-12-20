@@ -9,7 +9,7 @@ export const Footer = () => {
   return (
     <footer
       // style={{ backgroundColor: "#277ae6" }}
-      className="relative pt-9 pb-5 bg-gray-200 lg:bg-box-bg"
+      className="relative pt-9 pb-5 bg-transparent"
     >
       <style>{`
         .hide-on-mobile {
