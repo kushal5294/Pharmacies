@@ -151,7 +151,7 @@ export const BrightonAnimatedLogo = () => {
               pharmacy.id === "wayne"
                 ? "3rem"
                 : pharmacy.id === "southland"
-                  ? "5rem"
+                  ? "3rem"
                   : "12rem",
             transform:
               pharmacy.id === "wayne"
