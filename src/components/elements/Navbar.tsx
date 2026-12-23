@@ -76,7 +76,7 @@ export const Navbar = () => {
             {/* Nav Links + Contact Info for large screens */}
             <div className="hidden lg:flex flex-col ml-auto justify-start gap-1 mt-6">
               {/* Nav Links */}
-              <ul className="flex flex-row items-center justify-end text-base list-none divide-x divide-gray-300">
+              <ul className="flex flex-row items-center justify-end text-base list-none">
                 {navItems.map((item, key) => (
                   <li
                     key={key}
@@ -89,7 +89,7 @@ export const Navbar = () => {
 
               {/* Contact Info in the same container, row below links */}
               <div
-                className="flex flex-row items-center gap-4 text-lg divide-x divide-gray-300"
+                className="flex flex-row items-center gap-4 text-lg"
                 style={{ color: darkBlue }}
               >
                 {/* Email */}
@@ -102,7 +102,14 @@ export const Navbar = () => {
                   >
                     <path d="m0 0h8v6h-8zm.75 .75v4.5h6.5v-4.5zM0 0l4 3 4-3v1l-4 3-4-3z" />
                   </svg>
-                  <a href={`mailto:${email}`}>{email}</a>
+                  <a
+                    href={`mailto:${email}`}
+                    style={{ color: darkBlue }}
+                    className="group relative inline-block transition-colors duration-200 hover:text-[#246b92]"
+                  >
+                    {email}
+                    <span className="absolute bottom-0 left-1/2 h-0.5 w-0 -translate-x-1/2 rounded-full bg-[#246b92] transition-all duration-200 group-hover:w-3/4" />
+                  </a>
                 </div>
 
                 {/* Phone */}
@@ -121,7 +128,14 @@ export const Navbar = () => {
                   >
                     <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
                   </svg>
-                  <a href={`tel:${phone}`} style={{ color: darkBlue }}>{phone}</a>
+                  <a
+                    href={`tel:${phone}`}
+                    style={{ color: darkBlue }}
+                    className="group relative inline-block transition-colors duration-200 hover:text-[#246b92]"
+                  >
+                    {phone}
+                    <span className="absolute bottom-0 left-1/2 h-0.5 w-0 -translate-x-1/2 rounded-full bg-[#246b92] transition-all duration-200 group-hover:w-3/4" />
+                  </a>
                 </div>
                 {/* Fax */}
                 <div className="flex items-center gap-2 px-3">
@@ -134,7 +148,14 @@ export const Navbar = () => {
                         "invert(14%) sepia(79%) saturate(3781%) hue-rotate(188deg) brightness(93%) contrast(82%)",
                     }}
                   />
-                  <a href={`tel:${fax}`} style={{ color: darkBlue }}>{fax}</a>
+                  <a
+                    href={`tel:${fax}`}
+                    style={{ color: darkBlue }}
+                    className="group relative inline-block transition-colors duration-200 hover:text-[#246b92]"
+                  >
+                    {fax}
+                    <span className="absolute bottom-0 left-1/2 h-0.5 w-0 -translate-x-1/2 rounded-full bg-[#246b92] transition-all duration-200 group-hover:w-3/4" />
+                  </a>
                 </div>
               </div>
             </div>
@@ -161,9 +182,15 @@ export const Navbar = () => {
                 >
                   <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
                 </svg>
-                <a href={`tel:${phone}`} style={{ color: darkBlue }}>{phone}</a>
+                <a
+                  href={`tel:${phone}`}
+                  style={{ color: darkBlue }}
+                  className="group relative inline-block transition-colors duration-200 hover:text-[#246b92]"
+                >
+                  {phone}
+                  <span className="absolute bottom-0 left-1/2 h-0.5 w-0 -translate-x-1/2 rounded-full bg-[#246b92] transition-all duration-200 group-hover:w-3/4" />
+                </a>
               </div>
-              <span className="mx-2">|</span>
               <div className="flex items-center gap-2">
                 <img
                   src="/assets/logos/fax.svg"
@@ -174,7 +201,14 @@ export const Navbar = () => {
                       "invert(14%) sepia(79%) saturate(3781%) hue-rotate(188deg) brightness(93%) contrast(82%)",
                   }}
                 />
-                  <a href={`tel:${fax}`} style={{ color: darkBlue }}>{fax}</a>
+                  <a
+                    href={`tel:${fax}`}
+                    style={{ color: darkBlue }}
+                    className="group relative inline-block transition-colors duration-200 hover:text-[#246b92]"
+                  >
+                    {fax}
+                    <span className="absolute bottom-0 left-1/2 h-0.5 w-0 -translate-x-1/2 rounded-full bg-[#246b92] transition-all duration-200 group-hover:w-3/4" />
+                  </a>
               </div>
             </div>
             <div className="flex items-center gap-2">
@@ -186,7 +220,14 @@ export const Navbar = () => {
               >
                 <path d="m0 0h8v6h-8zm.75 .75v4.5h6.5v-4.5zM0 0l4 3 4-3v1l-4 3-4-3z" />
               </svg>
-              <a href={`mailto:${email}`}>{email}</a>
+              <a
+                href={`mailto:${email}`}
+                style={{ color: darkBlue }}
+                className="group relative inline-block transition-colors duration-200 hover:text-[#246b92]"
+              >
+                {email}
+                <span className="absolute bottom-0 left-1/2 h-0.5 w-0 -translate-x-1/2 rounded-full bg-[#246b92] transition-all duration-200 group-hover:w-3/4" />
+              </a>
             </div>
           </div>
         </nav>
