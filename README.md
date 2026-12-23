@@ -1,192 +1,109 @@
-# AI SaaS Landing Page Tutorial
+# Pharmacies
 
-<div align="center">
-  <br />
-  <a href="https://youtu.be/qeCBBxZoqAM" target="_blank">
-    <img src="./banner.png" alt="Project Banner">
-  </a>
-  <br />
-  <div>
-    <img src="https://img.shields.io/badge/-React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
-    <img src="https://img.shields.io/badge/-TailwindCSS-06B6D4?style=for-the-badge&logo=tailwindcss" alt="Tailwind CSS" />
-    <img src="https://img.shields.io/badge/-Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
-    <img src="https://img.shields.io/badge/-TypeScript-3178C6?style=for-the-badge&logo=typescript" alt="TypeScript" />
-    <img src="https://img.shields.io/badge/-Zustand-000?style=for-the-badge" alt="Zustand" />
-  </div>
-  <h3 align="center">Build a Beautiful, Modern Landing Page for Your AI SaaS</h3>
-  <div align="center">
-    Follow along with our detailed tutorial on 
-    <a href="https://youtu.be/qeCBBxZoqAM" target="_blank"><b>YouTube</b></a>
-  </div>
-  <br />
-</div>
+Unified React/Vite website for three family-owned pharmacies. One codebase provides the Southland Pharmacy, Brighton Rx Pharmacy, and Wayne Rx Drugs sites; the build variant is selected with `VITE_PHARMACY_ID`.
 
-## 📋 Table of Contents
+## Live sites
 
-1. [Introduction](#introduction)
-2. [Tech Stack](#tech-stack)
-3. [Features](#features)
-4. [Quick Start](#quick-start)
-5. [Code Snippets](#code-snippets)
-6. [Assets & More](#assets--more)
+- [Southland Pharmacy](https://www.southlandpharmacy.net/)
+- [Wayne Rx Drugs](https://waynerxdrugs.com/)
+- [Brighton Rx Pharmacy](https://brightonrxpharmacy.com/)
 
-## 🚀 Introduction
+## Tech stack
 
-In this video tutorial, you'll learn how to build a beautiful, modern landing page tailored for your AI SaaS company. This project uses React, Vite, Tailwind CSS, and Zustand to deliver a sleek, responsive website designed to showcase your product and convert visitors into customers.
+- React 18
+- TypeScript
+- Vite
+- Tailwind CSS 4
+- React Router
+- Axios
+- Lucide React icons
 
-Watch the full tutorial on [YouTube](https://youtu.be/qeCBBxZoqAM).
+## Pharmacy variants
 
-## ⚙️ Tech Stack
+The pharmacy-specific content and assets are defined in `src/config/pharmacies.ts`. Set `VITE_PHARMACY_ID` to one of these values:
 
-- **React** – For building the user interface
-- **Vite** – For fast development and optimized builds
-- **Tailwind CSS** – For rapid, responsive styling using a design token system
-- **TypeScript** – For type safety and modern JavaScript features
-- **Zustand** – For lightweight state management and theme persistence
+| Site | `VITE_PHARMACY_ID` |
+| --- | --- |
+| Southland Pharmacy | `southland` |
+| Brighton Rx Pharmacy | `brighton` |
+| Wayne Rx Drugs | `wayne` |
 
-## ⚡️ Features
+The repository includes example environment files:
 
-- **Modern Landing Page Design:**  
-  A sleek, responsive design that highlights your AI SaaS product’s unique value proposition.
-
-- **Dark/Light Mode:**  
-  Seamlessly toggle between dark and light themes with Zustand and Tailwind CSS design tokens.
-
-- **Interactive Components:**  
-  Build reusable sections such as Hero, Features, Pricing, and CTA using React components.
-
-- **Animated Elements:**  
-  Smooth hover animations and gradient effects for a dynamic user experience.
-
-- **State Management:**  
-  Global UI state management with Zustand ensures persistent theme settings across sessions.
-
-## 👌 Quick Start
-
-### Prerequisites
-
-- [Git](https://git-scm.com/)
-- [Node.js](https://nodejs.org/en/)
-- [npm](https://www.npmjs.com/)
-
-### Cloning the Repository
-
-```bash
-git clone https://github.com/yourusername/ai-saas-landing-page.git
-cd ai-saas-landing-page
+```text
+.env.southland
+.env.brighton
+.env.wayne
 ```
 
-### Installing Dependencies
+Do not commit secrets. Public Vite configuration values such as `VITE_PHARMACY_ID` may be configured in Cloudflare Pages as build variables.
+
+## Local development
+
+Install dependencies:
 
 ```bash
 npm install
 ```
 
-### Running the Development Server
+Run a specific pharmacy locally:
 
 ```bash
-npm run dev
+npm run dev:southland
+npm run dev:brighton
+npm run dev:wayne
 ```
 
-Your site will be running at [http://localhost:3000](http://localhost:3000).
+Or run Vite directly with a mode:
 
-## 💻 Code Snippets
-
-### Theme Store (using Zustand and persist)
-
-```tsx
-import { create } from "zustand";
-import { persist } from "zustand/middleware";
-
-interface ThemeStore {
-  theme: "light" | "dark";
-  toggleTheme: () => void;
-  setTheme: (theme: "light" | "dark") => void;
-}
-
-const useThemeStore = create<ThemeStore>()(
-  persist(
-    (set, get) => ({
-      theme:
-        typeof window !== "undefined" &&
-        window.matchMedia("(prefers-color-scheme: dark)").matches
-          ? "dark"
-          : "light",
-      toggleTheme: () => {
-        const newTheme = get().theme === "light" ? "dark" : "light";
-        if (typeof document !== "undefined") {
-          document.documentElement.classList.toggle(
-            "dark",
-            newTheme === "dark"
-          );
-        }
-        set({ theme: newTheme });
-      },
-      setTheme: (theme: "light" | "dark") => {
-        if (typeof document !== "undefined") {
-          document.documentElement.classList.toggle("dark", theme === "dark");
-        }
-        set({ theme });
-      },
-    }),
-    {
-      name: "app-theme",
-      onRehydrateStorage: () => (state) => {
-        if (state?.theme === "dark") {
-          document.documentElement.classList.add("dark");
-        } else {
-          document.documentElement.classList.remove("dark");
-        }
-      },
-    }
-  )
-);
-
-export default useThemeStore;
+```bash
+npm run dev -- --mode southland
 ```
 
-### Custom Button Component with Animation
+## Production builds
 
-```tsx
-import React from "react";
+Build a specific site with its matching Vite mode:
 
-interface ButtonProps {
-  className?: string;
-  children: React.ReactNode;
-  onClick?: () => void;
-}
-
-export const Button: React.FC<ButtonProps> = ({
-  onClick,
-  children,
-  className = "",
-}) => {
-  return (
-    <button
-      onClick={onClick}
-      className={`px-6 py-3 rounded-full outline-none cursor-pointer relative overflow-hidden border border-transparent bg-violet-600 text-white transform transition duration-300 hover:scale-105 ${className}`}
-    >
-      {children}
-    </button>
-  );
-};
+```bash
+npm run build:southland
+npm run build:brighton
+npm run build:wayne
 ```
 
-## 🎨 Assets & More
+The generated static files are written to `dist`.
 
-- **Images:**  
-  Use high-quality images from [Unsplash](https://unsplash.com/) or [Pexels](https://www.pexels.com/) to showcase your product.
+## Cloudflare Pages configuration
 
-- **SVG Icons:**  
-  Import SVG icons using packages like [vite-plugin-svgr](https://github.com/pd4d10/vite-plugin-svgr) or directly reference them as React components.
+Each live domain is configured as its own Cloudflare Pages project while using this same GitHub repository, `kushal5294/Pharmacies`.
 
-- **Design Tokens:**  
-  The design tokens for colors, shadows, and typography are defined in the global CSS file using the `@theme` directive, ensuring consistent dark/light mode styling.
+Use these settings for each project:
 
----
+- **Build command:** `npm run build`
+- **Build output directory:** `dist`
+- **Root directory:** `/` or blank
+- **Deploy command:** blank — Cloudflare Pages publishes the `dist` directory automatically
 
-Feel free to customize this README to suit your project's needs. Happy coding and enjoy building your modern AI SaaS landing page!
+Set the build variable per project:
 
+| Cloudflare Pages project | `VITE_PHARMACY_ID` |
+| --- | --- |
+| `southlandrx` | `southland` |
+| `brightonrx` | `brighton` |
+| `waynerx` | `wayne` |
+
+Automatic deployments should use the `main` branch. After changing a build variable, trigger a new deployment so the selected pharmacy variant is rebuilt.
+
+## Project structure
+
+```text
+src/
+  components/       Reusable page, navigation, form, and logo components
+  config/            Pharmacy-specific configuration
+  pages/             Route-level pages
+  index.css         Global styles and responsive behavior
+public/
+  assets/            Logos, icons, and static assets
+  *.webp             Optimized storefront images
 ```
 
-```
+The email forms submit to the backend endpoints configured in `src/config/pharmacies.ts`. The corresponding Cloudflare Worker routes are managed separately from this frontend repository.
