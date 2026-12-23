@@ -41,7 +41,7 @@ export const Hero = () => {
 
           <Paragraph className="mt-5">
             You need a pharmacy that does more than filling your prescriptions.
-            You deserve a pharmacy that looks out for you. At our pharmacy in
+            You deserve a pharmacy that looks out for you. At our pharmacy in{" "}
             {pharmacy.city}, {pharmacy.state}, we operate with your health as our number one
             priority. Browse the rest of our website to learn how we can help
             you.
