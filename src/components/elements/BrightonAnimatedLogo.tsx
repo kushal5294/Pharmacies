@@ -149,7 +149,7 @@ export const BrightonAnimatedLogo = () => {
           style={{
             maxHeight:
               pharmacy.id === "wayne"
-                ? "3.25rem"
+                ? "3rem"
                 : pharmacy.id === "southland"
                   ? "5rem"
                   : "12rem",
