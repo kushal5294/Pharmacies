@@ -41,7 +41,7 @@ const sitemapPlugin = (pharmacyId: string): Plugin => ({
 
 // https://vitejs.dev/config/
 export default defineConfig(({ mode }) => {
-  const env = loadEnv(mode, process.cwd(), "");
+  const env = loadEnv(mode, ".", "");
 
   return {
     plugins: [react(), tailwindcss(), sitemapPlugin(env.VITE_PHARMACY_ID)],

@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import type { CSSProperties } from "react";
+import { pharmacy } from "../../config/pharmacies";
 
 export const BrightonAnimatedLogo = () => {
   const [mounted, setMounted] = useState(false);
@@ -45,7 +46,13 @@ export const BrightonAnimatedLogo = () => {
   return (
     <div
       className="flex items-end w-40 sm:w-58"
-      style={{ contain: "layout paint" }}
+      style={{
+        contain: "layout",
+        width:
+          pharmacy.id === "southland"
+            ? "clamp(11.5rem, 30vw, 16.5rem)"
+            : undefined,
+      }}
     >
       <style>{`
         @keyframes brighton-pill-bounce {
@@ -76,22 +83,24 @@ export const BrightonAnimatedLogo = () => {
             <div
               key={id}
               className="absolute"
-              style={{
-                left: "50%",
-                top: "50%",
-                width: "100%",
-                height: "100%",
-                animation: mounted
-                  ? "brighton-pill-bounce 1.25s ease-in-out infinite"
-                  : "none",
-                animationDelay: `-${animationPhase}s`,
-                animationFillMode: "both",
-                willChange: "transform",
-                "--pill-outer-x": `${xOuter}%`,
-                "--pill-outer-y": `${yOuter}%`,
-                "--pill-inner-x": `${xInner}%`,
-                "--pill-inner-y": `${yInner}%`,
-              } as CSSProperties}
+              style={
+                {
+                  left: "50%",
+                  top: "50%",
+                  width: "100%",
+                  height: "100%",
+                  animation: mounted
+                    ? "brighton-pill-bounce 1.25s ease-in-out infinite"
+                    : "none",
+                  animationDelay: `-${animationPhase}s`,
+                  animationFillMode: "both",
+                  willChange: "transform",
+                  "--pill-outer-x": `${xOuter}%`,
+                  "--pill-outer-y": `${yOuter}%`,
+                  "--pill-inner-x": `${xInner}%`,
+                  "--pill-inner-y": `${yInner}%`,
+                } as CSSProperties
+              }
             >
               <div
                 style={{
@@ -121,21 +130,37 @@ export const BrightonAnimatedLogo = () => {
           }}
         >
           <img
-            src="/assets/logos/logo-center.png"
-            alt="Brighton Rx Pharmacy emblem"
+            src={pharmacy.animatedCenterPath}
+            alt={`${pharmacy.name} emblem`}
             className="w-full h-full object-contain"
           />
         </div>
       </div>
 
       <div
-        className="flex items-end -ml-1"
-        style={{ width: "65%", height: "100%" }}
+        role="img"
+        aria-label={pharmacy.name}
+        className="flex min-w-0 flex-1 items-center justify-start -ml-1"
       >
         <img
-          src="/assets/logos/logo-text.png"
-          alt="Brighton Rx Pharmacy"
-          className="object-contain"
+          src={pharmacy.animatedTextPath}
+          alt=""
+          className="block h-auto w-full object-contain object-left"
+          style={{
+            maxHeight:
+              pharmacy.id === "wayne"
+                ? "3.25rem"
+                : pharmacy.id === "southland"
+                  ? "5rem"
+                  : "12rem",
+            transform:
+              pharmacy.id === "wayne"
+                ? "translateY(-5px)" // up
+                : pharmacy.id === "southland"
+                  ? "scale(1.15) translateY(-8px)" // larger and slightly up
+                  : "translateY(0)",
+            transformOrigin: "left center",
+          }}
         />
       </div>
     </div>

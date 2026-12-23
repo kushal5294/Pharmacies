@@ -15,6 +15,8 @@ export interface PharmacyConfig {
   domain: string;
   emailEndpoint: string;
   logoPath: string;
+  animatedCenterPath: string;
+  animatedTextPath: string;
   iconPath: string;
   storefrontPath: string;
   privacyNoticePath: string;
@@ -39,6 +41,8 @@ const pharmacies: Record<PharmacyId, PharmacyConfig> = {
     domain: "southlandpharmacy.net",
     emailEndpoint: "https://southlandpharmacy.net/api/send-email",
     logoPath: "/assets/logos/SouthlandRxLogo.svg",
+    animatedCenterPath: "/assets/logos/logo-center.png",
+    animatedTextPath: "/assets/logos/SouthlandRxText.svg",
     iconPath: "/assets/logos/BrightonRxIcon.png",
     storefrontPath: "/southland-storefront.jpeg",
     privacyNoticePath: "/HIPPA-Privacy-Practices-Notice-southland.pdf",
@@ -63,6 +67,8 @@ const pharmacies: Record<PharmacyId, PharmacyConfig> = {
     domain: "brightonrxpharmacy.com",
     emailEndpoint: "https://brightonrxpharmacy.com/api/send-email",
     logoPath: "/assets/logos/BrightonRxLogoVec.svg",
+    animatedCenterPath: "/assets/logos/logo-center.png",
+    animatedTextPath: "/assets/logos/logo-text.png",
     iconPath: "/assets/logos/BrightonRxIcon.png",
     storefrontPath: "/brightonrx-storefront.jpeg",
     privacyNoticePath: "/HIPPA-Privacy-Practices-Notice-brighton.pdf",
@@ -87,6 +93,8 @@ const pharmacies: Record<PharmacyId, PharmacyConfig> = {
     domain: "waynerxdrugs.com",
     emailEndpoint: "https://waynerxdrugs.com/api/send-email",
     logoPath: "/assets/logos/WayneRxLogo.svg",
+    animatedCenterPath: "/assets/logos/logo-center.png",
+    animatedTextPath: "/assets/logos/WayneRxText.svg",
     iconPath: "/assets/logos/BrightonRxIcon.png",
     storefrontPath: "/waynerx-storefront.jpeg",
     privacyNoticePath: "/HIPPA-Privacy-Practices-Notice-wayne.pdf",
