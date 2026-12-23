@@ -6,6 +6,7 @@ import { Title } from "../shared/Title";
 import { phone } from "../../utils/constants";
 import { Link } from "react-router-dom";
 import { darkBlue } from "../../utils/constants";
+import { pharmacy } from "../../config/pharmacies";
 export const FullServices = () => {
   return (
     <section id="services" className="mb-13 mt-15">
@@ -15,8 +16,8 @@ export const FullServices = () => {
             Our services are designed to enhance your quality of life.
           </Title>
           <Paragraph>
-            At Wayne Rx Drugs, we are dedicated to improving the health of the
-            Wayne, Michigan community. Through personalized services, affordable
+            At {pharmacy.name}, we are dedicated to improving the health of the
+            {pharmacy.city}, {pharmacy.state} community. Through personalized services, affordable
             products, and a compassionate staff, we provide the support you need
             to enhance your health and wellness.
           </Paragraph>

@@ -4,15 +4,16 @@ import { Paragraph } from "../components/shared/Paragraph";
 import { Banner } from "../components/elements/Banner";
 import { darkBlue } from "../utils/constants";
 import TransferForm from "../components/forms/TransferForm";
+import { pharmacy } from "../config/pharmacies";
 
 export const Transfer = () => {
   return (
     <>
       <Helmet>
-        <title>Transfer Prescription - Wayne Rx Drugs</title>
+        <title>Transfer Prescription - {pharmacy.name}</title>
         <meta
           name="description"
-          content="Easily transfer your prescription to Wayne Rx Drugs in Wayne, Michigan from another pharmacy. Fill out our simple form and we'll handle the rest."
+          content={`Easily transfer your prescription to ${pharmacy.name} in ${pharmacy.city}, ${pharmacy.state} from another pharmacy. Fill out our simple form and we'll handle the rest.`}
         />
       </Helmet>
       <Banner text="Transfer Prescription" />
@@ -22,7 +23,7 @@ export const Transfer = () => {
             <Paragraph>
               Want to transfer your prescription from another pharmacy to{" "}
               <span style={{ color: darkBlue }} className="font-bold">
-                Wayne Rx Drugs
+                {pharmacy.name}
               </span>
               ? All you will need to do is to request for a transfer of your
               prescriptions by filling out the form provided. We will take care

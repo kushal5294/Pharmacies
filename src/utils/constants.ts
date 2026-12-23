@@ -1,7 +1,12 @@
-export const phone = "(734) 629-4336";
-export const email = "waynerxdrugs@outlook.com";
-export const fax = "(734) 469-5219";
-export const address = "34815 W Michigan Ave, Ste B, Wayne, MI 48184";
+import { pharmacy } from "../config/pharmacies";
+
+export const phone = pharmacy.phone;
+export const email = pharmacy.email;
+export const fax = pharmacy.fax;
+export const address = pharmacy.address;
+export const pharmacyName = pharmacy.name;
+export const city = pharmacy.city;
+export const state = pharmacy.state;
 export const darkBlue = "#175a81";
 export const neutralBlue = "#175a81";
 export const lightBlue = "#1bbcc4";

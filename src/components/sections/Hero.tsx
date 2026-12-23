@@ -3,6 +3,7 @@ import { Container } from "../shared/Container";
 import { Paragraph } from "../shared/Paragraph";
 import { darkBlue } from "../../utils/constants";
 import { red } from "../../utils/constants";
+import { pharmacy } from "../../config/pharmacies";
 
 export const Hero = () => {
   const [isSmall, setIsSmall] = useState(false);
@@ -34,14 +35,14 @@ export const Hero = () => {
                 color: isSmall ? red : undefined,
               }}
             >
-              Wayne Rx Drugs
+              {pharmacy.name}
             </span>
           </h1>
 
           <Paragraph className="mt-5">
             You need a pharmacy that does more than filling your prescriptions.
             You deserve a pharmacy that looks out for you. At our pharmacy in
-            Wayne, Michigan, we operate with your health as our number one
+            {pharmacy.city}, {pharmacy.state}, we operate with your health as our number one
             priority. Browse the rest of our website to learn how we can help
             you.
           </Paragraph>
@@ -65,8 +66,8 @@ export const Hero = () => {
 
           {/* Hero Image on top */}
           <img
-            src="/waynerx-storefront.jpeg"
-            alt="Wayne Rx Drugs Storefront"
+            src={pharmacy.storefrontPath}
+            alt={`${pharmacy.name} storefront`}
             width={2350}
             height={2359}
             className="lg:absolute lg:w-full lg:h-full rounded-3xl object-cover lg:max-h-none object-[center_35%]  z-20"

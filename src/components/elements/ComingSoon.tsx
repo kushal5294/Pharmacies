@@ -1,8 +1,9 @@
 import React from "react";
 import { darkBlue } from "../../utils/constants";
+import { pharmacy } from "../../config/pharmacies";
 
 export const ComingSoon: React.FC = () => {
-  const text = "🎉 Now Open 🎉";
+  const text = `🎉 ${pharmacy.banner ?? "Now Open"} 🎉`;
 
   return (
     <>

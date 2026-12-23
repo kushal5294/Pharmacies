@@ -4,15 +4,16 @@ import { BookingForm } from "../components/forms/BookingForm";
 import { Container } from "../components/shared/Container";
 import { Paragraph } from "../components/shared/Paragraph";
 import { darkBlue } from "../utils/constants";
+import { pharmacy } from "../config/pharmacies";
 
 export const Booking = () => {
   return (
     <>
       <Helmet>
-        <title>Book an Appointment - Wayne Rx Drugs</title>
+        <title>Book an Appointment - {pharmacy.name}</title>
         <meta
           name="description"
-          content="Schedule your vaccination appointment at Wayne Rx in Wayne, Michigan. Use our simple online form to request a date and time that works for you."
+          content={`Schedule your vaccination appointment at ${pharmacy.name} in ${pharmacy.city}, ${pharmacy.state}. Use our simple online form to request a date and time that works for you.`}
         />
       </Helmet>
       <Banner text="Book An Appointment" />
@@ -22,7 +23,7 @@ export const Booking = () => {
             <Paragraph>
               Your health is our priority at{" "}
               <span style={{ color: darkBlue }} className="font-bold">
-                Wayne Rx Drugs
+                {pharmacy.name}
               </span>
               . Please use the form below to request your vaccination
               appointment. After you submit your details, a member of our team

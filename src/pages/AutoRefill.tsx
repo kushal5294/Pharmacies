@@ -4,15 +4,16 @@ import { Paragraph } from "../components/shared/Paragraph";
 import { Banner } from "../components/elements/Banner";
 import { AutoRefillForm } from "../components/forms/AutoRefillForm";
 import { darkBlue } from "../utils/constants";
+import { pharmacy } from "../config/pharmacies";
 
 export const AutoRefill = () => {
   return (
     <>
       <Helmet>
-        <title>Auto Refills - Wayne Rx Drugs</title>
+        <title>Auto Refills - {pharmacy.name}</title>
         <meta
           name="description"
-          content="Set up automatic prescription refills at Wayne Rx Drugs in Wayne, Michigan. Save time and avoid multiple trips to the pharmacy with our convenient auto-refill service."
+          content={`Set up automatic prescription refills at ${pharmacy.name} in ${pharmacy.city}, ${pharmacy.state}. Save time and avoid multiple trips to the pharmacy with our convenient auto-refill service.`}
         />
       </Helmet>
       <Banner text="Auto Refills" />
@@ -22,7 +23,7 @@ export const AutoRefill = () => {
             <Paragraph>
               With{" "}
               <span style={{ color: darkBlue }} className="font-bold">
-                Wayne Rx Drugs
+                {pharmacy.name}
               </span>
               , you can easily have all of your prescriptions refilled at a
               particular time each month. This way, you will no longer have to

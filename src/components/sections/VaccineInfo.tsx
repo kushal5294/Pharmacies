@@ -4,6 +4,7 @@ import { Paragraph } from "../shared/Paragraph";
 import { Title } from "../shared/Title";
 import { phone, darkBlue } from "../../utils/constants";
 import { Link } from "react-router-dom";
+import { pharmacy } from "../../config/pharmacies";
 
 export const VaccineInfo = () => {
   const navigate = useNavigate();
@@ -21,7 +22,7 @@ export const VaccineInfo = () => {
                 Whether you're preparing for travel, safeguarding your health,
                 or keeping up with recommended immunizations,{" "}
                 <span style={{ color: darkBlue }} className="font-bold">
-                  Wayne Rx Drugs
+                  {pharmacy.name}
                 </span>{" "}
                 makes it easy to stay on top of your vaccinations. Visit us
                 today for quick, convenient, and professional vaccine services

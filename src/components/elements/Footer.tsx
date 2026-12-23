@@ -1,9 +1,9 @@
 import React from "react";
 import { Container } from "../shared/Container";
-import logo from "/assets/logos/WayneRxLogo.svg";
 import { navItems } from "./Navbar";
 import { NavItem } from "../shared/NavItem";
 import { red } from "../../utils/constants";
+import { pharmacy } from "../../config/pharmacies";
 
 export const Footer = () => {
   return (
@@ -25,12 +25,12 @@ export const Footer = () => {
         <div className="flex flex-col md:flex-row justify-between items-center">
           <div className="flex flex-col items-center gap-3 mb-4 md:mb-0">
             <img
-              src={logo}
+              src={pharmacy.logoPath}
               className="w-50 lg:w-60"
-              alt="Wayne Rx Drugs Logo"
+              alt={`${pharmacy.name} logo`}
             />
             <div className=" text-base lg:text-base" style={{ color: red }}>
-              © Wayne Rx {new Date().getFullYear()}
+              © {pharmacy.shortName} {new Date().getFullYear()}
             </div>
           </div>
 
@@ -76,7 +76,7 @@ export const Footer = () => {
             >
               {[
                 {
-                  href: "https://waynerxdrugs.com/HIPPA-Privacy-Practices-Notice.pdf",
+                  href: pharmacy.privacyNoticePath,
                   text: "Hippa Privacy Practices Notice",
                 },
               ].map((item, key, arr) => (

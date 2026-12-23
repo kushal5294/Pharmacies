@@ -4,15 +4,16 @@ import { Paragraph } from "../components/shared/Paragraph";
 import { Banner } from "../components/elements/Banner";
 import { darkBlue } from "../utils/constants";
 import ConsultForm from "../components/forms/ConsultForm";
+import { pharmacy } from "../config/pharmacies";
 
 export const Consult = () => {
   return (
     <>
       <Helmet>
-        <title>Talk to a Pharmacist - Wayne Rx Drugs</title>
+        <title>Talk to a Pharmacist - {pharmacy.name}</title>
         <meta
           name="description"
-          content="Have questions about your medication? Schedule a consultation with an expert pharmacist at Wayne Rx in Wayne, Michigan for professional health advice."
+          content={`Have questions about your medication? Schedule a consultation with an expert pharmacist at ${pharmacy.name} in ${pharmacy.city}, ${pharmacy.state} for professional health advice.`}
         />
       </Helmet>
       <Banner text="Talk To Our Pharmacist" />
@@ -24,7 +25,7 @@ export const Consult = () => {
               you want expert advice regarding your concerns, you can turn to
               our pharmacists at{" "}
               <span style={{ color: darkBlue }} className="font-bold">
-                Wayne Rx Drugs
+                {pharmacy.name}
               </span>
               . They are readily available to assist you with your medicine and
               health-related issues. Schedule an appointment by filling out the

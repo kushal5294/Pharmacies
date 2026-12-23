@@ -1,5 +1,6 @@
 import axios from "axios";
 import { useModalStore } from "../store/modalStore";
+import { pharmacy } from "../config/pharmacies";
 
 const buildPayload = (formData: any) => {
   const fd = formData.formData;
@@ -39,7 +40,7 @@ const sendEmail = async (formData: any) => {
   const payload = buildPayload(formData);
 
   try {
-    await axios.post("https://waynerxdrugs.com/api/send-email", payload, {
+    await axios.post(pharmacy.emailEndpoint, payload, {
       headers: { "Content-Type": "application/json" },
     });
 

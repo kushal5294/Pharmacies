@@ -4,15 +4,16 @@ import { Paragraph } from "../components/shared/Paragraph";
 import { Banner } from "../components/elements/Banner";
 import { DeliveryForm } from "../components/forms/DeliveryForm";
 import { darkBlue } from "../utils/constants";
+import { pharmacy } from "../config/pharmacies";
 
 export const Delivery = () => {
   return (
     <>
       <Helmet>
-        <title>Delivery Services - Wayne Rx Drugs</title>
+        <title>Delivery Services - {pharmacy.name}</title>
         <meta
           name="description"
-          content="Get your medications delivered to your doorstep. Wayne Rx offers convenient and reliable prescription delivery services."
+          content={`Get your medications delivered to your doorstep. ${pharmacy.shortName} offers convenient and reliable prescription delivery services.`}
         />
       </Helmet>
       <Banner text="Delivery Services" />
@@ -23,7 +24,7 @@ export const Delivery = () => {
               Don’t have the time to personally pick up your medicines? Not a
               problem! For your convenience,{" "}
               <span style={{ color: darkBlue }} className="font-bold">
-                Wayne Rx Drugs
+                {pharmacy.name}
               </span>{" "}
               can deliver your medications directly to your doorstep. To get
               started, please fill out the form provided.

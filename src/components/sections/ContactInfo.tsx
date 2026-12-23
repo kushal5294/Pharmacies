@@ -2,6 +2,7 @@ import { Container } from "../shared/Container";
 import { Paragraph } from "../shared/Paragraph";
 import { Title } from "../shared/Title";
 import { email, address } from "../../utils/constants";
+import { pharmacy } from "../../config/pharmacies";
 
 export const ContactInfo = () => {
   return (
@@ -58,11 +59,11 @@ export const ContactInfo = () => {
                 </svg>
                 <div>
                   <p>
-                    Call: <a href="tel:7346294336">734-629-4336</a>
+                    Call: <a href={`tel:${pharmacy.phoneDigits}`}>{pharmacy.phone}</a>
                   </p>
 
                   <p>
-                    Fax: <a href="tel:7344695219">734-469-5219</a>
+                    Fax: <a href={`tel:${pharmacy.faxDigits}`}>{pharmacy.fax}</a>
                   </p>
                 </div>
               </div>
@@ -119,12 +120,12 @@ export const ContactInfo = () => {
             {/* Google Map */}
             <div className="relative w-full h-[250px] md:h-[280px] md:col-span-1">
               <iframe
-                src="https://maps.google.com/maps?q=34815+W+Michigan+Ave+Ste+B,+Wayne,+MI+48184&output=embed&z=17"
+                src={pharmacy.mapEmbedUrl}
                 className="w-full h-full rounded-2xl"
                 loading="lazy"
               ></iframe>
               <a
-                href="https://maps.app.goo.gl/kXTa7SfGp5HPwBSd7"
+                href={pharmacy.mapLink}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="absolute inset-0 rounded-2xl"

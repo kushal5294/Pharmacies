@@ -5,7 +5,13 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "dev:southland": "vite --mode southland",
+    "dev:brighton": "vite --mode brighton",
+    "dev:wayne": "vite --mode wayne",
     "build": "tsc -b && vite build",
+    "build:southland": "vite build --mode southland",
+    "build:brighton": "vite build --mode brighton",
+    "build:wayne": "vite build --mode wayne",
     "lint": "eslint . --ext ts,tsx --report-unused-disable-directives --max-warnings 0",
     "preview": "vite preview"
   },

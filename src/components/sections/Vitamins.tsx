@@ -4,6 +4,7 @@ import { Title } from "../shared/Title";
 import { phone } from "../../utils/constants";
 import { Link } from "react-router-dom";
 import { darkBlue } from "../../utils/constants";
+import { pharmacy } from "../../config/pharmacies";
 
 export const Vitamins = () => {
   return (
@@ -17,7 +18,7 @@ export const Vitamins = () => {
               <Paragraph>
                 When the food you eat can't fulfill your needed intake of
                 nutrients, vitamins and supplements can help. At our pharmacy in
-                Wayne, Michigan, we offer a variety of vitamins and supplements
+                {pharmacy.city}, {pharmacy.state}, we offer a variety of vitamins and supplements
                 that can help you boost your health. You can take your pick of
                 quality, budget-friendly products that are suitable for
                 different needs and conditions.

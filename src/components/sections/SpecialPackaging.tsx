@@ -4,6 +4,7 @@ import { Paragraph } from "../shared/Paragraph";
 import { Title } from "../shared/Title";
 import { phone, darkBlue } from "../../utils/constants";
 import { Link } from "react-router-dom";
+import { pharmacy } from "../../config/pharmacies";
 
 export const SpecialPackaging = () => {
   const [showVideo, setShowVideo] = useState(false);
@@ -47,7 +48,7 @@ export const SpecialPackaging = () => {
                 When you are a senior or someone with a medical condition,
                 taking multiple medications becomes a part of life. That’s why{" "}
                 <span style={{ color: darkBlue }} className="font-bold">
-                  Wayne Rx Drugs
+                  {pharmacy.name}
                 </span>{" "}
                 proudly offers{" "}
                 <span style={{ color: darkBlue }} className="font-bold">
@@ -109,7 +110,7 @@ export const SpecialPackaging = () => {
             <div className="h-full flex">
               <img
                 src="assets/logos/dispill-flyer.png"
-                alt="Dispill and Wayne Rx Flyer."
+                alt={`Dispill and ${pharmacy.name} Flyer.`}
                 className="w-full h-full object-contain object-center scale-100"
               />
             </div>
