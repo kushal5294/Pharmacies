@@ -70,6 +70,8 @@ export const Hero = () => {
             alt={`${pharmacy.name} storefront`}
             width={2350}
             height={2359}
+            decoding="async"
+            fetchPriority="high"
             className="lg:absolute lg:w-full lg:h-full rounded-3xl object-cover lg:max-h-none object-[center_35%]  z-20"
           />
         </div>

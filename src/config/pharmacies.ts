@@ -44,7 +44,7 @@ const pharmacies: Record<PharmacyId, PharmacyConfig> = {
     animatedCenterPath: "/assets/logos/logo-center.png",
     animatedTextPath: "/assets/logos/SouthlandRxText.svg",
     iconPath: "/assets/logos/BrightonRxIcon.png",
-    storefrontPath: "/southland-storefront.jpeg",
+    storefrontPath: "/southland-storefront.webp",
     privacyNoticePath: "/HIPPA-Privacy-Practices-Notice-southland.pdf",
     mapEmbedUrl:
       "https://maps.google.com/maps?q=23485+Eureka+Rd,+Taylor,+MI+48184&output=embed&z=17",
@@ -70,7 +70,7 @@ const pharmacies: Record<PharmacyId, PharmacyConfig> = {
     animatedCenterPath: "/assets/logos/logo-center.png",
     animatedTextPath: "/assets/logos/logo-text.png",
     iconPath: "/assets/logos/BrightonRxIcon.png",
-    storefrontPath: "/brightonrx-storefront.jpeg",
+    storefrontPath: "/brightonrx-storefront.webp",
     privacyNoticePath: "/HIPPA-Privacy-Practices-Notice-brighton.pdf",
     mapEmbedUrl:
       "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d11759.247922109671!2d-83.78533797228832!3d42.53804857227368!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88234f8af2baedad%3A0x6e0d996d4397fc78!2s8688%20W%20Grand%20River%20Ave%2C%20Brighton%2C%20MI%2048116!5e0!3m2!1sen!2sus!4v1760290643019!5m2!1sen!2sus",
@@ -96,7 +96,7 @@ const pharmacies: Record<PharmacyId, PharmacyConfig> = {
     animatedCenterPath: "/assets/logos/logo-center.png",
     animatedTextPath: "/assets/logos/WayneRxText.svg",
     iconPath: "/assets/logos/BrightonRxIcon.png",
-    storefrontPath: "/waynerx-storefront.jpeg",
+    storefrontPath: "/waynerx-storefront.webp",
     privacyNoticePath: "/HIPPA-Privacy-Practices-Notice-wayne.pdf",
     mapEmbedUrl:
       "https://maps.google.com/maps?q=34815+W+Michigan+Ave+Ste+B,+Wayne,+MI+48184&output=embed&z=17",
