@@ -2,7 +2,6 @@ npm run dev:southland
 npm run dev:brighton
 npm run dev:wayne
 
-
 npm run build:southland
 npm run build:brighton
 npm run build:wayne
