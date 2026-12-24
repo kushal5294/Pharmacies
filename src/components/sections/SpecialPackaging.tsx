@@ -1,4 +1,5 @@
 import { useState, useEffect } from "react";
+import type { CSSProperties } from "react";
 import { Container } from "../shared/Container";
 import { Paragraph } from "../shared/Paragraph";
 import { Title } from "../shared/Title";
@@ -6,8 +7,32 @@ import { phone, darkBlue } from "../../utils/constants";
 import { Link } from "react-router-dom";
 import { pharmacy } from "../../config/pharmacies";
 
+const flyerLogoPlacementByPharmacy = {
+  brighton: {
+    "--dispill-logo-width": "40%",
+    "--dispill-logo-right": "2%",
+    "--dispill-logo-bottom": "14%",
+  },
+  southland: {
+    "--dispill-logo-width": "43%",
+    "--dispill-logo-right": "0%",
+    "--dispill-logo-bottom": "13%",
+  },
+  wayne: {
+    "--dispill-logo-width": "40%",
+    "--dispill-logo-right": "2%",
+    "--dispill-logo-bottom": "13%",
+  },
+} as const;
+
 export const SpecialPackaging = () => {
   const [showVideo, setShowVideo] = useState(false);
+
+  // Each pharmacy can have its own flyer-logo placement. Percentages keep the
+  // logo attached to the same part of the image at every screen width.
+  const flyerLogoPlacement = flyerLogoPlacementByPharmacy[
+    pharmacy.id
+  ] as CSSProperties;
 
   const handleOverlayClick = (e: React.MouseEvent<HTMLDivElement>) => {
     if ((e.target as HTMLDivElement).id === "video-overlay") {
@@ -107,11 +132,19 @@ export const SpecialPackaging = () => {
 
           {/* RIGHT IMAGE */}
           <div className="w-full lg:w-1/3 hidden lg:block">
-            <div className="h-full flex">
+            <div
+              className="dispill-flyer relative h-full w-full flex"
+              style={flyerLogoPlacement}
+            >
               <img
-                src="assets/logos/dispill-flyer.png"
+                src="/assets/logos/dispill-flyer-base.webp"
                 alt={`Dispill and ${pharmacy.name} Flyer.`}
                 className="brand-box-shadow w-full h-full object-contain object-center scale-100"
+              />
+              <img
+                src={pharmacy.logoPath}
+                alt={`${pharmacy.name} logo`}
+                className="dispill-flyer-logo"
               />
             </div>
           </div>
