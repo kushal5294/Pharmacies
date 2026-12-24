@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "react";
+import { useState } from "react";
 import { pharmacy } from "../../config/pharmacies";
 
 const PhoneIcon = () => (
@@ -37,34 +37,14 @@ const CalendarIcon = () => (
 
 export const MobileActionDock = () => {
   const [directionsOpen, setDirectionsOpen] = useState(false);
-  const dockRef = useRef<HTMLElement>(null);
-  const mapsChoiceRef = useRef<HTMLDivElement>(null);
   const encodedAddress = encodeURIComponent(pharmacy.address);
   const googleMapsUrl = `https://www.google.com/maps/search/?api=1&query=${encodedAddress}`;
   const appleMapsUrl = `https://maps.apple.com/?address=${encodedAddress}`;
-
-  useEffect(() => {
-    if (!directionsOpen) return;
-
-    const closeOnOutsideTap = (event: PointerEvent) => {
-      const target = event.target as Node;
-      const insideDock = dockRef.current?.contains(target);
-      const insideMapsChoice = mapsChoiceRef.current?.contains(target);
-
-      if (!insideDock && !insideMapsChoice) {
-        setDirectionsOpen(false);
-      }
-    };
-
-    document.addEventListener("pointerdown", closeOnOutsideTap);
-    return () => document.removeEventListener("pointerdown", closeOnOutsideTap);
-  }, [directionsOpen]);
 
   return (
     <>
       {directionsOpen && (
         <div
-          ref={mapsChoiceRef}
           className="mobile-maps-choice"
           role="dialog"
           aria-label="Choose maps app"
@@ -109,7 +89,7 @@ export const MobileActionDock = () => {
           </div>
         </div>
       )}
-      <nav ref={dockRef} className="mobile-action-dock lg:hidden" aria-label="Quick actions">
+      <nav className="mobile-action-dock lg:hidden" aria-label="Quick actions">
         <a
         className="mobile-action-link"
         href={`tel:${pharmacy.phoneDigits}`}
