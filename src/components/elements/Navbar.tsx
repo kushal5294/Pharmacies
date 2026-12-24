@@ -143,10 +143,6 @@ export const Navbar = () => {
                     src="/assets/logos/fax.svg"
                     alt="Fax Icon"
                     className="w-5 h-5 align-middle"
-                    style={{
-                      filter:
-                        "invert(14%) sepia(79%) saturate(3781%) hue-rotate(188deg) brightness(93%) contrast(82%)",
-                    }}
                   />
                   <a
                     href={`tel:${fax}`}
@@ -196,10 +192,6 @@ export const Navbar = () => {
                   src="/assets/logos/fax.svg"
                   alt="Fax Icon"
                   className="w-5 h-5 align-middle"
-                  style={{
-                    filter:
-                      "invert(14%) sepia(79%) saturate(3781%) hue-rotate(188deg) brightness(93%) contrast(82%)",
-                  }}
                 />
                   <a
                     href={`tel:${fax}`}
