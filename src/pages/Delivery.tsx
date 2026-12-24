@@ -17,7 +17,7 @@ export const Delivery = () => {
         />
       </Helmet>
       <Banner text="Delivery Services" />
-      <section id="services" className="mb-13 mt-15">
+      <section id="services" className="form-intro-section mb-13 mt-15">
         <Container className="space-y-10 md:space-y-12 -mt-4">
           <div className="text-center mx-auto space-y-4">
             <Paragraph>

@@ -135,6 +135,14 @@ section:not(.hero-section)::after {
   background: rgba(247, 77, 77, 0.40);
 }
 
+/* Intro sections that sit directly below a banner or above a form need a clean
+   seam. Keep the decorative mist out so it cannot paint a delayed line there
+   on mobile. */
+section.form-intro-section::before,
+section.form-intro-section::after {
+  display: none;
+}
+
 .hero-glow {
   animation: hero-glow-breathe 12s ease-in-out infinite alternate;
   will-change: opacity;

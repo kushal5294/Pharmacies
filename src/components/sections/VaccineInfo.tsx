@@ -10,7 +10,7 @@ export const VaccineInfo = () => {
   const navigate = useNavigate();
 
   return (
-    <section id="services" className="mb-13 mt-15">
+    <section id="services" className="form-intro-section mb-13 mt-15">
       <Container className="space-y-10 md:space-y-12 -mt-4">
         <Container className="flex flex-col lg:flex-row gap-10 lg:gap-12 items-stretch">
           {/* LEFT CONTENT */}
