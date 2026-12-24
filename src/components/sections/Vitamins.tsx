@@ -49,7 +49,7 @@ export const Vitamins = () => {
             <img
               src="https://miro.medium.com/v2/resize:fit:1400/1*mTQ4JckiEYeWyYJyTJmNnw.jpeg"
               alt="Assortment of vitamins and supplements."
-              className="w-full h-full object-cover rounded-2xl shadow-lg object-[-10px_center]"
+              className="brand-box-shadow w-full h-full object-cover rounded-2xl object-[-10px_center]"
               // adjust the var above.
             />
           </div>

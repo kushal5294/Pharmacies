@@ -22,7 +22,7 @@ export const ResourceLinks: FC = () => {
             href={url}
             target="_blank"
             rel="noopener noreferrer"
-            className="flex items-center justify-between gap-4 border border-[#175a81] rounded-xl p-5 bg-transparent transition-colors duration-200 hover:bg-[#dbe5e8]"
+            className="brand-box-shadow flex items-center justify-between gap-4 border border-[#175a81] rounded-xl p-5 bg-transparent transition-colors duration-200 hover:bg-[#dbe5e8]"
           >
             <div className="min-w-0">
               <div

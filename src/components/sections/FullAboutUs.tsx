@@ -21,7 +21,7 @@ export const FullAboutUs = () => {
           <div className="w-full md:w-1/3 flex">
             <div
               style={{ backgroundColor: neutralBlue }}
-              className="text-white p-8 rounded-2xl shadow-lg flex-1 flex flex-col justify-center text-center md:text-left"
+              className="brand-box-shadow text-white p-8 rounded-2xl flex-1 flex flex-col justify-center text-center md:text-left"
             >
               <h3 className="text-2xl font-bold mb-4">Our Mission Statement</h3>
               <p className="text-lg leading-relaxed">
@@ -62,7 +62,7 @@ export const FullAboutUs = () => {
         </Container>
 
         <div className="text-center mx-auto space-y-4 max-w-2xl pt-6">
-          <div className="bg-gray-200 border border-[#175a81] p-6 rounded-xl">
+          <div className="brand-box-shadow bg-gray-200 border border-[#175a81] p-6 rounded-xl">
             <Paragraph>
               If you are interested in learning more about our pharmacy in{" "}
               {pharmacy.city}, {pharmacy.state}, you may call us at{" "}

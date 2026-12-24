@@ -103,6 +103,38 @@ body {
   background: rgba(247, 77, 77, 0.35);
 }
 
+/* Smaller section-level color mists keep the beige canvas connected while
+   adding depth behind the main content areas. */
+section:not(.hero-section) {
+  position: relative;
+  isolation: isolate;
+}
+
+section:not(.hero-section)::before,
+section:not(.hero-section)::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  width: 17rem;
+  height: 17rem;
+  border-radius: 9999px;
+  pointer-events: none;
+  filter: blur(52px);
+  opacity: 0.22;
+}
+
+section:not(.hero-section)::before {
+  top: 18%;
+  left: -7rem;
+  background: rgba(23, 90, 129, 0.48);
+}
+
+section:not(.hero-section)::after {
+  right: -6rem;
+  bottom: 12%;
+  background: rgba(247, 77, 77, 0.40);
+}
+
 .hero-glow {
   animation: hero-glow-breathe 12s ease-in-out infinite alternate;
   will-change: opacity;
@@ -144,7 +176,9 @@ body {
 .form-panel {
   background: rgba(247, 246, 242, 0.68) !important;
   border-color: rgba(23, 90, 129, 0.35) !important;
-  box-shadow: 0 14px 32px rgba(91, 72, 48, 0.10);
+  box-shadow:
+    0 16px 34px rgba(23, 90, 129, 0.12),
+    0 6px 16px rgba(247, 77, 77, 0.07);
   backdrop-filter: blur(8px);
 }
 
@@ -169,4 +203,10 @@ body {
 
 .brand-action:hover span {
   color: #ffffff !important;
+}
+
+.brand-box-shadow {
+  box-shadow:
+    0 16px 34px rgba(23, 90, 129, 0.12),
+    0 6px 16px rgba(247, 77, 77, 0.07);
 }

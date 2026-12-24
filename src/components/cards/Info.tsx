@@ -9,8 +9,7 @@ interface InfoProps {
 export const Info = ({ title, description, children }: InfoProps) => {
   return (
     <div
-      className="p-5 sm:p-6 lg:p-8 rounded-3xl border border-box-border bg-box-bg shadow-lg
-                    shadow-box-shadow relative overflow-hidden"
+      className="brand-box-shadow p-5 sm:p-6 lg:p-8 rounded-3xl border border-box-border bg-box-bg relative overflow-hidden"
     >
       <div className="text-heading-1 w-max relative">
         {children}

@@ -10,7 +10,7 @@ export const ContactInfo = () => {
       {" "}
       <Container className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16">
         {/* Left side - Title and content */}
-        <div className="w-full flex flex-col justify-center text-center lg:text-left border border-heading-1 rounded-3xl p-6 md:p-8 bg-transparent shadow-[0_18px_40px_rgba(91,72,48,0.10)] relative overflow-hidden">
+        <div className="brand-box-shadow w-full flex flex-col justify-center text-center lg:text-left border border-heading-1 rounded-3xl p-6 md:p-8 bg-transparent relative overflow-hidden">
           <p className="text-lg text-gray-600">
             Better medicines, better life.
           </p>
@@ -140,7 +140,7 @@ export const ContactInfo = () => {
         <div className="hidden lg:block w-full h-80 sm:h-96 md:h-full min-h-[400px]">
           <img
             src="https://cdn.sanity.io/images/0vv8moc6/drugtopics/1ada8d1ec0a3eae647595989386d73c2046720a5-5673x3782.jpg"
-            className="w-full h-full object-cover rounded-3xl"
+            className="brand-box-shadow w-full h-full object-cover rounded-3xl"
             alt="Pharmacist assisting a customer"
           />
         </div>

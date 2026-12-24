@@ -72,7 +72,7 @@ export const Hero = () => {
             height={2359}
             decoding="async"
             fetchPriority="high"
-            className="lg:absolute lg:w-full lg:h-full rounded-3xl object-cover lg:max-h-none object-[center_35%]  z-20"
+            className="brand-box-shadow lg:absolute lg:w-full lg:h-full rounded-3xl object-cover lg:max-h-none object-[center_35%]  z-20"
           />
         </div>
       </Container>

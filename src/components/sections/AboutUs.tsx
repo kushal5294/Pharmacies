@@ -26,7 +26,7 @@ export const AboutUsComp = () => {
             ></span>
             <img
               src="https://t3.ftcdn.net/jpg/03/46/13/66/360_F_346136609_CY4flRGvi4dA9el5T1Wrq3nuBUYuyWm1.jpg"
-              className="w-full h-full object-cover rounded-3xl shadow-lg relative z-10"
+              className="brand-box-shadow w-full h-full object-cover rounded-3xl relative z-10"
               alt="Image of a happy family."
             />
           </div>

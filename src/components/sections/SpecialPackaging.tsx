@@ -111,7 +111,7 @@ export const SpecialPackaging = () => {
               <img
                 src="assets/logos/dispill-flyer.png"
                 alt={`Dispill and ${pharmacy.name} Flyer.`}
-                className="w-full h-full object-contain object-center scale-100"
+                className="brand-box-shadow w-full h-full object-contain object-center scale-100"
               />
             </div>
           </div>
