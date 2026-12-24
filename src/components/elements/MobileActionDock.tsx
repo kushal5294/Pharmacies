@@ -1,3 +1,4 @@
+import { useEffect, useRef, useState } from "react";
 import { pharmacy } from "../../config/pharmacies";
 
 const PhoneIcon = () => (
@@ -34,33 +35,107 @@ const CalendarIcon = () => (
   </svg>
 );
 
-export const MobileActionDock = () => (
-  <nav className="mobile-action-dock lg:hidden" aria-label="Quick actions">
-    <a
-      className="mobile-action-link"
-      href={`tel:${pharmacy.phoneDigits}`}
-      aria-label={`Call ${pharmacy.name}`}
-    >
-      <PhoneIcon />
-      <span>Call</span>
-    </a>
-    <a
-      className="mobile-action-link"
-      href={pharmacy.mapLink}
-      target="_blank"
-      rel="noreferrer"
-      aria-label={`Get directions to ${pharmacy.name}`}
-    >
-      <DirectionsIcon />
-      <span>Directions</span>
-    </a>
-    <a
-      className="mobile-action-link mobile-action-link-primary"
-      href="/booking"
-      aria-label="Book an appointment"
-    >
-      <CalendarIcon />
-      <span>Book</span>
-    </a>
-  </nav>
-);
+export const MobileActionDock = () => {
+  const [directionsOpen, setDirectionsOpen] = useState(false);
+  const dockRef = useRef<HTMLElement>(null);
+  const mapsChoiceRef = useRef<HTMLDivElement>(null);
+  const encodedAddress = encodeURIComponent(pharmacy.address);
+  const googleMapsUrl = `https://www.google.com/maps/search/?api=1&query=${encodedAddress}`;
+  const appleMapsUrl = `https://maps.apple.com/?address=${encodedAddress}`;
+
+  useEffect(() => {
+    if (!directionsOpen) return;
+
+    const closeOnOutsideTap = (event: PointerEvent) => {
+      const target = event.target as Node;
+      const insideDock = dockRef.current?.contains(target);
+      const insideMapsChoice = mapsChoiceRef.current?.contains(target);
+
+      if (!insideDock && !insideMapsChoice) {
+        setDirectionsOpen(false);
+      }
+    };
+
+    document.addEventListener("pointerdown", closeOnOutsideTap);
+    return () => document.removeEventListener("pointerdown", closeOnOutsideTap);
+  }, [directionsOpen]);
+
+  return (
+    <>
+      {directionsOpen && (
+        <div
+          ref={mapsChoiceRef}
+          className="mobile-maps-choice"
+          role="dialog"
+          aria-label="Choose maps app"
+        >
+          <div className="flex items-start justify-between gap-4">
+            <div>
+              <p className="text-sm font-bold text-[#175a81]">Get directions</p>
+              <p className="mt-1 text-xs text-[#536068]">Choose your maps app</p>
+            </div>
+            <button
+              type="button"
+              className="mobile-maps-close"
+              onClick={() => setDirectionsOpen(false)}
+              aria-label="Close maps options"
+            >
+              ×
+            </button>
+          </div>
+          <div className="mt-3 grid grid-cols-2 gap-2">
+            <a
+              className="mobile-maps-option"
+              href={appleMapsUrl}
+              target="_blank"
+              rel="noreferrer"
+              onClick={() => setDirectionsOpen(false)}
+            >
+              <span className="mobile-maps-option-icon mobile-maps-option-icon-apple" aria-hidden="true"></span>
+              <span>Apple Maps</span>
+            </a>
+            <a
+              className="mobile-maps-option"
+              href={googleMapsUrl}
+              target="_blank"
+              rel="noreferrer"
+              onClick={() => setDirectionsOpen(false)}
+            >
+              <span className="mobile-maps-option-icon mobile-maps-option-icon-google">
+                <DirectionsIcon />
+              </span>
+              <span>Google Maps</span>
+            </a>
+          </div>
+        </div>
+      )}
+      <nav ref={dockRef} className="mobile-action-dock lg:hidden" aria-label="Quick actions">
+        <a
+        className="mobile-action-link"
+        href={`tel:${pharmacy.phoneDigits}`}
+        aria-label={`Call ${pharmacy.name}`}
+        >
+          <PhoneIcon />
+          <span>Call</span>
+        </a>
+        <button
+          className="mobile-action-link"
+          type="button"
+          onClick={() => setDirectionsOpen((open) => !open)}
+          aria-label={`Get directions to ${pharmacy.name}`}
+        >
+          <DirectionsIcon />
+          <span>Directions</span>
+        </button>
+        <a
+          className="mobile-action-link mobile-action-link-primary"
+          href="/booking"
+          aria-label="Book an appointment"
+        >
+          <CalendarIcon />
+          <span>Book</span>
+        </a>
+      </nav>
+    </>
+  );
+};

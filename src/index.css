@@ -93,10 +93,9 @@ body {
   padding-bottom: max(0.4rem, env(safe-area-inset-bottom));
   border: 0;
   border-radius: 1.15rem;
-  background: rgba(247, 246, 242, 0.94);
-  box-shadow:
-    0 10px 24px rgba(23, 90, 129, 0.12),
-    0 3px 8px rgba(247, 77, 77, 0.05);
+  background: rgba(247, 246, 242, 0.42);
+  box-shadow: inset 0 1px rgba(255, 255, 255, 0.58);
+  backdrop-filter: blur(18px) saturate(1.2);
 }
 
 @media (min-width: 1024px) {
@@ -132,6 +131,96 @@ body {
 
 .mobile-action-link-primary:active {
   background: #246b92;
+}
+
+.mobile-maps-choice {
+  position: fixed;
+  right: 0.75rem;
+  bottom: 5.15rem;
+  left: 0.75rem;
+  z-index: 59;
+  isolation: isolate;
+  overflow: hidden;
+  padding: 1.05rem;
+  border: 0;
+  border-radius: 1.35rem;
+  background: rgba(247, 246, 242, 0.42);
+  box-shadow: inset 0 1px rgba(255, 255, 255, 0.58);
+  backdrop-filter: blur(18px) saturate(1.2);
+}
+
+.mobile-maps-choice::before {
+  display: none;
+}
+
+.mobile-maps-choice::after {
+  display: none;
+}
+
+.mobile-maps-close {
+  display: flex;
+  height: 1.75rem;
+  width: 1.75rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  color: #175a81;
+  font-size: 1.25rem;
+  line-height: 1;
+}
+
+.mobile-maps-option {
+  display: flex;
+  min-height: 3.35rem;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  border: 1px solid rgba(255, 255, 255, 0.48);
+  border-radius: 1rem;
+  background: rgba(255, 255, 255, 0.24);
+  color: #175a81;
+  font-size: 0.76rem;
+  font-weight: 700;
+  text-decoration: none;
+  box-shadow:
+    inset 0 1px rgba(255, 255, 255, 0.64),
+    0 4px 10px rgba(23, 90, 129, 0.05);
+  backdrop-filter: blur(8px);
+  transition: background-color 160ms ease, transform 160ms ease;
+}
+
+.mobile-maps-option:first-child {
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.34), rgba(247, 77, 77, 0.08));
+}
+
+.mobile-maps-option:last-child {
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.34), rgba(23, 90, 129, 0.08));
+}
+
+.mobile-maps-option-icon {
+  display: inline-flex;
+  height: 1.4rem;
+  width: 1.4rem;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+}
+
+.mobile-maps-option-icon-apple {
+  background: transparent;
+}
+
+.mobile-maps-option-icon-google {
+  background: transparent;
+}
+
+.mobile-maps-option:active,
+.mobile-maps-close:active {
+  background: rgba(36, 107, 146, 0.16);
+}
+
+.mobile-maps-option:active {
+  transform: scale(0.97);
 }
 
 .hero-section {
