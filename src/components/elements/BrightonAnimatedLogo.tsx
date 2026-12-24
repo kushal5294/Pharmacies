@@ -23,8 +23,8 @@ export const BrightonAnimatedLogo = () => {
     setMounted(true);
   }, []);
 
-  const outerRadius = 33;
-  const bounceRange = 2;
+  const outerRadius = 35;
+  const bounceRange = 3;
   const innerRadius = outerRadius - bounceRange;
   const startAngle = 135;
   const endAngle = 225;
@@ -88,7 +88,7 @@ export const BrightonAnimatedLogo = () => {
                   width: "100%",
                   height: "100%",
                   animation: mounted
-                    ? "brighton-pill-bounce 1.25s ease-in-out infinite"
+                    ? "brighton-pill-bounce 1.5s ease-in-out infinite"
                     : "none",
                   animationDelay: `-${animationPhase}s`,
                   animationFillMode: "both",
