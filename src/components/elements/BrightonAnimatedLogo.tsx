@@ -49,9 +49,7 @@ export const BrightonAnimatedLogo = () => {
       style={{
         contain: "layout",
         width:
-          pharmacy.id === "southland"
-            ? "clamp(13rem, 34vw, 22rem)"
-            : undefined,
+          pharmacy.id === "southland" ? "clamp(13rem, 34vw, 22rem)" : undefined,
       }}
     >
       <style>{`
@@ -157,7 +155,7 @@ export const BrightonAnimatedLogo = () => {
               pharmacy.id === "wayne"
                 ? "translateY(-5px)" // up
                 : pharmacy.id === "southland"
-                  ? "scale(1.15) translateY(-8px)" // larger and slightly up
+                  ? "scale(1.05) translateY(0px)" // larger and slightly up
                   : "translateY(0)",
             transformOrigin: "left center",
           }}
