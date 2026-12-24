@@ -45,12 +45,12 @@ export const BrightonAnimatedLogo = () => {
 
   return (
     <div
-      className="flex items-end w-40 sm:w-58"
+      className="flex items-end w-52 sm:w-72 lg:w-[22rem]"
       style={{
         contain: "layout",
         width:
           pharmacy.id === "southland"
-            ? "clamp(11.5rem, 30vw, 16.5rem)"
+            ? "clamp(13rem, 34vw, 22rem)"
             : undefined,
       }}
     >
@@ -149,9 +149,9 @@ export const BrightonAnimatedLogo = () => {
           style={{
             maxHeight:
               pharmacy.id === "wayne"
-                ? "3rem"
+                ? "4.5rem"
                 : pharmacy.id === "southland"
-                  ? "3rem"
+                  ? "5rem"
                   : "12rem",
             transform:
               pharmacy.id === "wayne"
