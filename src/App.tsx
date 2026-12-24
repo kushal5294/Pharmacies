@@ -17,6 +17,7 @@ import { ContactInfo } from "./components/sections/ContactInfo";
 import { StatusModal } from "./components/shared/StatusModal";
 import { Resources } from "./pages/Resources";
 import { Vaccines } from "./pages/Vaccines";
+import { MobileActionDock } from "./components/elements/MobileActionDock";
 
 function App() {
   return (
@@ -46,6 +47,7 @@ function App() {
       <ContactInfo />
       <Footer />
       <StatusModal />
+      <MobileActionDock />
     </div>
   );
 }

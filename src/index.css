@@ -74,6 +74,66 @@ body {
   z-index: 1;
 }
 
+@media (max-width: 1023px) {
+  #root {
+    padding-bottom: 5.8rem;
+  }
+}
+
+.mobile-action-dock {
+  position: fixed;
+  right: 0.75rem;
+  bottom: 0.75rem;
+  left: 0.75rem;
+  z-index: 60;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.35rem;
+  padding: 0.4rem;
+  padding-bottom: max(0.4rem, env(safe-area-inset-bottom));
+  border: 0;
+  border-radius: 1.15rem;
+  background: rgba(247, 246, 242, 0.94);
+  box-shadow:
+    0 10px 24px rgba(23, 90, 129, 0.12),
+    0 3px 8px rgba(247, 77, 77, 0.05);
+}
+
+@media (min-width: 1024px) {
+  .mobile-action-dock {
+    display: none;
+  }
+}
+
+.mobile-action-link {
+  display: flex;
+  min-height: 3.2rem;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  border-radius: 0.85rem;
+  color: #175a81;
+  font-size: 0.76rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background-color 160ms ease, color 160ms ease, transform 160ms ease;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.mobile-action-link:active {
+  transform: scale(0.96);
+  background: rgba(36, 107, 146, 0.12);
+}
+
+.mobile-action-link-primary {
+  background: #175a81;
+  color: #ffffff;
+}
+
+.mobile-action-link-primary:active {
+  background: #246b92;
+}
+
 .hero-section {
   isolation: isolate;
 }

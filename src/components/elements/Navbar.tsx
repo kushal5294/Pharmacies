@@ -33,11 +33,13 @@ export const Navbar = () => {
 
             {/* Dropdown for small/medium */}
             <div className="lg:hidden relative mt-4">
-              <button
-                onClick={() => setDropdownOpen(!dropdownOpen)}
-                style={{ color: darkBlue, borderColor: darkBlue }}
-                className="flex items-center gap-2 px-3 py-2 border rounded-md"
-              >
+                <button
+                  onClick={() => setDropdownOpen(!dropdownOpen)}
+                  style={{ color: darkBlue, borderColor: darkBlue }}
+                  className="flex min-h-11 min-w-11 items-center justify-center gap-2 rounded-xl border px-3 py-2 transition-colors active:bg-[#dbe5e8]"
+                  aria-expanded={dropdownOpen}
+                  aria-label={dropdownOpen ? "Close menu" : "Open menu"}
+                >
                 {/* Hamburger icon */}
                 <span className="flex flex-col justify-between w-5 h-4">
                   <span className="block h-0.5 bg-current rounded"></span>
@@ -49,7 +51,7 @@ export const Navbar = () => {
               {dropdownOpen && (
                 <ul
                   style={{ backgroundColor: darkBlue }}
-                  className="absolute right-0 mt-2 w-40 rounded-md shadow-lg overflow-hidden z-50"
+                  className="absolute right-0 mt-3 w-56 overflow-hidden rounded-2xl border border-white/30 shadow-lg z-50"
                 >
                   {navItems.map((item, key) => (
                     <li
@@ -58,11 +60,11 @@ export const Navbar = () => {
                         key === navItems.length - 1
                           ? "border-transparent"
                           : "border-white"
-                      } hover:bg-[#114d6e]`}
+                      } hover:bg-[#246b92] active:bg-[#246b92]`}
                     >
                       <a
                         href={item.href}
-                        className="block px-4 py-2 whitespace-nowrap text-white"
+                        className="block px-5 py-3.5 whitespace-nowrap text-white"
                         onClick={() => setDropdownOpen(false)}
                       >
                         {item.text}
