@@ -82,7 +82,7 @@ export const MobileActionDock = () => {
               onClick={() => setDirectionsOpen(false)}
             >
               <span className="mobile-maps-option-icon mobile-maps-option-icon-google">
-                <DirectionsIcon />
+                <span className="google-g-mark" aria-hidden="true">G</span>
               </span>
               <span>Google Maps</span>
             </a>
