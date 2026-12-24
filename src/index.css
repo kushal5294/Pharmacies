@@ -441,10 +441,10 @@ section.form-intro-section::after {
 
   .contact-phone-fax-group {
     grid-column: 1 / -1;
-    display: grid;
-    grid-template-columns: max-content max-content;
-    column-gap: clamp(0.3rem, 3vw, 0.9rem);
-    justify-content: start;
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    width: 100%;
   }
 
   .contact-phone-fax-item {
