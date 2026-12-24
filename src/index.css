@@ -402,6 +402,93 @@ section.form-intro-section::after {
     0 6px 16px rgba(247, 77, 77, 0.07);
 }
 
+.contact-phone-fax-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.contact-phone-fax-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.contact-fax-icon {
+  display: inline-block;
+  background-color: #35434a;
+  -webkit-mask: url("/assets/logos/fax.svg") center / contain no-repeat;
+  mask: url("/assets/logos/fax.svg") center / contain no-repeat;
+}
+
+/* Keep phone and tablet contact details compact; preserve the two-column desktop card. */
+@media (max-width: 1023px) {
+  .contact-info-layout {
+    margin-top: 2rem;
+  }
+
+  .contact-details-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 0.9rem;
+    row-gap: 1.1rem;
+  }
+
+  .contact-details-grid > div:nth-child(1),
+  .contact-details-grid > div:nth-child(3),
+  .contact-details-grid > div:nth-child(4) {
+    grid-column: 1 / -1;
+  }
+
+  .contact-phone-fax-group {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: max-content max-content;
+    column-gap: clamp(0.3rem, 3vw, 0.9rem);
+    justify-content: start;
+  }
+
+  .contact-phone-fax-item {
+    display: flex;
+    min-width: 0;
+    gap: 0.55rem;
+    align-items: center;
+  }
+
+  .contact-phone-fax-item > svg,
+  .contact-phone-fax-item > img,
+  .contact-phone-fax-item > span {
+    width: 1.5rem;
+    height: 1.5rem;
+  }
+
+  .contact-phone-fax-item p {
+    white-space: nowrap;
+    line-height: 1.15;
+  }
+
+  .contact-details-grid > div {
+    flex-direction: row;
+    align-items: center;
+    gap: 0.65rem;
+    text-align: left;
+  }
+
+  .contact-details-grid > div > svg {
+    width: 1.5rem;
+    height: 1.5rem;
+  }
+
+  .contact-details-grid > div:nth-child(3) a {
+    overflow-wrap: anywhere;
+  }
+
+  .contact-hours-list {
+    max-width: none;
+    flex: 1;
+    font-size: 0.75rem;
+  }
+}
+
 /* Dispill flyer logo placement. Adjust the CSS variables in SpecialPackaging
    when the logo needs to move while keeping its relative image position. */
 .dispill-flyer-logo {

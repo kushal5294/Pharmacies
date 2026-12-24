@@ -6,7 +6,10 @@ import { pharmacy } from "../../config/pharmacies";
 
 export const ContactInfo = () => {
   return (
-    <section id="contact-info" className="contact-section py-4 md:py-12 -mt-8 mb-8 lg:mb-0">
+    <section
+      id="contact-info"
+      className="contact-section py-4 md:py-12 -mt-8 mb-8 lg:mb-0"
+    >
       {" "}
       <Container className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16">
         {/* Left side - Title and content */}
@@ -20,9 +23,9 @@ export const ContactInfo = () => {
             feedback, inquiries, and suggestions.
           </Paragraph>
 
-          <div className="mt-12 grid grid-cols-1 md:grid-cols-2 gap-8 md:items-center text-sm">
+          <div className="contact-info-layout mt-12 grid grid-cols-1 md:grid-cols-2 gap-8 md:items-center text-sm">
             {/* Address */}
-            <div className="grid grid-cols-2 text-xs md:text-sm md:grid-cols-1 gap-6 md:col-span-1 w-full">
+            <div className="contact-details-grid grid grid-cols-1 text-xs md:text-sm gap-6 md:col-span-1 w-full">
               <div className="flex flex-col items-center text-center md:flex-row md:items-center md:text-left gap-4">
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
@@ -45,25 +48,31 @@ export const ContactInfo = () => {
               </div>
 
               {/* Phone + Fax */}
-              <div className="flex flex-col items-center text-center md:flex-row md:items-center md:text-left gap-4">
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="1.5"
-                  strokeLinecap="round"
-                  className="w-8 h-8 text-primary flex-shrink-0"
-                >
-                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
-                </svg>
-                <div>
+              <div className="contact-phone-fax-group">
+                <div className="contact-phone-fax-item">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="1.5"
+                    strokeLinecap="round"
+                    className="w-8 h-8 text-primary flex-shrink-0"
+                  >
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                  </svg>
                   <p>
-                    Call: <a href={`tel:${pharmacy.phoneDigits}`}>{pharmacy.phone}</a>
+                    <a href={`tel:${pharmacy.phoneDigits}`}>{pharmacy.phone}</a>
                   </p>
-
+                </div>
+                <div className="contact-phone-fax-item">
+                  <span
+                    className="contact-fax-icon w-8 h-8 flex-shrink-0"
+                    role="img"
+                    aria-label="Fax"
+                  />
                   <p>
-                    Fax: <a href={`tel:${pharmacy.faxDigits}`}>{pharmacy.fax}</a>
+                    <a href={`tel:${pharmacy.faxDigits}`}>{pharmacy.fax}</a>
                   </p>
                 </div>
               </div>
@@ -108,11 +117,23 @@ export const ContactInfo = () => {
                     d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z"
                   />
                 </svg>
-                <div>
-                  <p>MTu: 8:30 AM - 5:00 PM</p>
-                  <p>WTh: 8:30 AM - 4:30 PM</p>
-                  <p>Fri: 8:30 AM - 3:30 PM</p>
-                  <p>Weekend: Closed</p>
+                <div className="contact-hours-list w-full max-w-xs">
+                  <p className="flex justify-between gap-4">
+                    <span>MTu:</span>
+                    <span>8:30 AM - 5:00 PM</span>
+                  </p>
+                  <p className="flex justify-between gap-4">
+                    <span>WTh:</span>
+                    <span>8:30 AM - 4:30 PM</span>
+                  </p>
+                  <p className="flex justify-between gap-4">
+                    <span>Fri:</span>
+                    <span>8:30 AM - 3:30 PM</span>
+                  </p>
+                  <p className="flex justify-between gap-4">
+                    <span>Weekend:</span>
+                    <span>Closed</span>
+                  </p>
                 </div>
               </div>
             </div>
