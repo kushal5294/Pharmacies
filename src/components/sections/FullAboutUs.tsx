@@ -39,9 +39,9 @@ export const FullAboutUs = () => {
             <div className="space-y-4">
               <Paragraph>
                 We were established to promote the health of our community in{" "}
-                {pharmacy.city}, {pharmacy.state}. We are dedicated to ensuring that each person
-                we serve is satisfactorily given the services and products
-                needed to attain an optimal level of wellness.
+                {pharmacy.city}, {pharmacy.state}. We are dedicated to ensuring
+                that each person we serve is satisfactorily given the services
+                and products needed to attain an optimal level of wellness.
               </Paragraph>
 
               <Paragraph>
@@ -61,7 +61,7 @@ export const FullAboutUs = () => {
           </div>
         </Container>
 
-        <div className="text-center mx-auto space-y-4 max-w-2xl pt-6">
+        <div className="text-center mx-auto space-y-4 max-w-2xl pt-0 md:pt-5">
           <div className="brand-box-shadow bg-gray-200 border border-[#175a81] p-6 rounded-xl">
             <Paragraph>
               If you are interested in learning more about our pharmacy in{" "}
