@@ -8,7 +8,7 @@ import { pharmacy } from "../../config/pharmacies";
 
 export const Vitamins = () => {
   return (
-    <section id="services" className="mb-13 mt-15">
+    <section id="services" className="vitamins-section mb-13 mt-15">
       <Container className="space-y-10 md:space-y-12 -mt-4">
         <Container className="flex flex-col lg:flex-row gap-10 lg:gap-12">
           <div className="w-full lg:w-2/3 flex flex-col space-y-6 text-center md:text-left">

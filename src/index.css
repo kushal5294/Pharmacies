@@ -326,6 +326,11 @@ section.form-intro-section::after {
   display: none;
 }
 
+.vitamins-section::before,
+.vitamins-section::after {
+  display: none;
+}
+
 .hero-glow {
   animation: hero-glow-breathe 12s ease-in-out infinite alternate;
   will-change: opacity;
