@@ -91,7 +91,7 @@ export const MobileActionDock = () => {
       )}
       <nav className="mobile-action-dock lg:hidden" aria-label="Quick actions">
         <a
-        className="mobile-action-link"
+        className="mobile-action-link mobile-action-link-primary"
         href={`tel:${pharmacy.phoneDigits}`}
         aria-label={`Call ${pharmacy.name}`}
         >
@@ -108,7 +108,7 @@ export const MobileActionDock = () => {
           <span>Directions</span>
         </button>
         <a
-          className="mobile-action-link mobile-action-link-primary"
+          className="mobile-action-link"
           href="/booking"
           aria-label="Book an appointment"
         >

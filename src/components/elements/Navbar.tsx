@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Container } from "../shared/Container";
 import { AnimatedLogo } from "./AnimatedLogo";
 import { NavItem } from "../shared/NavItem";
@@ -16,6 +16,22 @@ export const navItems = [
 
 export const Navbar = () => {
   const [dropdownOpen, setDropdownOpen] = useState(false);
+  const mobileMenuRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    if (!dropdownOpen) return;
+
+    const handleOutsideClick = (event: MouseEvent) => {
+      if (!mobileMenuRef.current?.contains(event.target as Node)) {
+        setDropdownOpen(false);
+      }
+    };
+
+    document.addEventListener("click", handleOutsideClick);
+    return () => {
+      document.removeEventListener("click", handleOutsideClick);
+    };
+  }, [dropdownOpen]);
 
   return (
     <header className="z-50 py-6 bg-transparent" style={{ color: darkBlue }}>
@@ -32,7 +48,7 @@ export const Navbar = () => {
             </a>
 
             {/* Dropdown for small/medium */}
-            <div className="lg:hidden relative mt-4">
+            <div ref={mobileMenuRef} className="lg:hidden relative mt-4">
                 <button
                   onClick={() => setDropdownOpen(!dropdownOpen)}
                   className="mobile-nav-toggle flex min-h-11 min-w-11 items-center justify-center gap-2 rounded-xl px-3 py-2"
