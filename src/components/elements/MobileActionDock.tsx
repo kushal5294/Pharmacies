@@ -28,10 +28,10 @@ const DirectionsIcon = () => (
   </svg>
 );
 
-const CalendarIcon = () => (
+const MessageIcon = () => (
   <svg viewBox="0 0 24 24" aria-hidden="true" className="h-5 w-5">
-    <rect x="3" y="4.5" width="18" height="16" rx="2" fill="none" stroke="currentColor" strokeWidth="2" />
-    <path d="M16 3v3M8 3v3M3 9h18" fill="none" stroke="currentColor" strokeLinecap="round" strokeWidth="2" />
+    <rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" strokeWidth="2" />
+    <path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" />
   </svg>
 );
 
@@ -131,11 +131,11 @@ export const MobileActionDock = () => {
         </button>
         <a
           className="mobile-action-link"
-          href="/booking"
-          aria-label="Book an appointment"
+          href="/contact-us"
+          aria-label="Contact us"
         >
-          <CalendarIcon />
-          <span>Book</span>
+          <MessageIcon />
+          <span>Contact</span>
         </a>
       </nav>
     </>
