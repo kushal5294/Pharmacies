@@ -472,6 +472,11 @@ section.form-intro-section::after {
   display: none;
 }
 
+.contact-section::before,
+.contact-section::after {
+  display: none;
+}
+
 .vitamins-section::before,
 .vitamins-section::after {
   display: none;
