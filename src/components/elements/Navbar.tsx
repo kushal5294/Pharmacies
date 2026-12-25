@@ -35,8 +35,7 @@ export const Navbar = () => {
             <div className="lg:hidden relative mt-4">
                 <button
                   onClick={() => setDropdownOpen(!dropdownOpen)}
-                  style={{ color: darkBlue, borderColor: darkBlue }}
-                  className="flex min-h-11 min-w-11 items-center justify-center gap-2 rounded-xl border px-3 py-2 transition-colors active:bg-[#dbe5e8]"
+                  className="mobile-nav-toggle flex min-h-11 min-w-11 items-center justify-center gap-2 rounded-xl px-3 py-2"
                   aria-expanded={dropdownOpen}
                   aria-label={dropdownOpen ? "Close menu" : "Open menu"}
                 >
@@ -50,21 +49,16 @@ export const Navbar = () => {
 
               {dropdownOpen && (
                 <ul
-                  style={{ backgroundColor: darkBlue }}
-                  className="absolute right-0 mt-3 w-56 overflow-hidden rounded-2xl border border-white/30 shadow-lg z-50"
+                  className="mobile-nav-menu absolute right-0 mt-3 w-56 overflow-hidden rounded-2xl z-50"
                 >
                   {navItems.map((item, key) => (
                     <li
                       key={key}
-                      className={`border-b ${
-                        key === navItems.length - 1
-                          ? "border-transparent"
-                          : "border-white"
-                      } hover:bg-[#246b92] active:bg-[#246b92]`}
+                      className="mobile-nav-item"
                     >
                       <a
                         href={item.href}
-                        className="block px-5 py-3.5 whitespace-nowrap text-white"
+                        className="block px-5 py-3.5 whitespace-nowrap"
                         onClick={() => setDropdownOpen(false)}
                       >
                         {item.text}
