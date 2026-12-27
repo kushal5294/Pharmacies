@@ -84,7 +84,7 @@ export const LongTermCare = () => {
         <Container className="space-y-12 md:space-y-16">
           <section className="grid items-center gap-10 lg:grid-cols-[1.05fr_0.95fr] lg:gap-16">
             <div className="space-y-6 text-center lg:text-left">
-              <p className="text-sm font-bold uppercase tracking-[0.18em] text-[#f74d4d]">
+              <p className="section-kicker">
                 Support for residents, caregivers, and facilities
               </p>
               <Title>Medication support that makes daily care easier.</Title>
@@ -164,7 +164,7 @@ export const LongTermCare = () => {
 
           <section className="grid gap-8 lg:grid-cols-[0.8fr_1.2fr] lg:items-center">
             <div className="space-y-4">
-              <p className="text-sm font-bold uppercase tracking-[0.18em] text-[#f74d4d]">
+              <p className="section-kicker">
                 Built around real routines
               </p>
               <Title>Who we work with</Title>
