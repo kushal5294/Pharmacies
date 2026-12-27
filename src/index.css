@@ -561,11 +561,7 @@ section.form-intro-section::after {
 .section-kicker {
   display: inline-flex;
   align-items: center;
-  border: 1px solid rgba(247, 77, 77, 0.28);
-  border-radius: 9999px;
-  background: rgba(255, 248, 247, 0.86);
-  padding: 0.35rem 0.75rem;
-  color: #b73838;
+  color: #175a81;
   font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.18em;

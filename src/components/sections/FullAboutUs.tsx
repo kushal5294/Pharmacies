@@ -64,7 +64,7 @@ export const FullAboutUs = () => {
           </div>
         </section>
 
-        <section className="grid gap-8 lg:grid-cols-[0.75fr_1.25fr] lg:gap-16">
+        <section className="grid gap-8 lg:grid-cols-[0.75fr_1.25fr] lg:items-center lg:gap-16">
           <div className="space-y-4">
             <p className="section-kicker">
               How we show up
