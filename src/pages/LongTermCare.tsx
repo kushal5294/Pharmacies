@@ -111,7 +111,7 @@ export const LongTermCare = () => {
               </div>
             </div>
 
-            <div className="card-hover brand-box-shadow relative overflow-hidden rounded-3xl border border-[#175a81]/25 bg-[#f7f6f2]/70 p-6 sm:p-8">
+            <div className="card-hover brand-box-shadow relative hidden overflow-hidden rounded-3xl border border-[#175a81]/25 bg-[#f7f6f2]/70 p-6 sm:p-8 lg:block">
               <div className="absolute -right-12 -top-12 h-40 w-40 rounded-full bg-[#f74d4d]/15 blur-2xl" />
               <div className="absolute -bottom-16 -left-12 h-44 w-44 rounded-full bg-[#175a81]/15 blur-2xl" />
               <div className="relative space-y-5">
@@ -140,7 +140,7 @@ export const LongTermCare = () => {
           <section className="page-reveal page-reveal-delay-1 space-y-7">
             <div className="mx-auto max-w-3xl space-y-3 text-center">
               <Title>What we can help with</Title>
-              <Paragraph>
+              <Paragraph className="hidden lg:block">
                 Every care setting has its own routine. We will learn what your
                 residents, clients, or family member need and explain the
                 options that fit.
@@ -168,7 +168,7 @@ export const LongTermCare = () => {
                 Built around real routines
               </p>
               <Title>Who we work with</Title>
-              <Paragraph>
+              <Paragraph className="hidden lg:block">
                 Whether you are coordinating care for one person or supporting
                 a larger setting, our goal is the same: make the medication
                 routine clearer and easier to keep up with.

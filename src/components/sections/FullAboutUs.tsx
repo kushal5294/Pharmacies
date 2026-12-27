@@ -56,7 +56,7 @@ export const FullAboutUs = () => {
               That means taking time to listen, answer questions, and help you
               feel confident about the medicines you take.
             </Paragraph>
-            <Paragraph className="mt-5">
+            <Paragraph className="mt-5 hidden lg:block">
               Your prescriptions are part of your daily routine. Our job is to
               make the pharmacy side feel easier, more familiar, and less
               stressful.
@@ -70,7 +70,7 @@ export const FullAboutUs = () => {
               How we show up
             </p>
             <Title>Small things make a difference.</Title>
-            <Paragraph>
+            <Paragraph className="hidden lg:block">
               Good pharmacy care is not only about getting a prescription
               filled. It is also about having someone available when you need
               an explanation or a little help sorting out what comes next.
