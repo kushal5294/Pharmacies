@@ -20,8 +20,11 @@ export const Marquee = ({
   ariaLabel,
   minimumItemsPerTrack = 12,
 }: MarqueeProps) => {
+  const minimumTrackItems = Math.max(items.length, minimumItemsPerTrack);
+  const trackItemCount =
+    Math.ceil(minimumTrackItems / items.length) * items.length;
   const trackItems = Array.from(
-    { length: Math.max(items.length, minimumItemsPerTrack) },
+    { length: trackItemCount },
     (_, index) => items[index % items.length],
   );
 
