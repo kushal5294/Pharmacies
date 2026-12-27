@@ -592,6 +592,15 @@ section.form-intro-section::after {
     0 8px 18px rgba(247, 77, 77, 0.08);
 }
 
+.icon-hover-card svg {
+  transition: transform 220ms ease;
+  transform-origin: center;
+}
+
+.icon-hover-card svg:hover {
+  transform: scale(1.1);
+}
+
 .card-reveal-up,
 .card-reveal-left,
 .card-reveal-right {
