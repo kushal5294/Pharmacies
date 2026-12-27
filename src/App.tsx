@@ -21,7 +21,7 @@ import { Vaccines } from "./pages/Vaccines";
 import { MobileActionDock } from "./components/elements/MobileActionDock";
 import { LongTermCare } from "./pages/LongTermCare";
 
-const formPaths = new Set([
+const scrollToTopPaths = new Set([
   "/booking",
   "/contact-us",
   "/refill",
@@ -30,6 +30,9 @@ const formPaths = new Set([
   "/deliver",
   "/talk-to-our-pharmacist",
   "/long-term-care",
+  "/special-packaging",
+  "/vitamins-and-supplements",
+  "/services",
 ]);
 
 function ScrollToTop() {
@@ -56,8 +59,8 @@ function ScrollToTop() {
     previousPathname.current = pathname;
 
     window.history.scrollRestoration = "manual";
-    if (!formPaths.has(pathname)) return;
-    window.scrollTo(0, 0);
+    if (!scrollToTopPaths.has(pathname)) return;
+    window.scrollTo({ top: 0, left: 0, behavior: "smooth" });
   }, [pathname]);
 
   return null;
