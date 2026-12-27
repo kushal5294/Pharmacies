@@ -9,7 +9,12 @@ export const SellingPoint = () => {
           <span className="inline-block px-8 text-lg font-bold uppercase lg:px-16">
             Price Match
           </span>
-          <img src="/assets/logos/cash.svg" alt="" aria-hidden="true" className="h-8 w-8" />
+          <img
+            src="/assets/logos/cash.svg"
+            alt=""
+            aria-hidden="true"
+            className="h-8 w-8"
+          />
         </>
       ),
     },
@@ -34,7 +39,7 @@ export const SellingPoint = () => {
   return (
     <Marquee
       items={sellingPoints}
-      duration="300s"
+      duration="450s"
       minimumItemsPerTrack={25}
       className="relative left-1/2 mb-15 w-screen -translate-x-1/2 bg-[#175a81] py-3 text-white"
       ariaLabel="Price match and free delivery"
