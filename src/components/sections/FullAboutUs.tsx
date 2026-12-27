@@ -51,7 +51,7 @@ export const FullAboutUs = () => {
             </p>
             <div className="mt-8 h-1 w-16 rounded-full bg-[#f74d4d]" />
           </div>
-          <div className="bg-[#f7f6f2]/75 p-8 sm:p-10 lg:p-12">
+          <div className="flex flex-col justify-center bg-[#f7f6f2]/75 p-8 sm:p-10 lg:p-12">
             <Paragraph>
               That means taking time to listen, answer questions, and help you
               feel confident about the medicines you take.
