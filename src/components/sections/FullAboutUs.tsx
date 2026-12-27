@@ -95,7 +95,16 @@ export const FullAboutUs = () => {
         <section className="page-reveal page-reveal-delay-2 flex flex-col items-center justify-between gap-5 rounded-2xl border border-[#175a81]/25 bg-[#f7f6f2]/60 p-6 text-center sm:flex-row sm:text-left">
           <div>
             <h2 className="text-xl font-bold text-heading-2">Have a question for our pharmacy?</h2>
-            <p className="mt-1 text-heading-3">Call {phone} or send us a message.</p>
+            <p className="mt-1 text-heading-3">
+              Call{" "}
+              <a
+                href={`tel:${phone}`}
+                className="font-bold text-[#175a81] hover:underline"
+              >
+                {phone}
+              </a>{" "}
+              or send us a message.
+            </p>
           </div>
           <Link
             to="/contact-us"

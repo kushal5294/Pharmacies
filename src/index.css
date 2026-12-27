@@ -596,7 +596,7 @@ section.form-intro-section::after {
 .card-reveal-left,
 .card-reveal-right {
   animation-duration: 620ms;
-  animation-fill-mode: both;
+  animation-fill-mode: backwards;
   animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
@@ -614,7 +614,7 @@ section.form-intro-section::after {
 
 .card-reveal-services {
   animation-duration: 620ms;
-  animation-fill-mode: both;
+  animation-fill-mode: backwards;
   animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
