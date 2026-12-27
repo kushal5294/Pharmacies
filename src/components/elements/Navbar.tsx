@@ -5,6 +5,7 @@ import { NavItem } from "../shared/NavItem";
 import { phone, email, fax } from "../../utils/constants";
 import { darkBlue } from "../../utils/constants";
 import { navItems } from "../../utils/navItems";
+import { Link } from "react-router-dom";
 
 export const Navbar = () => {
   const [dropdownOpen, setDropdownOpen] = useState(false);
@@ -32,12 +33,12 @@ export const Navbar = () => {
           {/* --- Top Row: Logo + Dropdown / Nav Links --- */}
           <div className="w-full flex justify-between items-center mb-4 lg:mb-0">
             {/* Logo */}
-            <a
-              href="/"
+            <Link
+              to="/"
               className="flex-shrink-0 flex items-center leading-none"
             >
               <AnimatedLogo />
-            </a>
+            </Link>
 
             {/* Dropdown for small/medium */}
             <div ref={mobileMenuRef} className="lg:hidden relative mt-4">
@@ -64,13 +65,13 @@ export const Navbar = () => {
                       key={key}
                       className="mobile-nav-item"
                     >
-                      <a
-                        href={item.href}
+                      <Link
+                        to={item.href}
                         className="block px-5 py-3.5 whitespace-nowrap"
                         onClick={() => setDropdownOpen(false)}
                       >
                         {item.text}
-                      </a>
+                      </Link>
                     </li>
                   ))}
                 </ul>
@@ -78,9 +79,9 @@ export const Navbar = () => {
             </div>
 
             {/* Nav Links + Contact Info for large screens */}
-            <div className="hidden lg:flex flex-col ml-auto justify-start gap-1 mt-6">
+            <div className="hidden lg:flex flex-col items-end ml-auto justify-start gap-1 mt-6">
               {/* Nav Links */}
-              <ul className="flex flex-row items-center justify-end text-base list-none">
+              <ul className="flex w-full flex-row items-center justify-end text-base list-none">
                 {navItems.map((item, key) => (
                   <li
                     key={key}
@@ -93,7 +94,7 @@ export const Navbar = () => {
 
               {/* Contact Info in the same container, row below links */}
               <div
-                className="flex flex-row items-center gap-4 text-lg"
+                className="flex w-full flex-row items-center justify-end gap-4 text-lg"
                 style={{ color: darkBlue }}
               >
                 {/* Email */}

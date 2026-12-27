@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { pharmacy } from "../../config/pharmacies";
+import { Link } from "react-router-dom";
 
 const PhoneIcon = () => (
   <svg viewBox="0 0 24 24" aria-hidden="true" className="h-5 w-5">
@@ -129,14 +130,14 @@ export const MobileActionDock = () => {
           <DirectionsIcon />
           <span>Directions</span>
         </button>
-        <a
+        <Link
           className="mobile-action-link"
-          href="/contact-us"
+          to="/contact-us"
           aria-label="Contact us"
         >
           <MessageIcon />
           <span>Contact</span>
-        </a>
+        </Link>
       </nav>
     </>
   );

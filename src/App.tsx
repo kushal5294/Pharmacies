@@ -1,4 +1,5 @@
-import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { BrowserRouter, Routes, Route, useLocation } from "react-router-dom";
+import { useLayoutEffect } from "react";
 import { Home } from "./pages/Home";
 import { Booking } from "./pages/Booking";
 import { AboutUs } from "./pages/AboutUs";
@@ -20,11 +21,22 @@ import { Vaccines } from "./pages/Vaccines";
 import { MobileActionDock } from "./components/elements/MobileActionDock";
 import { LongTermCare } from "./pages/LongTermCare";
 
+function ScrollToTop() {
+  const { pathname } = useLocation();
+
+  useLayoutEffect(() => {
+    window.scrollTo(0, 0);
+  }, [pathname]);
+
+  return null;
+}
+
 function App() {
   return (
-    <div>
-      <Navbar />
-      <BrowserRouter>
+    <BrowserRouter>
+      <ScrollToTop />
+      <div>
+        <Navbar />
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/booking" element={<Booking />} />
@@ -45,12 +57,12 @@ function App() {
           <Route path="/resources" element={<Resources />} />
           <Route path="/vaccines" element={<Vaccines />} />
         </Routes>
-      </BrowserRouter>
-      <ContactInfo />
-      <Footer />
-      <StatusModal />
-      <MobileActionDock />
-    </div>
+        <ContactInfo />
+        <Footer />
+        <StatusModal />
+        <MobileActionDock />
+      </div>
+    </BrowserRouter>
   );
 }
 
