@@ -14,7 +14,7 @@ export const Services = () => {
   );
 
   return (
-    <section id="services">
+    <section id="services" className="home-services-section">
       {" "}
       <Container className="space-y-10 md:space-y-12 -mt-4">
         <div className="text-center max-w-3xl mx-auto space-y-4">
@@ -24,8 +24,6 @@ export const Services = () => {
           </Paragraph>
         </div>
         <SellingPoint />
-        <div className="h-px" />
-
         <div className="stagger-children grid grid-cols-2 gap-6 lg:grid-cols-3 lg:gap-8">
           {visibleServices.map((service, key) => (
             <Service

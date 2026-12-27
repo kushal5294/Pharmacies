@@ -479,6 +479,11 @@ main.page-without-mist section::after {
   display: none;
 }
 
+.home-services-section::before,
+.home-services-section::after {
+  display: none;
+}
+
 .contact-section::before,
 .contact-section::after {
   display: none;
