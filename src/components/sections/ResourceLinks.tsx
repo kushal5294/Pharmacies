@@ -8,9 +8,9 @@ import { resourceLinksData } from "../../utils/full-services-data";
 
 export const ResourceLinks = () => {
   return (
-    <main className="mb-16 mt-12">
+    <main className="page-without-mist mb-16 mt-12">
       <Container className="space-y-12 md:space-y-16">
-        <section className="page-reveal border-b border-[#175a81]/20 pb-10">
+        <section className="page-reveal pb-2">
           <div className="max-w-2xl space-y-4">
             <div className="flex items-center gap-3 text-[#175a81]">
               <BookOpen aria-hidden="true" className="h-7 w-7" />

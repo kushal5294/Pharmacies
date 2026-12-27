@@ -26,7 +26,7 @@ const commitments = [
 
 export const FullAboutUs = () => {
   return (
-    <main className="mb-16 mt-12">
+    <main className="page-without-mist mb-16 mt-12">
       <Container className="space-y-14 md:space-y-20">
         <section className="page-reveal space-y-5 text-center">
           <p className="section-kicker">
@@ -76,7 +76,7 @@ export const FullAboutUs = () => {
               an explanation or a little help sorting out what comes next.
             </Paragraph>
           </div>
-          <div className="stagger-children divide-y divide-[#175a81]/20 border-y border-[#175a81]/20">
+          <div className="stagger-children space-y-2">
             {commitments.map((commitment, index) => (
               <div key={commitment.title} className="commitment-row card-hover card-reveal-left flex gap-5 py-6">
                 <span className="pt-1 text-sm font-bold text-[#f74d4d]">0{index + 1}</span>

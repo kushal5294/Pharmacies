@@ -52,7 +52,7 @@ export const FullServices = () => {
           ))}
         </div>
         <div className="text-center mx-auto space-y-4 max-w-2xl -mb-8">
-          <div className="brand-box-shadow bg-gray-200 border border-[#175a81] p-6 rounded-xl">
+          <div className="border-t border-[#175a81]/20 pt-5">
             <Paragraph>
               For further details about our services, you may call us at{" "}
               <a

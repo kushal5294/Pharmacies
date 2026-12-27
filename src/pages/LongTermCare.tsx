@@ -85,7 +85,7 @@ export const LongTermCare = () => {
       </Helmet>
       <Banner text="Long-Term Care" />
 
-      <main className="mb-16 mt-12">
+      <main className="page-without-mist mb-16 mt-12">
         <Container className="space-y-12 md:space-y-16">
           <section className="page-reveal grid items-center gap-10 lg:grid-cols-[1.05fr_0.95fr] lg:gap-16">
             <div className="space-y-6 text-center lg:text-left">
@@ -179,17 +179,21 @@ export const LongTermCare = () => {
                 routine clearer and easier to keep up with.
               </Paragraph>
             </div>
-            <div className="stagger-children grid gap-4 sm:grid-cols-2">
+            <div className="stagger-children grid gap-x-8 gap-y-6 sm:grid-cols-2">
               {careSettings.map((setting) => (
                 <div
                   key={setting.title}
-                  className="icon-hover-card card-reveal-right brand-box-shadow rounded-2xl border border-box-border bg-box-bg p-5"
+                  className="icon-hover-card card-reveal-right flex items-start gap-3"
                 >
-                  <div className="mb-3 flex items-center gap-3 text-[#175a81]">
+                  <div className="shrink-0 pt-0.5 text-[#175a81]">
                     {setting.icon}
-                    <h2 className="font-bold text-heading-2">{setting.title}</h2>
                   </div>
-                  <p className="text-sm leading-6 text-heading-3">{setting.description}</p>
+                  <div>
+                    <h2 className="font-bold text-heading-2">{setting.title}</h2>
+                    <p className="mt-1 text-sm leading-6 text-heading-3">
+                      {setting.description}
+                    </p>
+                  </div>
                 </div>
               ))}
             </div>
