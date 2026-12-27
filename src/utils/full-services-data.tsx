@@ -76,6 +76,21 @@ export const services = [
   },
 
   {
+    title: "Long-Term Care",
+    description:
+      "Medication packaging for residents, facilities, and caregivers.",
+    icon: (
+      <img
+        src="/assets/logos/long-term-care.svg"
+        alt="Long-term care services"
+        className="w-8 h-8"
+      />
+    ),
+    buttonLink: "/long-term-care",
+    buttonText: "Learn More",
+  },
+
+  {
     title: "Pharmacist Consultation",
     description: "Get expert advice regarding your concerns.",
     icon: (
