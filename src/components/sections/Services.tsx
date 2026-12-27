@@ -19,7 +19,7 @@ export const Services = () => {
         <SellingPoint />
         <div className="h-px" />
 
-        <div className="grid grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
+        <div className="stagger-children grid grid-cols-2 gap-6 lg:grid-cols-3 lg:gap-8">
           {services.map((service, key) => (
             <Service
               key={key}
@@ -28,6 +28,7 @@ export const Services = () => {
               icon={service.icon}
               buttonLink={service.buttonLink}
               buttonText={service.buttonText}
+              className="card-hover card-reveal-left"
             />
           ))}
         </div>

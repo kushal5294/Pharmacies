@@ -22,7 +22,7 @@ export const FullServices = () => {
         </div>
 
         {/* Center last row items */}
-        <div className="grid grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8 justify-items-center">
+        <div className="stagger-children grid grid-cols-2 gap-6 lg:grid-cols-3 lg:gap-8 justify-items-center">
           {services.map((service, key) => (
             <div
               key={key}
@@ -36,6 +36,7 @@ export const FullServices = () => {
                 icon={service.icon}
                 buttonLink={service.buttonLink}
                 buttonText={service.buttonText}
+                className="card-hover card-reveal-up"
               />
             </div>
           ))}

@@ -7,6 +7,7 @@ interface ServiceProps {
   icon: React.ReactNode;
   buttonLink: string;
   buttonText: string;
+  className?: string;
 }
 
 export const Service = ({
@@ -15,10 +16,11 @@ export const Service = ({
   icon,
   buttonLink,
   buttonText,
+  className = "",
 }: ServiceProps) => {
   return (
     <div
-      className="brand-box-shadow p-5 sm:p-6 lg:p-8 rounded-3xl border border-box-border bg-box-bg relative overflow-hidden"
+      className={`brand-box-shadow p-5 sm:p-6 lg:p-8 rounded-3xl border border-box-border bg-box-bg relative overflow-hidden ${className}`}
     >
       <div className="flex flex-col items-center sm:items-start gap-4">
         <div className="text-heading-1 w-max relative flex-shrink-0">

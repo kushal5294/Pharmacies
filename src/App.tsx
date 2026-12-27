@@ -1,5 +1,5 @@
 import { BrowserRouter, Routes, Route, useLocation } from "react-router-dom";
-import { useLayoutEffect, useRef } from "react";
+import { useEffect, useLayoutEffect, useRef } from "react";
 import { Home } from "./pages/Home";
 import { Booking } from "./pages/Booking";
 import { AboutUs } from "./pages/AboutUs";
@@ -34,11 +34,27 @@ const formPaths = new Set([
 function ScrollToTop() {
   const { pathname } = useLocation();
   const previousPathname = useRef(pathname);
+  const isInitialRender = useRef(true);
+
+  useEffect(() => {
+    const restoreBrowserScroll = () => {
+      window.history.scrollRestoration = "auto";
+    };
+
+    window.addEventListener("beforeunload", restoreBrowserScroll);
+    return () => window.removeEventListener("beforeunload", restoreBrowserScroll);
+  }, []);
 
   useLayoutEffect(() => {
+    if (isInitialRender.current) {
+      isInitialRender.current = false;
+      return;
+    }
+
     if (previousPathname.current === pathname) return;
     previousPathname.current = pathname;
 
+    window.history.scrollRestoration = "manual";
     if (!formPaths.has(pathname)) return;
     window.scrollTo(0, 0);
   }, [pathname]);
