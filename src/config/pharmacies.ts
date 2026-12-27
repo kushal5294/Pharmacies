@@ -23,6 +23,7 @@ export interface PharmacyConfig {
   mapEmbedUrl: string;
   mapLink: string;
   hours: Array<{ label: string; value: string }>;
+  offersLongTermCare: boolean;
   banner?: string;
 }
 
@@ -56,6 +57,7 @@ const pharmacies: Record<PharmacyId, PharmacyConfig> = {
       { label: "Sat", value: "9:00 AM - 2:00 PM" },
       { label: "Sun", value: "Closed" },
     ],
+    offersLongTermCare: false,
     banner: "Now Open",
   },
   brighton: {
@@ -87,6 +89,7 @@ const pharmacies: Record<PharmacyId, PharmacyConfig> = {
       { label: "Sat", value: "9:00 AM - 3:00 PM" },
       { label: "Sun", value: "Closed" },
     ],
+    offersLongTermCare: true,
     banner: "Now Open",
   },
   wayne: {
@@ -118,6 +121,7 @@ const pharmacies: Record<PharmacyId, PharmacyConfig> = {
       { label: "Fri", value: "8:30 AM - 3:30 PM" },
       { label: "Weekend", value: "Closed" },
     ],
+    offersLongTermCare: false,
   },
 };
 

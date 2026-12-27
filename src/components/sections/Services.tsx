@@ -4,8 +4,15 @@ import { Container } from "../shared/Container";
 import { Paragraph } from "../shared/Paragraph";
 import { Title } from "../shared/Title";
 import SellingPoint from "../elements/SellingPoint";
+import { pharmacy } from "../../config/pharmacies";
 
 export const Services = () => {
+  const visibleServices = services.filter(
+    (service) =>
+      (service.title !== "Long-Term Care" || pharmacy.offersLongTermCare) &&
+      (service.title !== "Automatic Refill" || !pharmacy.offersLongTermCare),
+  );
+
   return (
     <section id="services">
       {" "}
@@ -20,7 +27,7 @@ export const Services = () => {
         <div className="h-px" />
 
         <div className="stagger-children grid grid-cols-2 gap-6 lg:grid-cols-3 lg:gap-8">
-          {services.map((service, key) => (
+          {visibleServices.map((service, key) => (
             <Service
               key={key}
               title={service.title}

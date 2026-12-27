@@ -26,6 +26,20 @@ export const services = [
     buttonText: "Transfer",
   },
   {
+    title: "Automatic Refill",
+    description:
+      "Refill multiple prescriptions at a particular time each month.",
+    icon: (
+      <img
+        src="/assets/logos/calendar.svg"
+        alt="Automatic refill"
+        className="w-8 h-8"
+      />
+    ),
+    buttonLink: "/auto-refill",
+    buttonText: "Schedule",
+  },
+  {
     title: "Long-Term Care",
     description:
       "Medication packaging for residents, facilities, and caregivers.",

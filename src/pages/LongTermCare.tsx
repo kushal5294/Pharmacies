@@ -17,6 +17,7 @@ import { Paragraph } from "../components/shared/Paragraph";
 import { Title } from "../components/shared/Title";
 import { pharmacy } from "../config/pharmacies";
 import { phone } from "../utils/constants";
+import { Navigate } from "react-router-dom";
 
 const supportAreas = [
   {
@@ -69,6 +70,10 @@ const careSettings = [
 ];
 
 export const LongTermCare = () => {
+  if (!pharmacy.offersLongTermCare) {
+    return <Navigate to="/services" replace />;
+  }
+
   return (
     <>
       <Helmet>

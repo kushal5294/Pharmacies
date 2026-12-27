@@ -6,7 +6,13 @@ import { Title } from "../shared/Title";
 import { phone } from "../../utils/constants";
 import { Link } from "react-router-dom";
 import { darkBlue } from "../../utils/constants";
+import { pharmacy } from "../../config/pharmacies";
 export const FullServices = () => {
+  const visibleServices = services.filter(
+    (service) =>
+      service.title !== "Long-Term Care" || pharmacy.offersLongTermCare,
+  );
+
   return (
     <section id="services" className="mb-13 mt-15">
       <Container className="space-y-10 md:space-y-12 -mt-4">
@@ -23,11 +29,15 @@ export const FullServices = () => {
 
         {/* Center last row items */}
         <div className="services-card-grid stagger-children grid grid-cols-2 gap-6 lg:grid-cols-3 lg:gap-8 justify-items-center">
-          {services.map((service, key) => (
+          {visibleServices.map((service, key) => (
             <div
               key={key}
               className={
-                service.title === "Contact Our Team" ? "lg:hidden" : ""
+                service.title === "Contact Our Team"
+                  ? pharmacy.offersLongTermCare
+                    ? "lg:hidden"
+                    : "hidden lg:block"
+                  : ""
               }
             >
               <Service
