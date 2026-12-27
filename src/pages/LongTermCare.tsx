@@ -124,7 +124,7 @@ export const LongTermCare = () => {
                   <div>
                     <ClipboardList aria-hidden="true" className="h-7 w-7" />
                   </div>
-                  <span className="text-lg font-bold">A simpler care routine</span>
+                  <span className="text-heading-2 text-lg font-bold">A simpler care routine</span>
                 </div>
                 <div className="space-y-3">
                   {[
