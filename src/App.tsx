@@ -29,6 +29,7 @@ const formPaths = new Set([
   "/auto-refill",
   "/deliver",
   "/talk-to-our-pharmacist",
+  "/long-term-care",
 ]);
 
 function ScrollToTop() {

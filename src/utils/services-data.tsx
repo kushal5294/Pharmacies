@@ -51,7 +51,7 @@ export const services = [
       />
     ),
     buttonLink: "/long-term-care",
-    buttonText: "Learn More",
+    buttonText: "Explore",
   },
   {
     title: "Special Packaging",
