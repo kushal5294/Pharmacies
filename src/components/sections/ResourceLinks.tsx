@@ -10,7 +10,7 @@ export const ResourceLinks = () => {
   return (
     <main className="mb-16 mt-12">
       <Container className="space-y-12 md:space-y-16">
-        <section className="border-b border-[#175a81]/20 pb-10">
+        <section className="page-reveal border-b border-[#175a81]/20 pb-10">
           <div className="max-w-2xl space-y-4">
             <div className="flex items-center gap-3 text-[#175a81]">
               <BookOpen aria-hidden="true" className="h-7 w-7" />
@@ -24,7 +24,7 @@ export const ResourceLinks = () => {
           </div>
         </section>
 
-        <section className="space-y-5">
+        <section className="page-reveal page-reveal-delay-1 space-y-5">
           <div className="flex items-baseline justify-between gap-4">
             <h2 className="text-xl font-bold text-heading-2">Resource library</h2>
             <span className="text-sm font-semibold text-heading-3">{resourceLinksData.length} references</span>
@@ -36,7 +36,7 @@ export const ResourceLinks = () => {
                 href={url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="brand-box-shadow flex min-w-0 items-center justify-between gap-4 rounded-xl border border-[#175a81] bg-transparent p-5 transition-colors duration-200 hover:bg-[#dbe5e8]"
+                className="card-hover brand-box-shadow flex min-w-0 items-center justify-between gap-4 rounded-xl border border-[#175a81] bg-transparent p-5 transition-colors duration-200 hover:bg-[#dbe5e8]"
               >
                 <div className="min-w-0">
                   <div
@@ -62,7 +62,7 @@ export const ResourceLinks = () => {
           </div>
         </section>
 
-        <section className="flex flex-col items-center justify-between gap-5 rounded-2xl border border-[#175a81]/25 bg-[#f7f6f2]/60 p-6 text-center sm:flex-row sm:text-left">
+        <section className="page-reveal page-reveal-delay-2 flex flex-col items-center justify-between gap-5 rounded-2xl border border-[#175a81]/25 bg-[#f7f6f2]/60 p-6 text-center sm:flex-row sm:text-left">
           <div>
             <h2 className="text-xl font-bold text-heading-2">Have a question about something you read?</h2>
             <p className="mt-1 text-heading-3">We can help you talk through the next step.</p>

@@ -569,6 +569,50 @@ section.form-intro-section::after {
   text-transform: uppercase;
 }
 
+.page-reveal {
+  animation: page-reveal 520ms ease-out both;
+}
+
+.page-reveal-delay-1 {
+  animation-delay: 80ms;
+}
+
+.page-reveal-delay-2 {
+  animation-delay: 160ms;
+}
+
+.card-hover {
+  transition: transform 220ms ease, box-shadow 220ms ease, background-color 220ms ease;
+}
+
+.card-hover:hover {
+  transform: translateY(-4px);
+  box-shadow:
+    0 20px 38px rgba(23, 90, 129, 0.14),
+    0 8px 18px rgba(247, 77, 77, 0.08);
+}
+
+.commitment-row {
+  margin-inline: -1rem;
+  padding-inline: 1rem;
+  border-radius: 1rem;
+}
+
+.commitment-row:hover {
+  background: rgba(230, 241, 245, 0.58);
+}
+
+@keyframes page-reveal {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
 .contact-phone-fax-group {
   display: flex;
   flex-direction: column;

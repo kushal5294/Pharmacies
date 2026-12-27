@@ -82,7 +82,7 @@ export const LongTermCare = () => {
 
       <main className="mb-16 mt-12">
         <Container className="space-y-12 md:space-y-16">
-          <section className="grid items-center gap-10 lg:grid-cols-[1.05fr_0.95fr] lg:gap-16">
+          <section className="page-reveal grid items-center gap-10 lg:grid-cols-[1.05fr_0.95fr] lg:gap-16">
             <div className="space-y-6 text-center lg:text-left">
               <p className="section-kicker">
                 Support for residents, caregivers, and facilities
@@ -111,7 +111,7 @@ export const LongTermCare = () => {
               </div>
             </div>
 
-            <div className="brand-box-shadow relative overflow-hidden rounded-3xl border border-[#175a81]/25 bg-[#f7f6f2]/70 p-6 sm:p-8">
+            <div className="card-hover brand-box-shadow relative overflow-hidden rounded-3xl border border-[#175a81]/25 bg-[#f7f6f2]/70 p-6 sm:p-8">
               <div className="absolute -right-12 -top-12 h-40 w-40 rounded-full bg-[#f74d4d]/15 blur-2xl" />
               <div className="absolute -bottom-16 -left-12 h-44 w-44 rounded-full bg-[#175a81]/15 blur-2xl" />
               <div className="relative space-y-5">
@@ -137,7 +137,7 @@ export const LongTermCare = () => {
             </div>
           </section>
 
-          <section className="space-y-7">
+          <section className="page-reveal page-reveal-delay-1 space-y-7">
             <div className="mx-auto max-w-3xl space-y-3 text-center">
               <Title>What we can help with</Title>
               <Paragraph>
@@ -150,7 +150,7 @@ export const LongTermCare = () => {
               {supportAreas.map((area) => (
                 <article
                   key={area.title}
-                  className="brand-box-shadow rounded-3xl border border-box-border bg-box-bg p-5 sm:p-6"
+                  className="card-hover brand-box-shadow rounded-3xl border border-box-border bg-box-bg p-5 sm:p-6"
                 >
                   <div className="mb-5 inline-flex text-[#175a81]">
                     {area.icon}
@@ -162,7 +162,7 @@ export const LongTermCare = () => {
             </div>
           </section>
 
-          <section className="grid gap-8 lg:grid-cols-[0.8fr_1.2fr] lg:items-center">
+          <section className="page-reveal page-reveal-delay-1 grid gap-8 lg:grid-cols-[0.8fr_1.2fr] lg:items-center">
             <div className="space-y-4">
               <p className="section-kicker">
                 Built around real routines
@@ -178,7 +178,7 @@ export const LongTermCare = () => {
               {careSettings.map((setting) => (
                 <div
                   key={setting.title}
-                  className="brand-box-shadow rounded-2xl border border-box-border bg-box-bg p-5"
+                  className="card-hover brand-box-shadow rounded-2xl border border-box-border bg-box-bg p-5"
                 >
                   <div className="mb-3 flex items-center gap-3 text-[#175a81]">
                     {setting.icon}
@@ -190,7 +190,7 @@ export const LongTermCare = () => {
             </div>
           </section>
 
-          <section className="brand-box-shadow rounded-3xl border border-[#175a81]/30 bg-[#f7f6f2]/70 p-7 text-center sm:p-10">
+          <section className="page-reveal page-reveal-delay-2 brand-box-shadow rounded-3xl border border-[#175a81]/30 bg-[#f7f6f2]/70 p-7 text-center sm:p-10">
             <div className="mx-auto max-w-3xl space-y-4">
               <Title>Let’s talk about your care routine.</Title>
               <Paragraph>

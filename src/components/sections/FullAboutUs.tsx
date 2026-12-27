@@ -28,7 +28,7 @@ export const FullAboutUs = () => {
   return (
     <main className="mb-16 mt-12">
       <Container className="space-y-14 md:space-y-20">
-        <section className="space-y-5 text-center">
+        <section className="page-reveal space-y-5 text-center">
           <p className="section-kicker">
             A more personal pharmacy experience
           </p>
@@ -41,7 +41,7 @@ export const FullAboutUs = () => {
           </Paragraph>
         </section>
 
-        <section className="grid overflow-hidden rounded-3xl border border-[#175a81]/30 shadow-[0_16px_34px_rgba(23,90,129,0.12)] lg:grid-cols-[0.8fr_1.2fr]">
+        <section className="page-reveal page-reveal-delay-1 grid overflow-hidden rounded-3xl border border-[#175a81]/30 shadow-[0_16px_34px_rgba(23,90,129,0.12)] lg:grid-cols-[0.8fr_1.2fr]">
           <div className="bg-[#175a81] p-8 text-white sm:p-10 lg:p-12">
             <p className="mb-10 text-sm font-bold uppercase tracking-[0.18em] text-[#d9edf5]">
               Our mission
@@ -64,7 +64,7 @@ export const FullAboutUs = () => {
           </div>
         </section>
 
-        <section className="grid gap-8 lg:grid-cols-[0.75fr_1.25fr] lg:items-center lg:gap-16">
+        <section className="page-reveal page-reveal-delay-1 grid gap-8 lg:grid-cols-[0.75fr_1.25fr] lg:items-center lg:gap-16">
           <div className="space-y-4">
             <p className="section-kicker">
               How we show up
@@ -78,7 +78,7 @@ export const FullAboutUs = () => {
           </div>
           <div className="divide-y divide-[#175a81]/20 border-y border-[#175a81]/20">
             {commitments.map((commitment, index) => (
-              <div key={commitment.title} className="flex gap-5 py-6">
+              <div key={commitment.title} className="commitment-row card-hover flex gap-5 py-6">
                 <span className="pt-1 text-sm font-bold text-[#f74d4d]">0{index + 1}</span>
                 <div className="flex-1">
                   <div className="flex items-center gap-3 text-[#175a81]">
@@ -92,7 +92,7 @@ export const FullAboutUs = () => {
           </div>
         </section>
 
-        <section className="flex flex-col items-center justify-between gap-5 rounded-2xl border border-[#175a81]/25 bg-[#f7f6f2]/60 p-6 text-center sm:flex-row sm:text-left">
+        <section className="page-reveal page-reveal-delay-2 flex flex-col items-center justify-between gap-5 rounded-2xl border border-[#175a81]/25 bg-[#f7f6f2]/60 p-6 text-center sm:flex-row sm:text-left">
           <div>
             <h2 className="text-xl font-bold text-heading-2">Have a question for our pharmacy?</h2>
             <p className="mt-1 text-heading-3">Call {phone} or send us a message.</p>
