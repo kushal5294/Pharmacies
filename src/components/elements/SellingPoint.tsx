@@ -26,7 +26,7 @@ export const SellingPoint: React.FC = () => {
   return (
     <>
       <div
-        className="relative left-1/2 -translate-x-1/2 w-screen text-white overflow-hidden py-3 mb-6"
+        className="relative left-1/2 -translate-x-1/2 w-screen text-white overflow-hidden py-3 mb-15"
         style={{ backgroundColor: darkBlue }}
         aria-label="Price match and free delivery"
       >
