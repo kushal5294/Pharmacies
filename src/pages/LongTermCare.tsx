@@ -111,7 +111,7 @@ export const LongTermCare = () => {
               </div>
             </div>
 
-            <div className="card-hover brand-box-shadow relative hidden overflow-hidden rounded-3xl border border-[#175a81]/25 bg-[#f7f6f2]/70 p-6 sm:p-8 lg:block">
+            <div className="card-hover card-reveal-right brand-box-shadow relative hidden overflow-hidden rounded-3xl border border-[#175a81]/25 bg-[#f7f6f2]/70 p-6 sm:p-8 lg:block">
               <div className="absolute -right-12 -top-12 h-40 w-40 rounded-full bg-[#f74d4d]/15 blur-2xl" />
               <div className="absolute -bottom-16 -left-12 h-44 w-44 rounded-full bg-[#175a81]/15 blur-2xl" />
               <div className="relative space-y-5">
@@ -146,11 +146,11 @@ export const LongTermCare = () => {
                 options that fit.
               </Paragraph>
             </div>
-            <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+            <div className="stagger-children grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
               {supportAreas.map((area) => (
                 <article
                   key={area.title}
-                  className="card-hover brand-box-shadow rounded-3xl border border-box-border bg-box-bg p-5 sm:p-6"
+                  className="card-hover card-reveal-up brand-box-shadow rounded-3xl border border-box-border bg-box-bg p-5 sm:p-6"
                 >
                   <div className="mb-5 inline-flex text-[#175a81]">
                     {area.icon}
@@ -174,11 +174,11 @@ export const LongTermCare = () => {
                 routine clearer and easier to keep up with.
               </Paragraph>
             </div>
-            <div className="grid gap-4 sm:grid-cols-2">
+            <div className="stagger-children grid gap-4 sm:grid-cols-2">
               {careSettings.map((setting) => (
                 <div
                   key={setting.title}
-                  className="card-hover brand-box-shadow rounded-2xl border border-box-border bg-box-bg p-5"
+                  className="card-hover card-reveal-right brand-box-shadow rounded-2xl border border-box-border bg-box-bg p-5"
                 >
                   <div className="mb-3 flex items-center gap-3 text-[#175a81]">
                     {setting.icon}

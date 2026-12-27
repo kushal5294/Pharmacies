@@ -592,6 +592,66 @@ section.form-intro-section::after {
     0 8px 18px rgba(247, 77, 77, 0.08);
 }
 
+.card-reveal-up,
+.card-reveal-left,
+.card-reveal-right {
+  animation-duration: 620ms;
+  animation-fill-mode: both;
+  animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.card-reveal-up {
+  animation-name: card-reveal-up;
+}
+
+.card-reveal-left {
+  animation-name: card-reveal-left;
+}
+
+.card-reveal-right {
+  animation-name: card-reveal-right;
+}
+
+.stagger-children > :nth-child(1) { animation-delay: 80ms; }
+.stagger-children > :nth-child(2) { animation-delay: 140ms; }
+.stagger-children > :nth-child(3) { animation-delay: 200ms; }
+.stagger-children > :nth-child(4) { animation-delay: 260ms; }
+.stagger-children > :nth-child(5) { animation-delay: 320ms; }
+.stagger-children > :nth-child(6) { animation-delay: 380ms; }
+
+@keyframes card-reveal-up {
+  from {
+    opacity: 0;
+    transform: translateY(24px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes card-reveal-left {
+  from {
+    opacity: 0;
+    transform: translateX(-26px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes card-reveal-right {
+  from {
+    opacity: 0;
+    transform: translateX(26px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
 .commitment-row {
   margin-inline: -1rem;
   padding-inline: 1rem;

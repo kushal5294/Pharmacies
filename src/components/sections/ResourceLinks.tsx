@@ -29,14 +29,14 @@ export const ResourceLinks = () => {
             <h2 className="text-xl font-bold text-heading-2">Resource library</h2>
             <span className="text-sm font-semibold text-heading-3">{resourceLinksData.length} references</span>
           </div>
-          <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
+          <div className="stagger-children grid grid-cols-1 gap-6 md:grid-cols-2">
             {resourceLinksData.map(({ name, url }) => (
               <a
                 key={name}
                 href={url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="card-hover brand-box-shadow flex min-w-0 items-center justify-between gap-4 rounded-xl border border-[#175a81] bg-transparent p-5 transition-colors duration-200 hover:bg-[#dbe5e8]"
+                className="card-hover card-reveal-up brand-box-shadow flex min-w-0 items-center justify-between gap-4 rounded-xl border border-[#175a81] bg-transparent p-5 transition-colors duration-200 hover:bg-[#dbe5e8]"
               >
                 <div className="min-w-0">
                   <div

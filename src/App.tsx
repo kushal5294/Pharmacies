@@ -1,5 +1,5 @@
 import { BrowserRouter, Routes, Route, useLocation } from "react-router-dom";
-import { useLayoutEffect } from "react";
+import { useLayoutEffect, useRef } from "react";
 import { Home } from "./pages/Home";
 import { Booking } from "./pages/Booking";
 import { AboutUs } from "./pages/AboutUs";
@@ -21,10 +21,25 @@ import { Vaccines } from "./pages/Vaccines";
 import { MobileActionDock } from "./components/elements/MobileActionDock";
 import { LongTermCare } from "./pages/LongTermCare";
 
+const formPaths = new Set([
+  "/booking",
+  "/contact-us",
+  "/refill",
+  "/transfer",
+  "/auto-refill",
+  "/deliver",
+  "/talk-to-our-pharmacist",
+]);
+
 function ScrollToTop() {
   const { pathname } = useLocation();
+  const previousPathname = useRef(pathname);
 
   useLayoutEffect(() => {
+    if (previousPathname.current === pathname) return;
+    previousPathname.current = pathname;
+
+    if (!formPaths.has(pathname)) return;
     window.scrollTo(0, 0);
   }, [pathname]);
 

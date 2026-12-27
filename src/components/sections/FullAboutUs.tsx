@@ -76,9 +76,9 @@ export const FullAboutUs = () => {
               an explanation or a little help sorting out what comes next.
             </Paragraph>
           </div>
-          <div className="divide-y divide-[#175a81]/20 border-y border-[#175a81]/20">
+          <div className="stagger-children divide-y divide-[#175a81]/20 border-y border-[#175a81]/20">
             {commitments.map((commitment, index) => (
-              <div key={commitment.title} className="commitment-row card-hover flex gap-5 py-6">
+              <div key={commitment.title} className="commitment-row card-hover card-reveal-left flex gap-5 py-6">
                 <span className="pt-1 text-sm font-bold text-[#f74d4d]">0{index + 1}</span>
                 <div className="flex-1">
                   <div className="flex items-center gap-3 text-[#175a81]">
