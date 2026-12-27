@@ -18,6 +18,7 @@ import { StatusModal } from "./components/shared/StatusModal";
 import { Resources } from "./pages/Resources";
 import { Vaccines } from "./pages/Vaccines";
 import { MobileActionDock } from "./components/elements/MobileActionDock";
+import { LongTermCare } from "./pages/LongTermCare";
 
 function App() {
   return (
@@ -29,6 +30,7 @@ function App() {
           <Route path="/booking" element={<Booking />} />
           <Route path="/about-us" element={<AboutUs />} />
           <Route path="/services" element={<Services />} />
+          <Route path="/long-term-care" element={<LongTermCare />} />
           <Route path="/contact-us" element={<ContactUs />} />
           <Route path="/refill" element={<Refill />} />
           <Route path="/transfer" element={<Transfer />} />
