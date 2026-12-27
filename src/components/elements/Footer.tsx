@@ -1,6 +1,6 @@
 import React from "react";
 import { Container } from "../shared/Container";
-import { navItems } from "./Navbar";
+import { navItems } from "../../utils/navItems";
 import { NavItem } from "../shared/NavItem";
 import { red } from "../../utils/constants";
 import { pharmacy } from "../../config/pharmacies";
@@ -77,7 +77,7 @@ export const Footer = () => {
               {[
                 {
                   href: pharmacy.privacyNoticePath,
-                  text: "Hippa Privacy Practices Notice",
+                  text: "HIPAA Privacy Practices Notice",
                 },
               ].map((item, key, arr) => (
                 <React.Fragment key={key}>

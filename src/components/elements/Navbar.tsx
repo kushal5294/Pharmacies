@@ -4,15 +4,7 @@ import { AnimatedLogo } from "./AnimatedLogo";
 import { NavItem } from "../shared/NavItem";
 import { phone, email, fax } from "../../utils/constants";
 import { darkBlue } from "../../utils/constants";
-
-export const navItems = [
-  { href: "/", text: "Home" },
-  { href: "/vaccines", text: "Vaccines" },
-  { href: "/about-us", text: "About Us" },
-  { href: "/services", text: "Services" },
-  { href: "/resources", text: "Resources" },
-  { href: "/contact-us", text: "Contact Us" },
-];
+import { navItems } from "../../utils/navItems";
 
 export const Navbar = () => {
   const [dropdownOpen, setDropdownOpen] = useState(false);

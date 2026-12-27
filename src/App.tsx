@@ -40,8 +40,8 @@ function App() {
             path="/vitamins-and-supplements"
             element={<VitaminsAndSupplements />}
           />
-          <Route path="/resources" element={<Resources />} />"
-          <Route path="/vaccines" element={<Vaccines />} />"
+          <Route path="/resources" element={<Resources />} />
+          <Route path="/vaccines" element={<Vaccines />} />
         </Routes>
       </BrowserRouter>
       <ContactInfo />

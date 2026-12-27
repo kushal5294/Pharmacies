@@ -488,7 +488,7 @@ export default function RefillForm() {
                 e.currentTarget.style.backgroundColor = "transparent";
               }}
             >
-              {isLoading ? "Loading..." : "SUBMIT"}
+              {isLoading ? "Sending..." : "Request refill"}
             </button>
           </div>
         </form>

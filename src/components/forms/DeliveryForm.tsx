@@ -255,7 +255,7 @@ export const DeliveryForm = () => {
                 e.currentTarget.style.backgroundColor = "transparent";
               }}
             >
-              {isLoading ? "Loading..." : "SUBMIT"}
+              {isLoading ? "Sending..." : "Request delivery"}
             </button>
           </div>
         </form>

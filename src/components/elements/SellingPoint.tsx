@@ -5,10 +5,11 @@ export const SellingPoint: React.FC = () => {
   const texts = ["Price Match", "Free Delivery"];
 
   const icons = [
-    <img src="/assets/logos/cash.svg" alt="Cash Icon" className="w-8 h-8" />,
+    <img src="/assets/logos/cash.svg" alt="" aria-hidden="true" className="w-8 h-8" />,
     <img
       src="/assets/logos/car-side.svg"
-      alt="Car Side Icon"
+      alt=""
+      aria-hidden="true"
       className="w-8 h-8"
     />,
   ];
@@ -27,11 +28,12 @@ export const SellingPoint: React.FC = () => {
       <div
         className="relative left-1/2 -translate-x-1/2 w-screen text-white overflow-hidden py-3 mb-6"
         style={{ backgroundColor: darkBlue }}
+        aria-label="Price match and free delivery"
       >
         {/* Sizing Element: This invisible element ensures the parent has the correct height */}
         <div className="font-bold text-lg invisible">Price Match</div>
 
-        <div className="absolute top-0 left-0 flex items-center h-full">
+        <div className="absolute top-0 left-0 flex items-center h-full" aria-hidden="true">
           <div className="flex animate-scroll-left-1">
             <div className="flex-shrink-0 flex items-center">
               {contentToScroll}

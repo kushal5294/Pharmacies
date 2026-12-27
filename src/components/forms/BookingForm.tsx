@@ -332,7 +332,7 @@ export const BookingForm = () => {
                 (e.currentTarget.style.backgroundColor = "transparent")
               }
             >
-              {isLoading ? "Loading..." : "SUBMIT"}
+              {isLoading ? "Sending..." : "Request appointment"}
             </button>
           </div>
         </div>

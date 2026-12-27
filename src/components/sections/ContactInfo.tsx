@@ -132,6 +132,7 @@ export const ContactInfo = () => {
             <div className="relative w-full h-[250px] md:h-[280px] md:col-span-1">
               <iframe
                 src={pharmacy.mapEmbedUrl}
+                title={`Map showing ${pharmacy.name}`}
                 className="w-full h-full rounded-2xl"
                 loading="lazy"
               ></iframe>

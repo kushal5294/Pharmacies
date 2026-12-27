@@ -263,7 +263,7 @@ export const ContactForm = () => {
                 (e.currentTarget.style.backgroundColor = "transparent")
               }
             >
-              {isLoading ? "Loading..." : "SUBMIT"}
+              {isLoading ? "Sending..." : "Send message"}
             </button>
           </div>
         </div>

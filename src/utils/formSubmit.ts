@@ -2,7 +2,14 @@ import axios from "axios";
 import { useModalStore } from "../store/modalStore";
 import { pharmacy } from "../config/pharmacies";
 
-const buildPayload = (formData: any) => {
+interface SubmissionData {
+  formData: Record<string, unknown>;
+  rxNumbers?: unknown[];
+  prescriptions?: unknown[];
+  transferAll?: boolean;
+}
+
+const buildPayload = (formData: SubmissionData) => {
   const fd = formData.formData;
 
   return {
@@ -36,7 +43,7 @@ const buildPayload = (formData: any) => {
   };
 };
 
-const sendEmail = async (formData: any) => {
+const sendEmail = async (formData: SubmissionData) => {
   const payload = buildPayload(formData);
 
   try {
@@ -61,7 +68,10 @@ const sendEmail = async (formData: any) => {
   }
 };
 
-export const handleFormSubmit = async (formData: any, setIsLoading: any) => {
+export const handleFormSubmit = async (
+  formData: SubmissionData,
+  setIsLoading: (loading: boolean) => void,
+) => {
   setIsLoading(true);
   await sendEmail(formData);
   setIsLoading(false);
