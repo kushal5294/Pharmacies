@@ -348,7 +348,7 @@ export default function ConsultForm() {
                 e.currentTarget.style.backgroundColor = "transparent";
               }}
             >
-              {isLoading ? "Sending..." : "Request consultation"}
+              {isLoading ? "Sending..." : "Request Consultation"}
             </button>
           </div>
         </form>

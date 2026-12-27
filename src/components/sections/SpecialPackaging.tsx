@@ -70,29 +70,26 @@ export const SpecialPackaging = () => {
 
             <div className="space-y-4">
               <Paragraph>
-                When you are a senior or someone with a medical condition,
-                taking multiple medications becomes a part of life. That’s why{" "}
+                Keeping track of several medications can be a lot. That’s why{" "}
                 <span style={{ color: darkBlue }} className="font-bold">
                   {pharmacy.name}
                 </span>{" "}
-                proudly offers{" "}
+                offers{" "}
                 <span style={{ color: darkBlue }} className="font-bold">
                   Dispill®
                 </span>
-                : a convenient, safe, and easy-to-use multi-dose packaging
-                system designed to help you take the right medication at the
-                right time.{" "}
+                , a multi-dose package that keeps each dose clearly organized
+                so you can see what to take and when to take it.
               </Paragraph>
 
               <Paragraph>
-                We can provide up to a month’s worth of prescriptions, grouping
-                your medicines according to the times they need to be taken
-                during the day. This helps reduce confusion and ensures you stay
-                on track with your prescribed regimen.
+                Your prescriptions can be grouped by time of day for up to a
+                month at a time. We’ll work with you and your prescriber to set
+                up a schedule that fits your routine.
               </Paragraph>
 
               <Paragraph>
-                Should you have inquiries about this service, you may call us at{" "}
+                Want to see if Dispill is a good fit? Call us at{" "}
                 <a
                   style={{ color: darkBlue }}
                   className="font-semibold hover:underline"

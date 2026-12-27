@@ -21,9 +21,8 @@ export const Refill = () => {
         <Container className="space-y-10 md:space-y-12 -mt-4">
           <div className="text-center mx-auto space-y-4">
             <Paragraph>
-              Don't worry about running out of a particular prescription. We can
-              gladly refill it for you. Just fill out the form below with the
-              required information.
+              Send us your information and prescription numbers below. We’ll
+              review the request and contact you if we need clarification.
             </Paragraph>
           </div>
         </Container>

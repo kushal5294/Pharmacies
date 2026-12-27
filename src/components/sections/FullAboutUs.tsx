@@ -11,8 +11,7 @@ export const FullAboutUs = () => {
       <Container className="space-y-10 md:space-y-12 -mt-4">
         <div className="p-6 rounded-xl text-center mx-auto space-y-4">
           <Title>
-            Find out more about our pharmacy, what we believe in, and how we
-            help those we serve.
+            A pharmacy that knows the people it serves.
           </Title>
         </div>
 
@@ -25,9 +24,9 @@ export const FullAboutUs = () => {
             >
               <h3 className="text-2xl font-bold mb-4">Our Mission Statement</h3>
               <p className="text-lg leading-relaxed">
-                To improve our clients' overall quality of health and wellness
-                by encouraging the proper effective use of medications through
-                exceptional products and services.
+                We want pharmacy care to feel personal. That means taking time
+                to listen, answer questions, and help you feel confident about
+                the medicines you take.
               </p>
             </div>
           </div>
@@ -38,24 +37,21 @@ export const FullAboutUs = () => {
 
             <div className="space-y-4">
               <Paragraph>
-                We were established to promote the health of our community in{" "}
-                {pharmacy.city}, {pharmacy.state}. We are dedicated to ensuring
-                that each person we serve is satisfactorily given the services
-                and products needed to attain an optimal level of wellness.
+                {pharmacy.name} was built to give people in {pharmacy.city} a
+                more personal option for their prescriptions. We help with
+                refills, transfers, delivery, and the questions that come up
+                when you are managing your medications.
               </Paragraph>
 
               <Paragraph>
-                The members of our team all share our mission of improving the
-                lives of our clients. They have undergone the necessary
-                training, background checks, and interviews to assure that they
-                are capable of providing exceptional pharmaceutical services.
+                Our team takes the time to listen before offering an answer. If
+                something about a medication is unclear, we’ll explain it in
+                plain language and help you figure out the next step.
               </Paragraph>
 
               <Paragraph>
-                At {pharmacy.name}, we treat you as if you were a member of our
-                family. We get to know you, your health conditions, and the
-                medicines you are taking so we can provide services that are
-                suitable for your specific needs and preferences.
+                Your prescriptions are part of your daily routine. We keep your
+                schedule and preferences in mind when we help you manage them.
               </Paragraph>
             </div>
           </div>
@@ -64,8 +60,7 @@ export const FullAboutUs = () => {
         <div className="text-center mx-auto space-y-4 max-w-2xl pt-0 md:pt-5">
           <div className="brand-box-shadow bg-gray-200 border border-[#175a81] p-6 rounded-xl">
             <Paragraph>
-              If you are interested in learning more about our pharmacy in{" "}
-              {pharmacy.city}, {pharmacy.state}, you may call us at{" "}
+              Want to learn more about {pharmacy.name}? Call us at{" "}
               <a
                 href={`tel:${phone}`}
                 style={{ color: darkBlue }}

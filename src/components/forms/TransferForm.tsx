@@ -474,7 +474,7 @@ export default function TransferForm() {
                 e.currentTarget.style.backgroundColor = "transparent";
               }}
             >
-              {isLoading ? "Sending..." : "Transfer prescriptions"}
+              {isLoading ? "Sending..." : "Transfer Prescriptions"}
             </button>
           </div>
         </form>

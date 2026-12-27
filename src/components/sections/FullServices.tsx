@@ -6,20 +6,18 @@ import { Title } from "../shared/Title";
 import { phone } from "../../utils/constants";
 import { Link } from "react-router-dom";
 import { darkBlue } from "../../utils/constants";
-import { pharmacy } from "../../config/pharmacies";
 export const FullServices = () => {
   return (
     <section id="services" className="mb-13 mt-15">
       <Container className="space-y-10 md:space-y-12 -mt-4">
         <div className="text-center mx-auto space-y-4">
           <Title>
-            Our services are designed to enhance your quality of life.
+            Help with the parts of pharmacy care that take the most time.
           </Title>
           <Paragraph>
-            At {pharmacy.name}, we are dedicated to improving the health of the{" "}
-            {pharmacy.city}, {pharmacy.state} community. Through personalized services, affordable
-            products, and a compassionate staff, we provide the support you need
-            to enhance your health and wellness.
+            From refills and transfers to delivery and medication packaging,
+            choose the service you need below. If you are unsure, call us and we
+            can walk through the options with you.
           </Paragraph>
         </div>
 

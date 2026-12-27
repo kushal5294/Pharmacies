@@ -255,7 +255,7 @@ export const AutoRefillForm = () => {
                 e.currentTarget.style.backgroundColor = "transparent";
               }}
             >
-              {isLoading ? "Sending..." : "Request auto refill"}
+              {isLoading ? "Sending..." : "Request Auto Refill"}
             </button>
           </div>
         </form>

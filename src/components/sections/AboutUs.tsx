@@ -35,9 +35,9 @@ export const AboutUsComp = () => {
         <div className="w-full md:w-7/12 lg:w-1/2 flex flex-col space-y-4 text-center md:text-left">
           <Title> Mission Statement </Title>
           <Paragraph>
-            Our mission is to improve our clients’ overall quality of health and
-            wellness by encouraging the proper effective use of medications
-            through exceptional products and services.
+            We make pharmacy care more personal by helping our neighbors
+            understand their medications, stay on track, and get answers from
+            people who know them.
           </Paragraph>
 
           <div className="pt-4 md:pt-8 flex justify-center lg:justify-start gap-4">

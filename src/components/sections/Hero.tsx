@@ -39,13 +39,11 @@ export const Hero = () => {
             </span>
           </h1>
 
-          <Paragraph className="mt-5">
-            You need a pharmacy that does more than filling your prescriptions.
-            You deserve a pharmacy that looks out for you. At our pharmacy in{" "}
-            {pharmacy.city}, {pharmacy.state}, we operate with your health as our number one
-            priority. Browse the rest of our website to learn how we can help
-            you.
-          </Paragraph>
+            <Paragraph className="mt-5">
+              Prescriptions are only part of the job. We’re here to answer
+              questions, help you stay on track, and make pharmacy care feel
+              personal in {pharmacy.city}, {pharmacy.state}.
+            </Paragraph>
         </div>
 
         {/* Image container with continuous teal glow for all screen sizes */}

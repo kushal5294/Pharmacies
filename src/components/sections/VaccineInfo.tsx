@@ -19,18 +19,17 @@ export const VaccineInfo = () => {
 
             <div className="space-y-4">
               <Paragraph>
-                Whether you're preparing for travel, safeguarding your health,
-                or keeping up with recommended immunizations,{" "}
+                Need a routine vaccine, a travel vaccine, or an immunization you
+                missed?{" "}
                 <span style={{ color: darkBlue }} className="font-bold">
                   {pharmacy.name}
                 </span>{" "}
-                makes it easy to stay on top of your vaccinations. Visit us
-                today for quick, convenient, and professional vaccine services
-                to protect yourself and your loved ones.
+                can tell you what we offer and what to expect. We’ll answer your
+                questions before you leave.
               </Paragraph>
 
               <Paragraph>
-                Should you have inquiries about this service, you may call us at{" "}
+                Have a question or want to schedule a visit? Call us at{" "}
                 <a
                   style={{ color: darkBlue }}
                   className="font-semibold hover:underline"

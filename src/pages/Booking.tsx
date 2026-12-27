@@ -3,7 +3,6 @@ import { Banner } from "../components/elements/Banner";
 import { BookingForm } from "../components/forms/BookingForm";
 import { Container } from "../components/shared/Container";
 import { Paragraph } from "../components/shared/Paragraph";
-import { darkBlue } from "../utils/constants";
 import { pharmacy } from "../config/pharmacies";
 
 export const Booking = () => {
@@ -21,13 +20,9 @@ export const Booking = () => {
         <Container className="space-y-10 md:space-y-12 -mt-4">
           <div className="text-center mx-auto space-y-4">
             <Paragraph>
-              Your health is our priority at{" "}
-              <span style={{ color: darkBlue }} className="font-bold">
-                {pharmacy.name}
-              </span>
-              . Please use the form below to request your vaccination
-              appointment. After you submit your details, a member of our team
-              will contact you to confirm your date and time.
+              Use the form below to request a vaccination appointment. Tell us
+              which service you need and when you’d prefer to come in. We’ll
+              call to confirm the appointment.
             </Paragraph>
           </div>
         </Container>

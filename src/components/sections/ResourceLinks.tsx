@@ -9,10 +9,10 @@ export const ResourceLinks: FC = () => {
   return (
     <Container>
       <div className=" p-6 rounded-xl text-center mx-auto space-y-4 mt-5">
-        <Title>Learn more</Title>
+        <Title>Trusted medication resources</Title>
         <Paragraph>
-          Navigate these helpful resources to better understand your
-          medications.
+          A short list of reliable places to learn more about medications and
+          safe medication use.
         </Paragraph>
       </div>
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mt-7 mb-11">

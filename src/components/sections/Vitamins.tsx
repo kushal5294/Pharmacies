@@ -4,7 +4,6 @@ import { Title } from "../shared/Title";
 import { phone } from "../../utils/constants";
 import { Link } from "react-router-dom";
 import { darkBlue } from "../../utils/constants";
-import { pharmacy } from "../../config/pharmacies";
 
 export const Vitamins = () => {
   return (
@@ -16,16 +15,14 @@ export const Vitamins = () => {
 
             <div className="space-y-4">
               <Paragraph>
-                When the food you eat can't fulfill your needed intake of
-                nutrients, vitamins and supplements can help. At our pharmacy in{" "}
-                {pharmacy.city}, {pharmacy.state}, we offer a variety of vitamins and supplements
-                that can help you boost your health. You can take your pick of
-                quality, budget-friendly products that are suitable for
-                different needs and conditions.
+                Looking for a vitamin or supplement? We carry products for
+                common needs. If you are comparing options, ask us about the
+                ingredients, directions, or how a product may fit with your
+                current medications.
               </Paragraph>
 
               <Paragraph>
-                Should you have inquiries about this service, you may call us at{" "}
+                Not sure what to choose? Call us at{" "}
                 <a
                   style={{ color: darkBlue }}
                   className="font-semibold hover:underline"

@@ -21,13 +21,12 @@ export const Transfer = () => {
         <Container className="space-y-10 md:space-y-12 -mt-4">
           <div className="text-center mx-auto space-y-4">
             <Paragraph>
-              Want to transfer your prescription from another pharmacy to{" "}
+              Moving your prescriptions from another pharmacy to{" "}
               <span style={{ color: darkBlue }} className="font-bold">
                 {pharmacy.name}
               </span>
-              ? All you will need to do is to request for a transfer of your
-              prescriptions by filling out the form provided. We will take care
-              of the rest.
+              ? Fill out the form with your current pharmacy and prescription
+              details, and we’ll handle the transfer steps with them.
             </Paragraph>
           </div>
         </Container>

@@ -3,7 +3,6 @@ import { Container } from "../components/shared/Container";
 import { Paragraph } from "../components/shared/Paragraph";
 import { Banner } from "../components/elements/Banner";
 import { ContactForm } from "../components/forms/ContactForm";
-import { darkBlue } from "../utils/constants";
 import { pharmacy } from "../config/pharmacies";
 
 export const ContactUs = () => {
@@ -21,13 +20,8 @@ export const ContactUs = () => {
         <Container className="space-y-10 md:space-y-12 -mt-4">
           <div className="text-center mx-auto space-y-4">
             <Paragraph>
-              <span style={{ color: darkBlue }} className="font-bold">
-                {pharmacy.name}
-              </span>{" "}
-              cares about you. If you have any questions, concerns, or
-              suggestions, we encourage you to send us a message using the form
-              provided. One of our representatives will get back to you as soon
-              as possible.
+              Have a question or comment? Send it below and our pharmacy team
+              will get back to you.
             </Paragraph>
           </div>
         </Container>

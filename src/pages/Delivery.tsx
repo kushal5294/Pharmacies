@@ -3,7 +3,6 @@ import { Container } from "../components/shared/Container";
 import { Paragraph } from "../components/shared/Paragraph";
 import { Banner } from "../components/elements/Banner";
 import { DeliveryForm } from "../components/forms/DeliveryForm";
-import { darkBlue } from "../utils/constants";
 import { pharmacy } from "../config/pharmacies";
 
 export const Delivery = () => {
@@ -21,13 +20,9 @@ export const Delivery = () => {
         <Container className="space-y-10 md:space-y-12 -mt-4">
           <div className="text-center mx-auto space-y-4">
             <Paragraph>
-              Don’t have the time to personally pick up your medicines? Not a
-              problem! For your convenience,{" "}
-              <span style={{ color: darkBlue }} className="font-bold">
-                {pharmacy.name}
-              </span>{" "}
-              can deliver your medications directly to your doorstep. To get
-              started, please fill out the form provided.
+              Tell us where to deliver your medications and how to reach you.
+              We’ll review the request and contact you if we need anything
+              else.
             </Paragraph>
           </div>
         </Container>
