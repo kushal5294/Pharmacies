@@ -118,22 +118,12 @@ export const ContactInfo = () => {
                   />
                 </svg>
                 <div className="contact-hours-list w-full max-w-xs">
-                  <p className="flex justify-between gap-4">
-                    <span>MTu:</span>
-                    <span>8:30 AM - 5:00 PM</span>
-                  </p>
-                  <p className="flex justify-between gap-4">
-                    <span>WTh:</span>
-                    <span>8:30 AM - 4:30 PM</span>
-                  </p>
-                  <p className="flex justify-between gap-4">
-                    <span>Fri:</span>
-                    <span>8:30 AM - 3:30 PM</span>
-                  </p>
-                  <p className="flex justify-between gap-4">
-                    <span>Weekend:</span>
-                    <span>Closed</span>
-                  </p>
+                  {pharmacy.hours.map(({ label, value }) => (
+                    <p key={label} className="flex justify-between gap-4">
+                      <span>{label}:</span>
+                      <span>{value}</span>
+                    </p>
+                  ))}
                 </div>
               </div>
             </div>

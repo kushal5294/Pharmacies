@@ -22,6 +22,7 @@ export interface PharmacyConfig {
   privacyNoticePath: string;
   mapEmbedUrl: string;
   mapLink: string;
+  hours: Array<{ label: string; value: string }>;
   banner?: string;
 }
 
@@ -50,6 +51,11 @@ const pharmacies: Record<PharmacyId, PharmacyConfig> = {
       "https://maps.google.com/maps?q=23485+Eureka+Rd,+Taylor,+MI+48184&output=embed&z=17",
     mapLink:
       "https://www.google.com/maps/search/?api=1&query=23485+Eureka+Rd%2C+Taylor%2C+MI+48184",
+    hours: [
+      { label: "MF", value: "9:00 AM - 6:00 PM" },
+      { label: "Sat", value: "9:00 AM - 2:00 PM" },
+      { label: "Sun", value: "Closed" },
+    ],
     banner: "Now Open",
   },
   brighton: {
@@ -76,6 +82,11 @@ const pharmacies: Record<PharmacyId, PharmacyConfig> = {
       "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d11759.247922109671!2d-83.78533797228832!3d42.53804857227368!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88234f8af2baedad%3A0x6e0d996d4397fc78!2s8688%20W%20Grand%20River%20Ave%2C%20Brighton%2C%20MI%2048116!5e0!3m2!1sen!2sus!4v1760290643019!5m2!1sen!2sus",
     mapLink:
       "https://www.google.com/maps/search/?api=1&query=8688+W.+Grand+River+Ave,+Brighton,+MI+48116",
+    hours: [
+      { label: "M-F", value: "9:00 AM - 6:00 PM" },
+      { label: "Sat", value: "9:00 AM - 3:00 PM" },
+      { label: "Sun", value: "Closed" },
+    ],
     banner: "Now Open",
   },
   wayne: {
@@ -101,6 +112,12 @@ const pharmacies: Record<PharmacyId, PharmacyConfig> = {
     mapEmbedUrl:
       "https://maps.google.com/maps?q=34815+W+Michigan+Ave+Ste+B,+Wayne,+MI+48184&output=embed&z=17",
     mapLink: "https://maps.app.goo.gl/kXTa7SfGp5HPwBSd7",
+    hours: [
+      { label: "MTu", value: "8:30 AM - 5:00 PM" },
+      { label: "WTh", value: "8:30 AM - 4:30 PM" },
+      { label: "Fri", value: "8:30 AM - 3:30 PM" },
+      { label: "Weekend", value: "Closed" },
+    ],
   },
 };
 
