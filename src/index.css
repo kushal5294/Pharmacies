@@ -124,6 +124,19 @@ body {
   background: rgba(36, 107, 146, 0.12);
 }
 
+.marquee-track {
+  animation: marquee-left var(--marquee-duration, 300s) linear infinite;
+}
+
+@keyframes marquee-left {
+  0% {
+    transform: translateX(-50%);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+
 .mobile-action-link:not(.mobile-action-link-primary):hover {
   background: rgba(217, 237, 245, 0.42);
   color: #246b92;
