@@ -26,7 +26,9 @@ export const LongTermCare = () => {
         text={
           <>
             <span className="sm:hidden">Long Term Care</span>
-            <span className="hidden sm:inline">Long Term Care and Hospice Care</span>
+            <span className="hidden sm:inline">
+              Long Term Care and Hospice Care
+            </span>
           </>
         }
       />
@@ -90,7 +92,7 @@ export const LongTermCare = () => {
             <div className="space-y-4">
               <p className="section-kicker">Hospice Care</p>
               <Title>Medication support focused on comfort.</Title>
-              <Paragraph>
+              <Paragraph className="mb-6">
                 We provide hospice medication services to ensure a smooth
                 transition from health maintenance medications to end of life
                 medications for pain, anxiety, and depression. Our pharmacy is
