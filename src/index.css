@@ -645,78 +645,88 @@ main.page-without-mist section::after {
   border-radius: 9999px;
   background: linear-gradient(90deg, #175a81 0 50%, #f74d4d 50% 100%);
   opacity: 0.82;
-  transform: translateY(calc(var(--amp) * var(--p) * -9px))
-    rotate(calc(var(--angle) + var(--amp) * var(--p) * var(--turn)));
+  transform: translateY(calc(var(--amp) * var(--p) * -4px))
+    rotate(calc(var(--angle) + var(--amp) * var(--p) * var(--turn)))
+    scale(calc(1 + var(--amp) * 0.015));
   animation: card-pill-float 2.4s ease-in-out infinite alternate;
-  transition: --amp 1.2s ease;
+  transition: --amp 1.2s ease, filter 1.2s ease;
   will-change: transform, opacity;
 }
 
 .card-pill-one {
   --angle: -48deg;
-  --turn: 9deg;
+  --turn: 5deg;
   top: 8%;
   right: 8%;
   width: 3.6rem;
   height: 1.35rem;
   animation-duration: 2.1s;
+  animation-delay: -0.55s;
 }
 
 .card-pill-two {
   --angle: -14deg;
-  --turn: 7deg;
+  --turn: 4deg;
   top: 36%;
   right: 15%;
   width: 1.55rem;
   height: 0.62rem;
   animation-duration: 2.8s;
+  animation-delay: -1.15s;
 }
 
 .card-pill-three {
   --angle: 76deg;
-  --turn: 10deg;
+  --turn: 6deg;
   top: 24%;
   right: 5%;
   width: 1.55rem;
   height: 0.72rem;
   animation-duration: 2.5s;
+  animation-delay: -0.25s;
 }
 
 .card-pill-four {
   --angle: 22deg;
-  --turn: 8deg;
+  --turn: 5deg;
   top: 52%;
   right: 2%;
   width: 1.25rem;
   height: 0.58rem;
   animation-duration: 3.1s;
+  animation-delay: -1.6s;
 }
 
 .card-pill-five {
   --angle: -35deg;
-  --turn: 10deg;
+  --turn: 6deg;
   top: 69%;
   right: 10%;
   width: 3rem;
   height: 1.1rem;
   animation-duration: 2.7s;
+  animation-delay: -0.9s;
 }
 
 .card-pill-six {
   --angle: 48deg;
-  --turn: 8deg;
+  --turn: 5deg;
   top: 86%;
   right: 8%;
   width: 1.2rem;
   height: 0.58rem;
   opacity: 0.42;
   animation-duration: 3.3s;
+  animation-delay: -2s;
 }
 
 @media (min-width: 1024px) {
   .brand-card-accent:hover .card-pill,
   .brand-card-accent:focus-within .card-pill {
     --amp: 1;
+    filter:
+      drop-shadow(0 0 3px rgba(23, 90, 129, 0.18))
+      drop-shadow(0 0 4px rgba(247, 77, 77, 0.12));
   }
 }
 
@@ -725,6 +735,7 @@ main.page-without-mist section::after {
     --amp: 0 !important;
     --p: 0;
     animation: none;
+    filter: none;
     transition: none;
   }
 }
