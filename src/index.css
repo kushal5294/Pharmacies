@@ -805,7 +805,6 @@ main.page-without-mist section::after {
 
 @media (min-width: 1024px) {
   .card-hover:hover {
-    transform: translateY(-4px);
     box-shadow:
       0 20px 38px rgba(23, 90, 129, 0.14),
       0 8px 18px rgba(247, 77, 77, 0.08);
