@@ -88,7 +88,7 @@ const pharmacies: Record<PharmacyId, PharmacyConfig> = {
       "https://www.google.com/maps/search/?api=1&query=8688+W.+Grand+River+Ave,+Brighton,+MI+48116",
     hours: [
       { label: "M-F", value: "9:00 AM - 6:00 PM" },
-      { label: "Sat", value: "9:00 AM - 3:00 PM" },
+      { label: "Sat", value: "9:00 AM - 2:00 PM" },
       { label: "Sun", value: "Closed" },
     ],
     offersLongTermCare: true,

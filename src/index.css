@@ -587,7 +587,7 @@ main.page-without-mist section::after {
 .brand-card-accent {
   isolation: isolate;
   position: relative;
-  overflow: hidden;
+  overflow: visible;
 }
 
 .brand-card-accent > *:not(.card-decoration) {
@@ -595,10 +595,42 @@ main.page-without-mist section::after {
   z-index: 1;
 }
 
+@keyframes card-red-glow-pulse {
+  0%,
+  100% {
+    transform: scale(0.998) translateX(-1px);
+  }
+  25% {
+    transform: scale(1.002) translateX(0);
+  }
+  50% {
+    transform: scale(1.004) translateX(1px);
+  }
+  75% {
+    transform: scale(1.001) translateX(0);
+  }
+}
+
+.brand-card-accent::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: -3px;
+  border-radius: inherit;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 700ms ease;
+  border: 1px solid rgba(247, 77, 77, 0.62);
+  box-shadow: 0 0 26px 6px rgba(247, 77, 77, 0.52);
+  filter: blur(7px);
+}
+
 .card-decoration {
   position: absolute;
   z-index: 0;
   inset: 0;
+  overflow: hidden;
+  border-radius: inherit;
   pointer-events: none;
   -webkit-mask-image: linear-gradient(
     to bottom,
@@ -721,6 +753,12 @@ main.page-without-mist section::after {
 }
 
 @media (min-width: 1024px) {
+  .brand-card-accent:hover::after,
+  .brand-card-accent:focus-within::after {
+    opacity: 0.54;
+    animation: card-red-glow-pulse 8s ease-in-out infinite;
+  }
+
   .brand-card-accent:hover .card-pill,
   .brand-card-accent:focus-within .card-pill {
     --amp: 1;
@@ -731,6 +769,11 @@ main.page-without-mist section::after {
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .brand-card-accent::after {
+    animation: none !important;
+    opacity: 0 !important;
+  }
+
   .card-pill {
     --amp: 0 !important;
     --p: 0;
