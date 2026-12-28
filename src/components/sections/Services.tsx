@@ -7,11 +7,36 @@ import SellingPoint from "../elements/SellingPoint";
 import { pharmacy } from "../../config/pharmacies";
 
 export const Services = () => {
-  const visibleServices = services.filter(
+  const transferService = services.find(
+    (service) => service.title === "Transfer Prescription",
+  )!;
+  const refillService = services.find(
+    (service) => service.title === "Refill Prescription",
+  )!;
+  const inHomeVaccinesService = {
+    title: "In-Home Vaccinations",
+    description: "Ask about bringing select vaccinations to your home.",
+    icon: (
+      <img
+        src="/assets/logos/needle.svg"
+        alt="In-home vaccinations"
+        className="w-8 h-8"
+      />
+    ),
+    buttonLink: "/booking",
+    buttonText: "Book",
+  };
+  const secondService = pharmacy.offersInHomeVaccines
+    ? inHomeVaccinesService
+    : refillService;
+  const remainingServices = services.filter(
     (service) =>
+      service.title !== "Transfer Prescription" &&
+      service.title !== "Refill Prescription" &&
       (service.title !== "Long-Term & Hospice Care" || pharmacy.offersLongTermCare) &&
       (service.title !== "Automatic Refill" || !pharmacy.offersLongTermCare),
   );
+  const visibleServices = [transferService, secondService, ...remainingServices];
 
   return (
     <section id="services" className="home-services-section">

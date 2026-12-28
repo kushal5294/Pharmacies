@@ -43,8 +43,7 @@ export const Footer = () => {
                 const isAboutUs =
                   item.text.toLowerCase() === "about us" ||
                   item.text.toLowerCase() === "resources" ||
-                  item.text.toLowerCase() === "vaccines" ||
-                  item.text.toLowerCase() === "long-term care";
+                  item.text.toLowerCase() === "vaccines";
                 const isLastItem = key === navItems.length - 1;
 
                 return (
