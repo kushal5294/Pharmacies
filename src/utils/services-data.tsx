@@ -40,13 +40,12 @@ export const services = [
     buttonText: "Schedule",
   },
   {
-    title: "Long-Term Care",
-    description:
-      "Medication packaging for residents, facilities, and caregivers.",
+    title: "Long-Term & Hospice Care",
+    description: "Medication support for long-term and hospice care.",
     icon: (
       <img
         src="/assets/logos/long-term-care.svg"
-        alt="Long-term care services"
+        alt="Long-term care and hospice services"
         className="w-8 h-8"
       />
     ),

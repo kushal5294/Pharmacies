@@ -10,7 +10,7 @@ import { pharmacy } from "../../config/pharmacies";
 export const FullServices = () => {
   const visibleServices = services.filter(
     (service) =>
-      service.title !== "Long-Term Care" || pharmacy.offersLongTermCare,
+      service.title !== "Long-Term Care & Hospice" || pharmacy.offersLongTermCare,
   );
 
   return (
