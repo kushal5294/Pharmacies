@@ -1,7 +1,7 @@
 import React from "react";
 
 interface BannerProps {
-  text: string;
+  text: React.ReactNode;
 }
 
 export const Banner: React.FC<BannerProps> = ({ text }) => {

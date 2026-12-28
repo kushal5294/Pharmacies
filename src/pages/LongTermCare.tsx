@@ -1,10 +1,5 @@
 import { Helmet } from "react-helmet-async";
-import {
-  ArrowRight,
-  BedDouble,
-  ClipboardList,
-  HeartPulse,
-} from "lucide-react";
+import { ArrowRight, BedDouble, ClipboardList, HeartPulse } from "lucide-react";
 import { Link, Navigate } from "react-router-dom";
 import { Banner } from "../components/elements/Banner";
 import { Container } from "../components/shared/Container";
@@ -27,14 +22,23 @@ export const LongTermCare = () => {
           content={`Learn about long term care at home and hospice medication services from ${pharmacy.name} in ${pharmacy.city}, ${pharmacy.state}.`}
         />
       </Helmet>
-      <Banner text="Long Term Care and Hospice Care" />
+      <Banner
+        text={
+          <>
+            <span className="sm:hidden">Long Term Care</span>
+            <span className="hidden sm:inline">Long Term Care and Hospice Care</span>
+          </>
+        }
+      />
 
       <main className="page-without-mist mb-16 mt-12">
         <Container className="space-y-12 md:space-y-16">
           <section className="page-reveal grid items-center gap-10 lg:grid-cols-[1.05fr_0.95fr] lg:gap-16">
             <div className="space-y-6 text-center lg:text-left">
               <p className="section-kicker">Long Term Care at Home</p>
-              <Title>Support that helps care at home feel more manageable.</Title>
+              <Title>
+                Support that helps care at home feel more manageable.
+              </Title>
               <Paragraph>
                 We understand the unique challenges faced by caregivers caring
                 for a loved one at home, and are here to meet those challenges
@@ -62,9 +66,15 @@ export const LongTermCare = () => {
               <div className="absolute -right-12 -top-12 h-40 w-40 rounded-full bg-[#f74d4d]/15 blur-2xl" />
               <div className="absolute -bottom-16 -left-12 h-44 w-44 rounded-full bg-[#175a81]/15 blur-2xl" />
               <div className="relative flex min-h-64 flex-col items-center justify-center gap-5 text-center text-[#175a81]">
-                <BedDouble aria-hidden="true" className="h-20 w-20" strokeWidth={1.5} />
+                <BedDouble
+                  aria-hidden="true"
+                  className="h-20 w-20"
+                  strokeWidth={1.5}
+                />
                 <div>
-                  <p className="text-heading-2 text-xl font-bold">Care at home</p>
+                  <p className="text-heading-2 text-xl font-bold">
+                    Care at home
+                  </p>
                   <p className="mt-2 text-heading-3">
                     Medication support for the people and routines that matter
                     most.
@@ -104,7 +114,11 @@ export const LongTermCare = () => {
               </div>
             </div>
             <div className="brand-box-shadow rounded-3xl border border-[#175a81]/25 bg-[#f7f6f2]/70 p-7 text-center sm:p-9">
-              <HeartPulse aria-hidden="true" className="mx-auto h-14 w-14 text-[#175a81]" strokeWidth={1.5} />
+              <HeartPulse
+                aria-hidden="true"
+                className="mx-auto h-14 w-14 text-[#175a81]"
+                strokeWidth={1.5}
+              />
               <p className="mt-5 text-lg font-bold text-heading-2">
                 Clear medication support when it matters most.
               </p>
@@ -124,8 +138,8 @@ export const LongTermCare = () => {
                   </span>
                 </div>
                 <p className="text-lg font-semibold leading-8 text-heading-2">
-                  From hospital, rehab, or assisted living back to home, we
-                  help keep the medication transition organized.
+                  From hospital, rehab, or assisted living back to home, we help
+                  keep the medication transition organized.
                 </p>
               </div>
               <p className="text-lg leading-8 text-heading-2">
