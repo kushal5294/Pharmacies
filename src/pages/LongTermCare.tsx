@@ -89,7 +89,7 @@ export const LongTermCare = () => {
           <div className="long-term-section-divider" aria-hidden="true" />
 
           <section className="page-reveal page-reveal-delay-2 grid items-center gap-8 lg:grid-cols-[1.15fr_0.85fr]">
-            <div className="space-y-4">
+            <div className="space-y-4 text-center lg:text-left">
               <p className="section-kicker">Hospice Care</p>
               <Title>Medication support focused on comfort.</Title>
               <Paragraph className="mb-6">

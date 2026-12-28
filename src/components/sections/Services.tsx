@@ -23,7 +23,7 @@ export const Services = () => {
         className="w-8 h-8"
       />
     ),
-    buttonLink: "/booking",
+    buttonLink: "/vaccines",
     buttonText: "Book",
   };
   const secondService = pharmacy.offersInHomeVaccines

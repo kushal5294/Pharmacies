@@ -85,7 +85,7 @@ export const services = [
         className="w-8 h-8"
       />
     ),
-    buttonLink: "/long-term-care",
+    buttonLink: "/long-term-and-hospice-care",
     buttonText: "Explore",
   },
 

@@ -29,7 +29,7 @@ const scrollToTopPaths = new Set([
   "/auto-refill",
   "/deliver",
   "/talk-to-our-pharmacist",
-  "/long-term-care",
+  "/long-term-and-hospice-care",
   "/special-packaging",
   "/vitamins-and-supplements",
   "/services",
@@ -77,7 +77,10 @@ function App() {
           <Route path="/booking" element={<Booking />} />
           <Route path="/about-us" element={<AboutUs />} />
           <Route path="/services" element={<Services />} />
-          <Route path="/long-term-care" element={<LongTermCare />} />
+          <Route
+            path="/long-term-and-hospice-care"
+            element={<LongTermCare />}
+          />
           <Route path="/contact-us" element={<ContactUs />} />
           <Route path="/refill" element={<Refill />} />
           <Route path="/transfer" element={<Transfer />} />

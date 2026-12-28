@@ -619,6 +619,8 @@ main.page-without-mist section::after {
   border-radius: 9999px;
   background: linear-gradient(90deg, #175a81 0 50%, #f74d4d 50% 100%);
   opacity: 0.82;
+  transition: transform 680ms cubic-bezier(0.22, 1, 0.36, 1), opacity 680ms ease;
+  will-change: transform, opacity;
 }
 
 .card-pill-one {
@@ -668,6 +670,37 @@ main.page-without-mist section::after {
   height: 0.58rem;
   opacity: 0.42;
   transform: rotate(48deg);
+}
+
+@media (min-width: 1024px) {
+  .brand-card-accent:hover .card-pill-one {
+    transform: translate(12px, -10px) rotate(-48deg);
+  }
+
+  .brand-card-accent:hover .card-pill-two {
+    transform: translate(14px, 8px) rotate(-14deg);
+    transition-delay: 70ms;
+  }
+
+  .brand-card-accent:hover .card-pill-three {
+    transform: translate(10px, -7px) rotate(76deg);
+    transition-delay: 110ms;
+  }
+
+  .brand-card-accent:hover .card-pill-four {
+    transform: translate(12px, 10px) rotate(22deg);
+    transition-delay: 150ms;
+  }
+
+  .brand-card-accent:hover .card-pill-five {
+    transform: translate(16px, 11px) rotate(-35deg);
+    transition-delay: 190ms;
+  }
+
+  .brand-card-accent:hover .card-pill-six {
+    transform: translate(9px, 8px) rotate(48deg);
+    transition-delay: 230ms;
+  }
 }
 
 @media (max-width: 1023px) {
