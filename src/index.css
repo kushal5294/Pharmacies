@@ -584,6 +584,98 @@ main.page-without-mist section::after {
   box-shadow: var(--brand-card-shadow);
 }
 
+.brand-card-accent {
+  isolation: isolate;
+  position: relative;
+  overflow: hidden;
+}
+
+.brand-card-accent > *:not(.card-decoration) {
+  position: relative;
+  z-index: 1;
+}
+
+.card-decoration {
+  position: absolute;
+  z-index: 0;
+  inset: 0;
+  pointer-events: none;
+  -webkit-mask-image: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.48) 0%,
+    rgba(0, 0, 0, 0.18) 100%
+  );
+  mask-image: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.48) 0%,
+    rgba(0, 0, 0, 0.18) 100%
+  );
+}
+
+.card-pill {
+  position: absolute;
+  width: 2.6rem;
+  height: 1rem;
+  border-radius: 9999px;
+  background: linear-gradient(90deg, #175a81 0 50%, #f74d4d 50% 100%);
+  opacity: 0.82;
+}
+
+.card-pill-one {
+  top: 8%;
+  right: 8%;
+  width: 3.6rem;
+  height: 1.35rem;
+  transform: rotate(-48deg);
+}
+
+.card-pill-two {
+  top: 36%;
+  right: 15%;
+  width: 1.55rem;
+  height: 0.62rem;
+  transform: rotate(-14deg);
+}
+
+.card-pill-three {
+  top: 24%;
+  right: 5%;
+  width: 1.55rem;
+  height: 0.72rem;
+  transform: rotate(76deg);
+}
+
+.card-pill-four {
+  top: 52%;
+  right: 2%;
+  width: 1.25rem;
+  height: 0.58rem;
+  transform: rotate(22deg);
+}
+
+.card-pill-five {
+  top: 69%;
+  right: 10%;
+  width: 3rem;
+  height: 1.1rem;
+  transform: rotate(-35deg);
+}
+
+.card-pill-six {
+  top: 86%;
+  right: 12%;
+  width: 1.2rem;
+  height: 0.58rem;
+  opacity: 0.42;
+  transform: rotate(48deg);
+}
+
+@media (max-width: 1023px) {
+  .card-decoration {
+    display: none;
+  }
+}
+
 .section-kicker {
   display: inline-flex;
   align-items: center;

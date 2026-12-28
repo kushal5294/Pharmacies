@@ -1,4 +1,5 @@
 import { Paragraph } from "../shared/Paragraph";
+import { CardDecoration } from "../elements/CardDecoration";
 
 interface InfoProps {
   title: string;
@@ -9,8 +10,9 @@ interface InfoProps {
 export const Info = ({ title, description, children }: InfoProps) => {
   return (
     <div
-      className="brand-box-shadow p-5 sm:p-6 lg:p-8 rounded-3xl border border-box-border bg-box-bg relative overflow-hidden"
+      className="brand-box-shadow brand-card-accent p-5 sm:p-6 lg:p-8 rounded-3xl border border-box-border bg-box-bg"
     >
+      <CardDecoration />
       <div className="text-heading-1 w-max relative">
         {children}
       </div>

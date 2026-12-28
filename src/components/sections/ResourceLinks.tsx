@@ -5,6 +5,7 @@ import { Paragraph } from "../shared/Paragraph";
 import { Title } from "../shared/Title";
 import { darkBlue } from "../../utils/constants";
 import { resourceLinksData } from "../../utils/full-services-data";
+import { CardDecoration } from "../elements/CardDecoration";
 
 export const ResourceLinks = () => {
   return (
@@ -36,8 +37,9 @@ export const ResourceLinks = () => {
                 href={url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="card-hover card-reveal-up brand-box-shadow flex min-w-0 items-center justify-between gap-4 rounded-xl border border-[#175a81] bg-transparent p-5 transition-colors duration-200"
+                className="brand-card-accent card-hover card-reveal-up brand-box-shadow flex min-w-0 items-center justify-between gap-4 rounded-xl border border-[#175a81] bg-transparent p-5 transition-colors duration-200"
               >
+                <CardDecoration />
                 <div className="min-w-0">
                   <div
                     style={{ color: darkBlue }}

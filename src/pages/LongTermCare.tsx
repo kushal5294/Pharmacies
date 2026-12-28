@@ -18,6 +18,7 @@ import { Title } from "../components/shared/Title";
 import { pharmacy } from "../config/pharmacies";
 import { phone } from "../utils/constants";
 import { Navigate } from "react-router-dom";
+import { CardDecoration } from "../components/elements/CardDecoration";
 
 const supportAreas = [
   {
@@ -155,8 +156,9 @@ export const LongTermCare = () => {
               {supportAreas.map((area) => (
                 <article
                   key={area.title}
-                  className="icon-hover-card card-reveal-up brand-box-shadow rounded-3xl border border-box-border bg-box-bg p-5 sm:p-6"
+                  className="brand-card-accent icon-hover-card card-reveal-up brand-box-shadow rounded-3xl border border-box-border bg-box-bg p-5 sm:p-6"
                 >
+                  <CardDecoration showPills={false} />
                   <div className="mb-5 inline-flex text-[#175a81]">
                     {area.icon}
                   </div>
