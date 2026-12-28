@@ -33,6 +33,7 @@ const scrollToTopPaths = new Set([
   "/special-packaging",
   "/vitamins-and-supplements",
   "/services",
+  "/vaccines",
 ]);
 
 function ScrollToTop() {
