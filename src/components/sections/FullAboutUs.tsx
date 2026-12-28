@@ -1,4 +1,9 @@
-import { ArrowRight, HeartHandshake, MessageCircle, ShieldCheck } from "lucide-react";
+import {
+  ArrowRight,
+  HeartHandshake,
+  MessageCircle,
+  ShieldCheck,
+} from "lucide-react";
 import { Link } from "react-router-dom";
 import { Container } from "../shared/Container";
 import { Paragraph } from "../shared/Paragraph";
@@ -10,17 +15,20 @@ const commitments = [
   {
     icon: <HeartHandshake aria-hidden="true" className="h-6 w-6" />,
     title: "We listen first",
-    description: "We take time to understand your questions and your routine before offering an answer.",
+    description:
+      "We take time to understand your questions and your routine before offering an answer.",
   },
   {
     icon: <MessageCircle aria-hidden="true" className="h-6 w-6" />,
     title: "We keep things clear",
-    description: "If something about a medication is unclear, we explain it in plain language.",
+    description:
+      "If something about a medication is unclear, we explain it in plain language.",
   },
   {
     icon: <ShieldCheck aria-hidden="true" className="h-6 w-6" />,
     title: "We stay familiar",
-    description: "We keep your prescriptions, schedule, and preferences in mind as we help manage them.",
+    description:
+      "We keep your prescriptions, schedule, and preferences in mind as we help manage them.",
   },
 ];
 
@@ -29,9 +37,7 @@ export const FullAboutUs = () => {
     <main className="page-without-mist mb-16 mt-12">
       <Container className="space-y-14 md:space-y-20">
         <section className="page-reveal space-y-5 text-center">
-          <p className="section-kicker">
-            A more personal pharmacy experience
-          </p>
+          <p className="section-kicker">A more personal pharmacy experience</p>
           <Title>A pharmacy that knows the people it serves.</Title>
           <Paragraph className="mx-auto max-w-3xl">
             {pharmacy.name} was built to give people in {pharmacy.city} a more
@@ -66,35 +72,44 @@ export const FullAboutUs = () => {
 
         <section className="page-reveal page-reveal-delay-1 grid gap-8 lg:grid-cols-[0.75fr_1.25fr] lg:items-center lg:gap-16">
           <div className="space-y-4">
-            <p className="section-kicker">
-              How we show up
-            </p>
+            <p className="section-kicker">How we show up</p>
             <Title>Small things make a difference.</Title>
             <Paragraph className="hidden lg:block">
               Good pharmacy care is not only about getting a prescription
-              filled. It is also about having someone available when you need
-              an explanation or a little help sorting out what comes next.
+              filled. It is also about having someone available when you need an
+              explanation or a little help sorting out what comes next.
             </Paragraph>
           </div>
           <div className="stagger-children space-y-2">
             {commitments.map((commitment, index) => (
-              <div key={commitment.title} className="commitment-row card-hover card-reveal-left flex gap-5 py-6">
-                <span className="pt-1 text-sm font-bold text-[#f74d4d]">0{index + 1}</span>
+              <div
+                key={commitment.title}
+                className="commitment-row card-hover card-reveal-left flex gap-5 py-6"
+              >
+                <span className="pt-1 text-sm font-bold text-[#f74d4d]">
+                  0{index + 1}
+                </span>
                 <div className="flex-1">
                   <div className="flex items-center gap-3 text-[#175a81]">
                     {commitment.icon}
-                    <h2 className="font-bold text-heading-2">{commitment.title}</h2>
+                    <h2 className="font-bold text-heading-2">
+                      {commitment.title}
+                    </h2>
                   </div>
-                  <p className="mt-2 leading-7 text-heading-3">{commitment.description}</p>
+                  <p className="mt-2 leading-7 text-heading-3">
+                    {commitment.description}
+                  </p>
                 </div>
               </div>
             ))}
           </div>
         </section>
 
-        <section className="page-reveal page-reveal-delay-2 flex flex-col items-center justify-between gap-5 rounded-2xl border border-[#175a81]/25 bg-[#f7f6f2]/60 p-6 text-center sm:flex-row sm:text-left">
+        <section className="page-reveal page-reveal-delay-2 -mt-12 flex flex-col items-center justify-between gap-5 rounded-2xl border border-[#175a81]/25 bg-[#f7f6f2]/60 p-6 text-center sm:flex-row sm:text-left">
           <div>
-            <h2 className="text-xl font-bold text-heading-2">Have a question for our pharmacy?</h2>
+            <h2 className="text-xl font-bold text-heading-2">
+              Have a question for our pharmacy?
+            </h2>
             <p className="mt-1 text-heading-3">
               Call{" "}
               <a
