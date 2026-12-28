@@ -24,6 +24,7 @@ export interface PharmacyConfig {
   mapLink: string;
   hours: Array<{ label: string; value: string }>;
   offersLongTermCare: boolean;
+  offersInHomeVaccines: boolean;
   banner?: string;
 }
 
@@ -58,6 +59,7 @@ const pharmacies: Record<PharmacyId, PharmacyConfig> = {
       { label: "Sun", value: "Closed" },
     ],
     offersLongTermCare: false,
+    offersInHomeVaccines: false,
     banner: "Now Open",
   },
   brighton: {
@@ -90,6 +92,7 @@ const pharmacies: Record<PharmacyId, PharmacyConfig> = {
       { label: "Sun", value: "Closed" },
     ],
     offersLongTermCare: true,
+    offersInHomeVaccines: true,
     banner: "Now Open",
   },
   wayne: {
@@ -122,6 +125,7 @@ const pharmacies: Record<PharmacyId, PharmacyConfig> = {
       { label: "Weekend", value: "Closed" },
     ],
     offersLongTermCare: false,
+    offersInHomeVaccines: false,
   },
 };
 

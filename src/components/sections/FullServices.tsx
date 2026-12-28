@@ -41,8 +41,16 @@ export const FullServices = () => {
               }
             >
               <Service
-                title={service.title}
-                description={service.description}
+                title={
+                  service.title === "Book An Appointment" && pharmacy.offersInHomeVaccines
+                    ? "In-Home Vaccinations"
+                    : service.title
+                }
+                description={
+                  service.title === "Book An Appointment" && pharmacy.offersInHomeVaccines
+                    ? "Ask about bringing select vaccinations to your home."
+                    : service.description
+                }
                 icon={service.icon}
                 buttonLink={service.buttonLink}
                 buttonText={service.buttonText}
