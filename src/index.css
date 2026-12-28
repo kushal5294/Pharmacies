@@ -690,7 +690,7 @@ main.page-without-mist section::after {
 .long-term-section-divider {
   width: min(100%, 48rem);
   height: 1px;
-  margin: 0 auto;
+  margin: 0 auto 2.5rem;
   background: linear-gradient(
     90deg,
     transparent,
