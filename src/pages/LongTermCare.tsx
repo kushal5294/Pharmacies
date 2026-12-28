@@ -87,6 +87,21 @@ export const LongTermCare = () => {
                 fully equipped to provide prepackaged medications utilized in
                 hospice care for pain, anxiety, and to provide comfort.
               </Paragraph>
+              <div className="flex flex-wrap justify-center gap-3 lg:justify-start">
+                <Link
+                  to="/contact-us"
+                  className="brand-action inline-flex items-center gap-2 rounded-full border border-[#175a81] bg-[#175a81] px-6 py-3 font-bold text-white transition-colors duration-200"
+                >
+                  Talk with our team
+                  <ArrowRight aria-hidden="true" className="h-4 w-4" />
+                </Link>
+                <a
+                  href={`tel:${phone}`}
+                  className="inline-flex items-center rounded-full border border-[#175a81] px-6 py-3 font-bold text-[#175a81] transition-colors duration-200 hover:bg-[#e6f1f5]"
+                >
+                  Call {phone}
+                </a>
+              </div>
             </div>
             <div className="brand-box-shadow rounded-3xl border border-[#175a81]/25 bg-[#f7f6f2]/70 p-7 text-center sm:p-9">
               <HeartPulse aria-hidden="true" className="mx-auto h-14 w-14 text-[#175a81]" strokeWidth={1.5} />
