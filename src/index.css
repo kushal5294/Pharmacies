@@ -663,7 +663,7 @@ main.page-without-mist section::after {
 
 .card-pill-six {
   top: 86%;
-  right: 12%;
+  right: 8%;
   width: 1.2rem;
   height: 0.58rem;
   opacity: 0.42;
@@ -685,6 +685,25 @@ main.page-without-mist section::after {
   letter-spacing: 0.18em;
   line-height: 1.25;
   text-transform: uppercase;
+}
+
+.long-term-section-divider {
+  width: min(100%, 48rem);
+  height: 1px;
+  margin: 0 auto;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(23, 90, 129, 0.2) 28%,
+    rgba(247, 77, 77, 0.16) 72%,
+    transparent
+  );
+}
+
+@media (max-width: 639px) {
+  .long-term-transition-section {
+    display: none;
+  }
 }
 
 .page-reveal {
