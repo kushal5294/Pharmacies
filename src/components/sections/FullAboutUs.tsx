@@ -40,10 +40,10 @@ export const FullAboutUs = () => {
           <p className="section-kicker">A more personal pharmacy experience</p>
           <Title>A pharmacy that knows the people it serves.</Title>
           <Paragraph className="mx-auto max-w-3xl">
-            {pharmacy.name} was built to give people in {pharmacy.city} a more
-            personal option for their prescriptions. We help with refills,
-            transfers, delivery, and the questions that come up when you are
-            managing your medications.
+            {pharmacy.name} gives people in {pharmacy.city} a more personal
+            choice for prescription care. We handle refills, transfers,
+            delivery, and the everyday questions that come with managing
+            medications.
           </Paragraph>
         </section>
 
@@ -75,9 +75,9 @@ export const FullAboutUs = () => {
             <p className="section-kicker">How we show up</p>
             <Title>Small things make a difference.</Title>
             <Paragraph className="hidden lg:block">
-              Good pharmacy care is not only about getting a prescription
-              filled. It is also about having someone available when you need an
-              explanation or a little help sorting out what comes next.
+              Good pharmacy care means more than filling a prescription. It
+              means having someone available when you need an explanation or
+              help deciding what to do next.
             </Paragraph>
           </div>
           <div className="stagger-children space-y-2">

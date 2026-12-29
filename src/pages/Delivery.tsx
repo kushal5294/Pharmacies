@@ -12,7 +12,7 @@ export const Delivery = () => {
         <title>Delivery Services - {pharmacy.name}</title>
         <meta
           name="description"
-          content={`Get your medications delivered to your doorstep. ${pharmacy.shortName} offers convenient and reliable prescription delivery services.`}
+          content={`Ask ${pharmacy.shortName} about prescription delivery in ${pharmacy.city}, ${pharmacy.state}.`}
         />
       </Helmet>
       <Banner text="Delivery Services" />

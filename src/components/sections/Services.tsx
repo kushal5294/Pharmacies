@@ -45,7 +45,8 @@ export const Services = () => {
         <div className="text-center max-w-3xl mx-auto space-y-4">
           <Title> Our Services</Title>
           <Paragraph>
-            Our pharmacy offers quality services at budget-friendly prices.
+            From prescription help to delivery, these are the services people
+            use most often at our pharmacy.
           </Paragraph>
         </div>
         <SellingPoint />

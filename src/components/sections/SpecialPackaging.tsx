@@ -64,13 +64,12 @@ export const SpecialPackaging = () => {
           {/* LEFT CONTENT */}
           <div className="w-full lg:w-2/3 flex flex-col space-y-6 text-center md:text-left">
             <Title>
-              {" "}
-              We help you improve your medication adherence with Dispill®{" "}
+              Keep each dose in its place with Dispill®
             </Title>
 
             <div className="space-y-4">
               <Paragraph>
-                Keeping track of several medications can be a lot. That’s why{" "}
+                Keeping track of several medications can be difficult. That’s why{" "}
                 <span style={{ color: darkBlue }} className="font-bold">
                   {pharmacy.name}
                 </span>{" "}
@@ -78,8 +77,8 @@ export const SpecialPackaging = () => {
                 <span style={{ color: darkBlue }} className="font-bold">
                   Dispill®
                 </span>
-                , a multi-dose package that keeps each dose clearly organized
-                so you can see what to take and when to take it.
+                , a multi-dose package that shows what to take and when to take
+                it.
               </Paragraph>
 
               <Paragraph>

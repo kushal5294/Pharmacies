@@ -20,17 +20,16 @@ export const VaccineInfo = () => {
         <Container className="flex flex-col lg:flex-row gap-10 lg:gap-12 items-stretch">
           {/* LEFT CONTENT */}
           <div className="w-full lg:w-2/3 flex flex-col space-y-6 text-center md:text-left">
-            <Title> Stay Protected, Stay Healthy </Title>
+            <Title>Vaccines for your routine or your next trip.</Title>
 
             <div className="space-y-4">
               <Paragraph>
-                Need a routine vaccine, a travel vaccine, or an immunization you
-                missed?{" "}
+                Need a routine vaccine, a travel vaccine, or one you missed?{" "}
                 <span style={{ color: darkBlue }} className="font-bold">
                   {pharmacy.name}
                 </span>{" "}
-                can tell you what we offer and what to expect. We’ll answer your
-                questions before you leave.
+                can tell you what we offer and what to expect. Bring us your
+                questions and we will walk through them with you.
               </Paragraph>
 
               <Paragraph>

@@ -8,28 +8,56 @@ import { Link } from "react-router-dom";
 import { darkBlue } from "../../utils/constants";
 import { pharmacy } from "../../config/pharmacies";
 export const FullServices = () => {
+  const longTermCareService = services.find(
+    (service) => service.title === "Long-Term & Hospice Care",
+  );
+  const refillService = services.find(
+    (service) => service.title === "Refill Prescription",
+  );
   const visibleServices = services.filter(
     (service) =>
       service.title !== "Long-Term & Hospice Care" || pharmacy.offersLongTermCare,
   );
+  const orderedServices = visibleServices.flatMap((service) => {
+    if (service.title === "Long-Term & Hospice Care") return [];
+    if (service.title === "Refill Prescription" && pharmacy.offersLongTermCare) {
+      return [];
+    }
+    if (
+      service.title === "Transfer Prescription" &&
+      pharmacy.offersLongTermCare &&
+      longTermCareService
+    ) {
+      return [service, longTermCareService];
+    }
+    if (
+      service.title === "Special Packaging" &&
+      pharmacy.offersLongTermCare &&
+      refillService
+    ) {
+      return [service, refillService];
+    }
+    return [service];
+  });
 
   return (
     <section id="services" className="mb-13 mt-15">
       <Container className="space-y-10 md:space-y-12 -mt-4">
         <div className="text-center mx-auto space-y-4">
           <Title>
-            Help with the parts of pharmacy care that take the most time.
+            Practical help for the parts of pharmacy care that take the most time.
           </Title>
           <Paragraph>
-            From refills and transfers to delivery and medication packaging,
-            choose the service you need below. If you are unsure, call us and we
-            can walk through the options with you.
+            Find the service you need below, from prescription transfers and
+            refills to delivery and medication packaging. If you are not sure
+            where to start, call us and we will point you in the right
+            direction.
           </Paragraph>
         </div>
 
         {/* Center last row items */}
         <div className="services-card-grid stagger-children grid grid-cols-2 gap-6 lg:grid-cols-3 lg:gap-8 justify-items-center">
-          {visibleServices.map((service, key) => (
+          {orderedServices.map((service, key) => (
             <div
               key={key}
               className={

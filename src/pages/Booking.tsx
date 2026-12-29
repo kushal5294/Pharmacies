@@ -12,7 +12,7 @@ export const Booking = () => {
         <title>Book an Appointment - {pharmacy.name}</title>
         <meta
           name="description"
-          content={`Schedule your vaccination appointment at ${pharmacy.name} in ${pharmacy.city}, ${pharmacy.state}. Use our simple online form to request a date and time that works for you.`}
+          content={`Request a vaccination appointment at ${pharmacy.name} in ${pharmacy.city}, ${pharmacy.state}.`}
         />
       </Helmet>
       <Banner text="Book An Appointment" />

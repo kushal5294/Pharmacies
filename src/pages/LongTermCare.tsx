@@ -19,7 +19,7 @@ export const LongTermCare = () => {
         <title>Long Term Care and Hospice Care - {pharmacy.name}</title>
         <meta
           name="description"
-          content={`Learn about long term care at home and hospice medication services from ${pharmacy.name} in ${pharmacy.city}, ${pharmacy.state}.`}
+          content={`See how ${pharmacy.name} helps families manage medications at home and supports hospice care in ${pharmacy.city}, ${pharmacy.state}.`}
         />
       </Helmet>
       <Banner

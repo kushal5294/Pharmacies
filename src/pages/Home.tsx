@@ -12,7 +12,7 @@ export const Home = () => {
         <title>{pharmacy.name}</title>
         <meta
           name="description"
-          content={`Your friendly neighborhood pharmacy in ${pharmacy.city}, ${pharmacy.state}, offering prescription refills, delivery, and personalized health services.`}
+          content={`${pharmacy.name} in ${pharmacy.city}, ${pharmacy.state}, offers prescription refills, delivery, and personal help with your medications.`}
         />
       </Helmet>
       {pharmacy.banner && <ComingSoon />}

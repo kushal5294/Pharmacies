@@ -9,7 +9,7 @@ export const Vaccines = () => {
         <title>Vaccines - {pharmacy.name}</title>
         <meta
           name="description"
-          content={`Learn about how you can get safely vaccinated in ${pharmacy.city}, ${pharmacy.state.slice(0, 2).toUpperCase()}.`}
+          content={`See which vaccines are available at ${pharmacy.name} in ${pharmacy.city}, ${pharmacy.state}.`}
         />
       </Helmet>
       <Banner text="Vaccines" />
@@ -29,8 +29,8 @@ export const Vaccines = () => {
               <div>
                 <p className="font-bold text-[#175a81]">In-home vaccinations available</p>
                 <p className="mt-1 text-sm leading-6 text-heading-3">
-                  Contact our team to ask about in-home vaccination options for
-                  you or your family.
+                  Call us to ask whether an in-home vaccination is right for you
+                  or someone in your family.
                 </p>
               </div>
             </div>

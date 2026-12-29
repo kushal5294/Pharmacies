@@ -1,7 +1,7 @@
 export const services = [
   {
     title: "Refill Prescription",
-    description: "We can refill your prescription quick and easy.",
+    description: "Send us your refill request and we will take it from there.",
     icon: (
       <img
         src="/assets/logos/refill.svg"
@@ -14,7 +14,7 @@ export const services = [
   },
   {
     title: "Transfer Prescription",
-    description: "Transfer your prescription from your old pharmacy to ours.",
+    description: "Move your prescriptions here from another pharmacy.",
     icon: (
       <img
         src="/assets/logos/transfer.svg"
@@ -27,7 +27,7 @@ export const services = [
   },
   {
     title: "Book An Appointment",
-    description: "Schedule an appointment to receive a vaccine.",
+    description: "Choose a time for your vaccination appointment.",
     icon: (
       <img
         src="/assets/logos/needle.svg"
@@ -40,7 +40,7 @@ export const services = [
   },
   {
     title: "Special Packaging",
-    description: "Recieve Dispill® packaging for your prescriptions.",
+    description: "Keep multiple medications sorted with Dispill® packaging.",
     icon: (
       <img
         src="/assets/logos/org.svg"
@@ -53,7 +53,7 @@ export const services = [
   },
   {
     title: "Delivery Service",
-    description: "Get your prescriptions delivered to your doorstep.",
+    description: "Have your prescriptions brought to your home.",
     icon: (
       <img src="/assets/logos/car.svg" alt="car icon" className="w-8 h-8" />
     ),
@@ -63,7 +63,7 @@ export const services = [
   {
     title: "Automatic Refill",
     description:
-      "Refilled multiple prescriptions at a particular time each month.",
+      "Set up a regular refill schedule for your prescriptions.",
     icon: (
       <img
         src="/assets/logos/calendar.svg"
@@ -77,7 +77,7 @@ export const services = [
 
   {
     title: "Long-Term & Hospice Care",
-    description: "Medication support for long-term and hospice care.",
+    description: "Medication help for long-term and hospice care.",
     icon: (
       <img
         src="/assets/logos/long-term-care.svg"
@@ -91,7 +91,7 @@ export const services = [
 
   {
     title: "Pharmacist Consultation",
-    description: "Get expert advice regarding your concerns.",
+    description: "Talk with a pharmacist about your medication questions.",
     icon: (
       <img
         src="/assets/logos/doctor.svg"
@@ -105,7 +105,7 @@ export const services = [
 
   {
     title: "Vitamins & Supplements",
-    description: "Explore our curated selection of vitamins and supplements.",
+    description: "Find vitamins and supplements for common needs.",
     icon: (
       <img
         src="/assets/logos/vitamin.svg"
@@ -118,7 +118,7 @@ export const services = [
   },
   {
     title: "Contact Our Team",
-    description: "Reach out directly to our team for assistance.",
+    description: "Bring your question to our pharmacy team.",
     icon: (
       <img src="/assets/logos/info.svg" alt="Info icon" className="w-8 h-8" />
     ),

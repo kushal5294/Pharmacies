@@ -12,7 +12,7 @@ export const AutoRefill = () => {
         <title>Auto Refills - {pharmacy.name}</title>
         <meta
           name="description"
-          content={`Set up automatic prescription refills at ${pharmacy.name} in ${pharmacy.city}, ${pharmacy.state}. Save time and avoid multiple trips to the pharmacy with our convenient auto-refill service.`}
+          content={`Set up a regular prescription refill schedule with ${pharmacy.name} in ${pharmacy.city}, ${pharmacy.state}.`}
         />
       </Helmet>
       <Banner text="Auto Refills" />

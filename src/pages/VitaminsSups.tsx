@@ -9,7 +9,7 @@ export const VitaminsAndSupplements = () => {
         <title>Vitamins & Supplements - {pharmacy.name}</title>
         <meta
           name="description"
-          content={`Shop a wide selection of high-quality vitamins and supplements at ${pharmacy.name} in ${pharmacy.city}, ${pharmacy.state} to support your health and wellness goals.`}
+          content={`Ask about vitamins and supplements at ${pharmacy.name} in ${pharmacy.city}, ${pharmacy.state}.`}
         />
       </Helmet>
       <Banner text="Vitamins & Supplements" />

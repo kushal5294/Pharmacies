@@ -11,7 +11,7 @@ export const ResourceLinks: FC = () => {
       <div className=" p-6 rounded-xl text-center mx-auto space-y-4 mt-5">
         <Title>Trusted medication resources</Title>
         <Paragraph>
-          A short list of reliable places to learn more about medications and
+          A few places we trust for clear information about medications and
           safe medication use.
         </Paragraph>
       </div>

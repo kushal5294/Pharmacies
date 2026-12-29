@@ -45,7 +45,7 @@ export const Hero = () => {
             {pharmacy.city}, {pharmacy.state}, we operate with your health as our number one
             priority. Browse the rest of our website to learn how we can help
             you.
-            </Paragraph>
+          </Paragraph>
         </div>
 
         {/* Image container with continuous teal glow for all screen sizes */}

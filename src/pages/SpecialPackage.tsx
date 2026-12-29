@@ -9,7 +9,7 @@ export const SpecialPackage = () => {
         <title>Special Packaging - {pharmacy.name}</title>
         <meta
           name="description"
-          content={`Learn about our special packaging services in ${pharmacy.city}, ${pharmacy.state} to help manage your medications safely and effectively. Ideal for multi-dose regimens.`}
+          content={`See how Dispill® packaging can organize multiple medications for people in ${pharmacy.city}, ${pharmacy.state}.`}
         />
       </Helmet>
       <Banner text="Special Packaging" />

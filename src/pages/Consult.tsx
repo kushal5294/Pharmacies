@@ -12,7 +12,7 @@ export const Consult = () => {
         <title>Talk to a Pharmacist - {pharmacy.name}</title>
         <meta
           name="description"
-          content={`Have questions about your medication? Schedule a consultation with an expert pharmacist at ${pharmacy.name} in ${pharmacy.city}, ${pharmacy.state} for professional health advice.`}
+          content={`Have a medication question? Contact a pharmacist at ${pharmacy.name} in ${pharmacy.city}, ${pharmacy.state}.`}
         />
       </Helmet>
       <Banner text="Talk To Our Pharmacist" />

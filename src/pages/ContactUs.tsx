@@ -12,7 +12,7 @@ export const ContactUs = () => {
         <title>Contact Us - {pharmacy.name}</title>
         <meta
           name="description"
-          content={`Get in touch with ${pharmacy.name} in ${pharmacy.city}, ${pharmacy.state}. Find our address, phone number, and a contact form to send us a message for any questions or concerns.`}
+          content={`Contact ${pharmacy.name} in ${pharmacy.city}, ${pharmacy.state} by phone, email, or message.`}
         />
       </Helmet>
       <Banner text="Contact Us" />

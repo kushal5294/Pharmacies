@@ -13,7 +13,7 @@ export const Transfer = () => {
         <title>Transfer Prescription - {pharmacy.name}</title>
         <meta
           name="description"
-          content={`Easily transfer your prescription to ${pharmacy.name} in ${pharmacy.city}, ${pharmacy.state} from another pharmacy. Fill out our simple form and we'll handle the rest.`}
+          content={`Move your prescriptions to ${pharmacy.name} in ${pharmacy.city}, ${pharmacy.state} with one transfer request.`}
         />
       </Helmet>
       <Banner text="Transfer Prescription" />

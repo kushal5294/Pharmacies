@@ -13,7 +13,7 @@ export const Refill = () => {
         <title>Refill Prescription - {pharmacy.name}</title>
         <meta
           name="description"
-          content={`Quickly and easily refill your prescription online at ${pharmacy.name} in ${pharmacy.city}, ${pharmacy.state}. Fill out our simple form to have your medication ready for you.`}
+          content={`Request a prescription refill online from ${pharmacy.name} in ${pharmacy.city}, ${pharmacy.state}.`}
         />
       </Helmet>
       <Banner text="Refill Prescription" />

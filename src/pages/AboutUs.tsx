@@ -10,7 +10,7 @@ export const AboutUs = () => {
         <title>About Us - {pharmacy.name}</title>
         <meta
           name="description"
-          content={`Learn more about ${pharmacy.name}, our history, and our commitment to providing the best pharmacy services in ${pharmacy.city}, ${pharmacy.state}.`}
+          content={`Meet ${pharmacy.name}, a local pharmacy in ${pharmacy.city}, ${pharmacy.state}, and learn how we care for the people who come to us.`}
         />
       </Helmet>
       <Banner text="About Us" />

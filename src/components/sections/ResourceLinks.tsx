@@ -17,9 +17,9 @@ export const ResourceLinks = () => {
               <BookOpen aria-hidden="true" className="h-7 w-7" />
               <p className="section-kicker">Medication reference desk</p>
             </div>
-            <Title>Trusted medication resources.</Title>
+            <Title>Reliable medication information.</Title>
             <Paragraph>
-              A short list of reliable places to learn more about medications,
+              These are places we trust for information about medications,
               health conditions, and safe medication use.
             </Paragraph>
           </div>
@@ -27,7 +27,7 @@ export const ResourceLinks = () => {
 
         <section className="page-reveal page-reveal-delay-1 space-y-5">
           <div className="flex items-baseline justify-between gap-4">
-            <h2 className="text-xl font-bold text-heading-2">Resource library</h2>
+            <h2 className="text-xl font-bold text-heading-2">Medication resources</h2>
             <span className="text-sm font-semibold text-heading-3">{resourceLinksData.length} references</span>
           </div>
           <div className="stagger-children grid grid-cols-1 gap-6 md:grid-cols-2">
@@ -67,13 +67,13 @@ export const ResourceLinks = () => {
         <section className="page-reveal page-reveal-delay-2 flex flex-col items-center justify-between gap-5 rounded-2xl border border-[#175a81]/25 bg-[#f7f6f2]/60 p-6 text-center sm:flex-row sm:text-left">
           <div>
             <h2 className="text-xl font-bold text-heading-2">Have a question about something you read?</h2>
-            <p className="mt-1 text-heading-3">We can help you talk through the next step.</p>
+            <p className="mt-1 text-heading-3">If something raises a question, bring it to us.</p>
           </div>
           <Link
             to="/contact-us"
             className="brand-action inline-flex shrink-0 items-center gap-2 rounded-full border border-[#175a81] bg-[#175a81] px-6 py-3 font-bold text-white transition-colors duration-200"
           >
-            Contact our team
+            Talk with a pharmacist
             <ArrowUpRight aria-hidden="true" className="h-4 w-4" />
           </Link>
         </section>
