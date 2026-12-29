@@ -146,15 +146,15 @@ export const LongTermCare = () => {
                 </p>
               </div>
               <p className="text-lg leading-8 text-heading-2">
-                We are here to assist with transferring care from the hospital,
-                rehab, or assisted living center to home. We will coordinate
-                directly with each individual&apos;s medical team to ensure the
-                proper medications are prescribed, and none are missed. We can
-                also educate caregivers about the use and side effects of each
-                medication and ensure proper billing is set up to avoid any
-                delivery delays. If someone is coming home soon, call us before
-                the transition and we can help get the pharmacy details in
-                place.
+                Coming home from a hospital, rehab, or assisted living often
+                means managing new medications and instructions. Our team works
+                with the individual&apos;s medical providers to make sure
+                prescriptions are correct and nothing is missed. Caregivers can
+                also count on clear guidance about each medication, help with
+                billing, and coordination that keeps delivery from being
+                delayed. If someone in your family is preparing to come home,
+                call us before the transition so we can help make the pharmacy
+                side easier.
               </p>
             </div>
           </section>
