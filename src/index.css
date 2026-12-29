@@ -783,7 +783,7 @@ main.page-without-mist section::after {
   }
 }
 
-@media (max-width: 1023px) {
+@media (max-width: 639px) {
   .card-decoration {
     display: none;
   }
