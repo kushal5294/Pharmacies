@@ -75,7 +75,7 @@ export const services = [
     buttonText: "Deliver",
   },
   {
-    title: "More Pharmacy Services",
+    title: "More Services",
     description: "See the other ways our pharmacy can help.",
     icon: (
       <img src="/assets/logos/info.svg" alt="Info Logo" className="w-8 h-8" />
