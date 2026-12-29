@@ -42,10 +42,11 @@ export const LongTermCare = () => {
                 Support that helps care at home feel more manageable.
               </Title>
               <Paragraph>
-                We understand the unique challenges faced by caregivers caring
-                for a loved one at home, and are here to meet those challenges
-                with solutions. Read on to learn about the services we provide
-                for Long Term Care at Home.
+                We understand the challenges caregivers face when a loved one
+                is managing medications at home. Our pharmacy helps keep
+                medication changes, delivery, and caregiver questions
+                organized. If you are sorting through a new routine at home,
+                call us and we will talk it through with you.
               </Paragraph>
               <div className="flex flex-wrap justify-center gap-3 lg:justify-start">
                 <Link
@@ -151,7 +152,9 @@ export const LongTermCare = () => {
                 proper medications are prescribed, and none are missed. We can
                 also educate caregivers about the use and side effects of each
                 medication and ensure proper billing is set up to avoid any
-                delivery delays.
+                delivery delays. If someone is coming home soon, call us before
+                the transition and we can help get the pharmacy details in
+                place.
               </p>
             </div>
           </section>
