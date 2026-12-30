@@ -752,6 +752,42 @@ main.page-without-mist section::after {
   animation-delay: -2s;
 }
 
+/* Horizontal resource links get a smaller, airier pill layout. */
+@media (min-width: 640px) {
+  .resource-link-card .card-pill-one {
+    top: 10%;
+    right: 8%;
+    width: 2.5rem;
+    height: 0.95rem;
+  }
+
+  .resource-link-card .card-pill-two {
+    top: 35%;
+    right: 17%;
+    width: 1.2rem;
+    height: 0.5rem;
+  }
+
+  .resource-link-card .card-pill-three {
+    top: 59%;
+    right: 7%;
+    width: 1.2rem;
+    height: 0.5rem;
+  }
+
+  .resource-link-card .card-pill-four {
+    top: 78%;
+    right: 18%;
+    width: 1rem;
+    height: 0.45rem;
+  }
+
+  .resource-link-card .card-pill-five,
+  .resource-link-card .card-pill-six {
+    display: none;
+  }
+}
+
 @media (min-width: 1024px) {
   .brand-card-accent:hover::after,
   .brand-card-accent:focus-within::after {

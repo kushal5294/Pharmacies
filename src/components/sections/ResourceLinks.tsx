@@ -37,7 +37,7 @@ export const ResourceLinks = () => {
                 href={url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="brand-card-accent card-hover card-reveal-up brand-box-shadow flex min-w-0 items-center justify-between gap-4 rounded-xl border border-[#175a81] bg-transparent p-5 transition-colors duration-200"
+                className="resource-link-card brand-card-accent card-hover card-reveal-up brand-box-shadow flex min-w-0 items-center justify-between gap-4 rounded-xl border border-[#175a81] bg-transparent p-5 transition-colors duration-200"
               >
                 <CardDecoration />
                 <div className="min-w-0">
